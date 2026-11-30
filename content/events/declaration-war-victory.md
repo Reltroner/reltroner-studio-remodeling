@@ -561,13 +561,15 @@ It becomes:
 
 ### 3. Demilitarization and Oversight
 
-Depcutland reduces standing military forces, accepts compliance monitoring, and stabilizes post-war security structures.
+In the immediate post-war 1010 BAC settlement, Depcutland reduces standing military forces, accepts compliance monitoring, and stabilizes post-war security structures.
 
 Neutral observers include:
 
 - Beluftner,
 - Kalgered,
 - and Aurastelia.
+
+> **Modern Reconciliation Note:** These post-war 1010 BAC military limits evolved, were amended, or phased out over later centuries, reconciling the historical treaty with modern Depcutland's ratified status as a top-tier independent military power alongside Reltronland (including nuclear and antimatter capabilities, with no unified military command). Exact historical amendment instruments remain **Open Canon** and are reviewed under the *Troncut Treaty Continuity* sub-agenda of planned Season 45 (*Working Blueprint — Post-Season 44; Active Series Remains Mid-Season 17*).
 
 ### 4. Population and Cultural Transition
 

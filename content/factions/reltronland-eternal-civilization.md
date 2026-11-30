@@ -21,6 +21,8 @@ tags:
 
 ## An Existential Civilization Beyond the Limits of Time, Space, and Stagnation
 
+> **Canonical Scope & Precedence Note:** This document is a philosophical and doctrinal overview of Reltronland's anti-stagnation identity and higher-dimensional existential horizon. For ratified Year 0 national statistics (`NCCM V6.5`), physical 3D military geography (`[x,y,z]`), and multipolar geopolitical relations, [Reltronland — Country Profile](reltronland.md), [Reltronland Military — Strategic Documentation](../principles/reltronland-military.md), and [Reltronland vs Depcutland](reltronland-vs-depcutland.md) retain primary canonical authority.
+
 ---
 
 # Executive Summary
@@ -64,9 +66,9 @@ The discovery of Void Energy represents the single greatest turning point in Rel
 
 Prior to its discovery, the nation faced familiar constraints:
 
-- Declining strategic reserves
+- Declining conventional strategic reserves
 - Significant post-war liabilities
-- Dependence on external energy systems
+- Scaling limits of conventional energy infrastructure (even though Reltronland was already a major regional energy exporter prior to the 1048–1030 BAC War of Conscience)
 
 The emergence of Void Energy fundamentally transformed these conditions.
 
@@ -232,17 +234,13 @@ Its influence manifests not through conquest, but through stagnation.
 
 ---
 
-# VIII. HARGENBOR AND THE ABYSSAL PROXY
+# VIII. HARGENBOR, HENCHOWAY, AND SOVEREIGN BOUNDARIES
 
-Within Asthorteran geopolitical theory, Hargenbor is often understood as:
+Within Asthorteran geopolitical theory, strategic clarity requires separating **sovereign nations** from **transnational networks and metaphysical conditions**:
 
-> **A geopolitical proxy through which Nytherion influence manifests.**
-
-Conversely, Reltronland functions as:
-
-> **The state-level manifestation of Astralis Pinnacle.**
-
-This creates a long-term ideological and existential conflict extending far beyond conventional territorial disputes.
+- **[Hargenbor](hargenbor.md)** is a legitimate, sovereign maritime civilization and recognized planetary participant with its own independent government, citizens, navy, and sectoral cooperation record on shared risks—**not** a uniform proxy or legal possession of Nytherion or Henchoway.
+- **[Henchoway](henchoway.md)** is a non-sovereign transnational organization operating near the Tremora Trench and exploiting comfort-driven stillness; its operational network can be investigated and countered lawfully without attributing every sovereign hesitation or market friction to Henchoway.
+- **Reltronland** functions as a state-level institutional expression of **Astralis Pinnacle**, confronting **Nytherion Abyss** as an existential condition rather than treating any sovereign Asthorteran state as an inherent enemy.
 
 ---
 
@@ -461,23 +459,15 @@ It is about continued significance.
 
 ---
 
-# II. THE DECLINE OF EXTERNAL THREATS
+# II. MULTIPOLAR COMPETITION AND THE SHIFT IN EXISTENTIAL RISK
 
-Within Asthortera, few civilizations possess the capacity to seriously threaten Reltronland.
+Within Asthortera's multipolar order, Reltronland remains the #1 military and economic pole, yet external strategic reality has **not** vanished:
 
-Most nations cannot:
+- Top-tier sovereign peers—notably **Depcutland**, which independently maintains top-tier military capacity alongside nuclear and antimatter stewardship as well as unmatched archival scrutiny—remain capable strategic counterweights.
+- Other sovereign states (including Aurastelia, Astrostelia, Kalgered, Hargenbor, Moreg, Pasgerflit, and Taramistry) retain specialized capabilities, independent mandates, and the sovereign right to disagree or decline proposed frameworks.
+- High capability does not eliminate **Reciprocal Strategic Loneliness** or potential extraterrestrial extreme-energy risks.
 
-- Invade Reltronland
-- Destroy Reltronland
-- Surpass its Void Economy
-- Challenge its multidimensional infrastructure
-- Match its long-term strategic depth
-
-As a result, conventional external threats become increasingly manageable.
-
-This does not eliminate conflict.
-
-It simply changes where conflict originates.
+Even so, because conventional territorial conquest is no longer the primary threat to Reltronland's survival, the decisive long-term struggle shifts heavily inward as well as outward.
 
 ---
 

@@ -19,7 +19,7 @@ The owner-approved TV **visual-performance direction** retains the P6 genuine 3D
 
 **Status separation:** screen development plan ≠ chronology of novel canon ≠ published episode. See the [master release doctrine](../principles/reltroner-studio-master-source-of-truth.md) for canon approval and freeze rules.
 
-**Abyss of Comfort season alignment (2026-11-08):** The established [series narrative master](the-abyss-of-comfort.md) retains **mid-Season 17** as the active narrative position and now includes approved **Season 41 — The Covenant of Five Voices** as forward architecture. This inter-series roadmap remains a cross-series companion, not a second episode master; the new season is not yet a published or completed narrative.
+**Abyss of Comfort season alignment (2026-11-29):** The established [series narrative master](the-abyss-of-comfort.md) retains **Mid-Season 17 — The Moreg Driftwar** as the active narrative position, documents approved forward architecture through **Seasons 18–44**, and records **Season 45 — The Stafelnden Summit** as a **Working Blueprint (Post-Season 44)**. This inter-series roadmap remains a cross-series companion, not a second episode master; none of Seasons 18–45 are published or completed events on the active timeline.
 
 ---
 
@@ -84,11 +84,11 @@ Aurora Sancta is a **living, voluntary religion of the Aurora people and their d
 
 In planned Seasons 38–44, Valethra's spiritual influence does **not** override sovereign institutions, professional consent, research integrity, or Hana's responsibility for her planned actions. These additions are **creator-established general canon**, not evidence that the proposed seasons have already occurred. See [Aurora Sancta living-faith canon](../philosophies/aurora-sancta-living-faith-and-voluntary-resonance.md), [House of Valethra](house-of-valethra.md) and [The Abyss of Comfort](the-abyss-of-comfort.md).
 
-### The Abyss of Comfort — Seasons 38–41 Cross-Series Development Bridge (Planned)
+### The Abyss of Comfort — Seasons 38–45 Cross-Series Development Bridge (Planned / Working Blueprint)
 
 The series entry above remains the **inter-series novel premise**. For season-level causality, the binding narrative reference is [The Abyss of Comfort — Complete End-to-End Narrative Architecture](the-abyss-of-comfort.md). This bridge gives downstream authors and adaptation planners a compact overview; it is **not** a second competing episode-master or the Asthortera Ball TV production schedule.
 
-**Active release/story status:** Mid-Season 17 — The Moreg Driftwar. **Seasons 18–41 are forward architecture.** Seasons 38–41 are documented in the linked narrative master. This roadmap records the same approved Season 41 premise at inter-series planning granularity.
+**Active release/story status:** Mid-Season 17 — The Moreg Driftwar. **Seasons 18–44 are approved forward architecture**, and **Season 45 is a Working Blueprint (Post-Season 44)**.
 
 | Season | Title | Inter-series function |
 |---|---|---|
@@ -96,6 +96,8 @@ The series entry above remains the **inter-series novel premise**. For season-le
 | **39** | **The Dissonant Forum** | Valethra hosts selective multilateral cooperation with real ministerial, legislative and technical disagreements, leading to bounded CRX-1 testing and the Resonance Lag model |
 | **40** | **The Weight of a World** | Hargenbor's Stillwater legacy, the Moreg–Pasgerflit–AE–Astrostelia–Hargenbor contractual dispute, the Commitment Gap, dynamic Reltronland–Depcutland economic concentration and contested planetary responsibility |
 | **41** | **The Covenant of Five Voices** | After the forum, a suspicious encounter with **Hana Seraphine Lunara**, Valethra's biological granddaughter, leads to a one-hour, consent-bounded Aurora Covenant community review, seven youthful adult women with polished celebrity-level aesthetics, the Reiwara Micro Devices connection, and a new unresolved evidence-to-responsibility question |
+| **42–44** | **The Price of Being Connected / The Hearts Behind the Signal / The Right to Be Ordinary** | Approved forward architecture covering RMD/CLM-42 governance boundaries, the unauthorized Roadglass-5 tracker forensic review and return to the Endless Library, and Evara Alena's consent-bounded ordinary sufficiency in Hargenbor (*Discovery 44-A* & *44-B*) |
+| **45 *(Working Blueprint — Post-S44)*** | **The Stafelnden Summit** | 12-episode architecture for the routine **Reltronland–Depcutland Bilateral Continuity Summit (RDBCS)** in **Stafelnden, Kalgered** (without replacing Neuvalden or Stelhaven): civilian/family continuity, energy/water/mineral & corridor interdependence, safety/standards advocacy, independent strategic defense (`3%–4% GDP` scenario, provisional nuclear/antimatter, *Troncut Treaty 1010 BAC* continuity), *Trial of Three Generations* (Ratified Output 7 Tron–Cut Fracture), *Sovereign Participation Gap*, and three non-merged outputs (*Bilateral Continuity Review*, *Strategic Defense Stewardship Review*, voluntary *SPF-45*) |
 
 #### Season 41 — Core Premise and Direct Continuity
 

@@ -1380,12 +1380,14 @@ It became the charter of modern Asthorteran diplomacy.
 
 ### 3. Demilitarization and Oversight
 
-Depcutland was required to:
+In the immediate post-war 1010 BAC settlement, Depcutland was required to:
 
 - reduce standing military forces;
 - accept compliance monitoring;
 - demilitarize sensitive border systems;
 - undergo neutral oversight by Beluftner, Kalgered, and Aurastelia.
+
+> **Historical Evolution & Modern Reconciliation Note:** The 1010 BAC demilitarization and force-reduction clauses belonged to the immediate post-War-of-Conscience stabilization era. Across subsequent centuries, those post-war military restrictions evolved, were amended, or phased out—reconciling the 1010 BAC treaty record with modern Depcutland's ratified status as a top-tier independent military power alongside Reltronland (including independent nuclear and antimatter production and deterrence stewardship, without any merged military command). Specific historical amendment instruments remain **Open Canon** and form part of the *Troncut Treaty Continuity* sub-agenda in planned Season 45 (*Working Blueprint — Post-Season 44; Active Series Remains Mid-Season 17*).
 
 ### 4. Population and Cultural Transition
 
@@ -1657,7 +1659,7 @@ It is useful for describing:
 
 - post-war reconstruction;
 - territorial loss;
-- demilitarization;
+- post-war demilitarization *(subsequently evolved/superseded in the modern era)*;
 - international oversight;
 - institutional reform;
 - education-driven recovery;
@@ -1676,7 +1678,7 @@ It is a sovereign archival civilization that survived by distinguishing its capt
 - A powerful cultured state fell after systemic war.
 - A major region, **Troneiput**, was transferred and supervised.
 - International mediators shaped the new order.
-- Military capacity was reduced.
+- Immediate post-war military capacity was reduced *(later superseded as modern Depcutland re-established top-tier independent military and extreme-energy defense capabilities)*.
 - The old elite order was delegitimized.
 - Reconstruction became the basis of future high SDI.
 - Trauma became a driver of modernization.
@@ -2610,6 +2612,8 @@ They place a shared document on the altar of Neiput: stone, glass, and oath.
 > — Border Inscription, Troneiput Archway
 
 The Neiput Dialogue is reenacted every five cycles in Troneiput and Cutneiput. Despite ancient conflict, it remains the most studied diplomatic ritual in Asthortera.
+
+> **Continuity Clarification:** In this ceremonial inscription, *"Troncut Treaty — Still in Effect"* refers to the treaty's enduring sovereignty-recognition and peaceful-coexistence framework—**not** a permanent freeze of the immediate post-1010 BAC demilitarization restrictions, which evolved over later centuries as modern Depcutland developed top-tier independent defense capabilities (exact amendment instruments remain **Open Canon**).
 
 ---
 

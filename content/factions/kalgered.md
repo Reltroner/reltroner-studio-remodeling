@@ -296,7 +296,8 @@ another instrument of escalation**.
 -   **Population:** 108 billion sentient beings
 -   **Capital City:** **Neuvalden** --- political and diplomatic center
 -   **Institutional Capital:** **Stelhaven** --- headquarters of
-    international institutions
+    international institutions (including the 983 BAC *Stelhaven Accord* and 844 BAC *Global Union*)
+-   **Bilateral Summit Venue *(Season 45 Working Blueprint — Post-Season 44)*:** **Stafelnden** --- neutral venue of the *Stafelnden Diplomatic House* (*Public Conference Hall* & *Restricted Bilateral Chamber*) hosting the routine *Reltronland–Depcutland Bilateral Continuity Summit (RDBCS)*. **Three-City Non-Replacement Rule:** Stafelnden does **not** replace **Neuvalden** (political capital) or **Stelhaven** (institutional capital). **Host Neutrality & Security Boundary:** Kalgered provides neutral venue administration and site security protocols without guaranteeing absolute security, without any right to read restricted bilateral documents, and without automatically joining an anti-Henchoway military alliance.
 -   **Official Language:** **Kalgerian**
 -   **Currency:** Kalgered Mark (**KAL**)
 -   **Political Character:** Perpetually neutral, sovereign,

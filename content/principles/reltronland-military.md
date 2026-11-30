@@ -122,9 +122,9 @@ Different regions contribute different capabilities to one integrated defense ar
 
 ## 4. Defense Spending
 
-Reltronland's military expenditure is provisionally estimated at:
+Reltronland's military expenditure is modeled dynamically as a **Scenario / Assumption** band (not a `CANON_OBSERVED` / `Canon C` actual-outlay ledger line in `NCCM V6.5`):
 
-> **3–4% of GDP**
+> **3–4% of GDP (`SCENARIO / ASSUMPTION` — dynamic planning band)**
 
 | Allocation | Interpretation |
 |---|---|
@@ -132,6 +132,10 @@ Reltronland's military expenditure is provisionally estimated at:
 | ~3.2–3.5% | Elevated readiness / modernization |
 | ~3.5–3.8% | Major strategic modernization |
 | ~3.8–4.0% | Maximum peacetime readiness |
+
+**Scenario Calculation Reference (`NCCM V6.5` Year 0 GDP — NOT Verified Actual Outlays):**
+- **Reltronland** (`NCCM V6.5` Year 0 nominal GDP = **USD 4.7449 × 10²²**): scenario band **3% GDP ≈ USD 1.4235 × 10²¹** to **4% GDP ≈ USD 1.8980 × 10²¹**.
+- **Independent Peer Context — Depcutland** (`NCCM V6.5` Year 0 nominal GDP = **USD 1.1279 × 10²²**): Depcutland independently maintains top-tier military capability alongside Reltronland (including nuclear and antimatter stewardship), with an analogous dynamic **3%–4% GDP scenario calculation** of **USD 3.3836 × 10²⁰** to **USD 4.5115 × 10²⁰**. Reltronland remains Asthortera's #1 military power through integrated technology, readiness, logistics, command resilience, and industrial depth—never solely budget mass—and the two nations maintain strictly **independent military commands** (no merged command or mandatory full inventory disclosure).
 
 The additional budget above 3% is not assumed to become proportional troop growth. It primarily supports aerospace modernization, geospatial defense, R&D, strategic reserves, hardening, communications, automation, and extreme-energy research.
 
@@ -471,7 +475,9 @@ It represents Reltronland's mastery of extremely high-energy physical systems.
 
 Antimatter is therefore primarily associated with:
 
-> **Existential deterrence and extreme-threat preparedness.**
+> **Existential deterrence and extreme-threat preparedness against physical or extraterrestrial extreme-energy adversaries.**
+
+> **Operational Limit vs. Nytherion Abyss (`AUD-013` Guardrail):** Nuclear and antimatter weapons may be relevant against physical, extraterrestrial, or facility-based threats (including operational infrastructure of transnational actors such as **Henchoway**), but **extreme physical weaponry CANNOT destroy, coerce, or resolve the Nytherion Abyss**. Nytherion is an existential condition countered through conscious agency, civic stability, education, and recovery—never by stockpiling higher-yield ordnance. All nuclear warhead counts, antimatter device counts, and yield tiers in §§16–17 remain strictly **`provisional`**.
 
 ---
 
@@ -1009,7 +1015,7 @@ Higher levels are reserved for increasingly extreme threats.
 | Attribute | Draft Estimate |
 |---|---:|
 | Territory | 104,000,000 km² |
-| Defense spending | 3–4% GDP |
+| Defense spending | 3–4% GDP (`SCENARIO / ASSUMPTION`, not `Canon C` actual outlay) |
 | Military-related nodes | ~25,000–37,000 |
 | Major installations | ~2,000–3,000 |
 | Radar / sensor stations | ~6,000–9,000 |

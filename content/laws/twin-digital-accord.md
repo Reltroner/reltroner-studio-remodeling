@@ -42,12 +42,13 @@ Affirming that knowledge, once lost, endangers not only nations but the entire s
    * Joint orbital backup nodes on Asthortera’s satellites.  
 2. No single failure point shall compromise access to the archives.  
 3. All replications shall be cryptographically verified through **Meritocratic Authentication Protocols (MAPs)** to prevent forgery or Abyssal contamination.  
+4. **Custody and Sovereignty Separation:** Technical replication on Reltronland infrastructure or joint orbital backup nodes provides archival redundancy only; it does **not** transfer beneficial ownership, intellectual-property rights, editorial control, tax nexus, or territorial jurisdiction over Depcutland's archives to Reltronland.
 
 ---
 
 ## Article III — Joint Governance
 
-1. A **Bilateral Commission on Knowledge Integrity (BCKI)** shall be established, composed equally of Depcutland archivists and Reltronland technocrats.  
+1. A **Bilateral Commission on Knowledge Integrity (BCKI)** shall be established, composed equally of Depcutland archivists and Reltronland technocrats, operating strictly within delegated technical-verification mandates without creating a unified sovereign authority.  
 2. The BCKI shall oversee:  
    * Synchronization schedules.  
    * Access protocols for scholars, citizens, and inter-realm partners.  
@@ -76,11 +77,13 @@ Affirming that knowledge, once lost, endangers not only nations but the entire s
 
 **For Depcutland**  
 Archival Chancellor Glyde Glouster  
-Dr. Westley Watson, Senior Custodian of the Endless Library  
+Authorized 966 BAC Custodial Representative of the Grand Library *(individual name Open Canon)*  
 
 **For Reltronland**  
 Prime Executor of the Meritocratic Council  
-Chief Technologist Réaumur Rhett   
+Chief Technologist Réaumur Rhett  
+
+> **Canonical Chronology & Role Guardrail:** The 966 BAC accord was ratified nearly a millennium before Year 0 by authorized state representatives of that era. **Dr. Westley Watson** is the contemporary Year 0 Director of the Endless Library (not a 966 BAC signatory and not an executive treaty-signing minister).
 
 ---
 

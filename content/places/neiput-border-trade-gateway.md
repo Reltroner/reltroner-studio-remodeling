@@ -339,6 +339,6 @@ Not merged—but perfectly aligned.”_
 
 ## 🕊️ Historical Note
 
-The Neiput Dialogue is reenacted every **five ceremonial cycles** in Troneiput and Cutneiput, separately from the **three-year Mirror Dialogue Accord** gathering. The performance is cultural interpretation and does not substitute for historical documentation.
+The Neiput Dialogue is reenacted every **five ceremonial cycles** in Troneiput and Cutneiput, separately from the **three-year Mirror Dialogue Accord** gathering. The performance is cultural interpretation and does not substitute for historical documentation. In this ceremonial setting, *"Troncut Treaty — Still in Effect"* commemorates enduring mutual sovereignty and peaceful border coexistence rather than freezing the immediate post-1010 BAC demilitarization clauses, which evolved over later centuries as modern Depcutland developed top-tier independent defense capacity (exact amendment instruments remain **Open Canon**).
 
 ---

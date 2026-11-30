@@ -47,7 +47,9 @@ It is subordinate to the [Reltroner Studio Master Source of Truth](../principles
 
 ### 2.1 Biological ancestry is not political destiny
 
-The relationship can be traced through two biological twins, **Tron** and **Cut**, whose personal competition, disagreement, cooperation, and calculations of existential continuity were scaled up across generations. They knew they were siblings, but neither treated blood relationship as a command to surrender independent judgment.
+The relationship can be traced through two biological twins, **Tron** and **Cut**, whose mature institutional rivalry, failed negotiations, and calculations of existential continuity shaped long-term patterns across generations. They knew they were siblings, but neither treated blood relationship as a command to surrender independent judgment.
+
+**The Tron–Cut Institutional Fracture (Ratified Canon):** During the mature period of their institutional leadership, Tron (established enterprise/production owner) and Cut (established library/archival owner) accumulated unresolved disputes over IP circulation, licensing authority, technological competition, **Technology-Driven Competitive Displacement**, archival provenance, and **Institutional Continuity Displacement Risk**. After negotiations failed, **Tron exploited Cut's absence** from his library property to deliberately burn library assets; Cut's trust collapsed, and **Cut subsequently exploited Tron's absence** from his production property to deliberately destroy production assets via an explosion, after which both openly declared a sustained competitive rivalry. Exact dates, locations, interval, disputed license terms, legal outcomes, and whether staff/casualties were present remain **Open Canon** (only the respective owners' absence and its exploitation are ratified). This ancestral Level 1 rupture is an inherited institutional pattern—**NOT** the sole or deterministic cause of the **War of Conscience (1048–1030 BAC)**.
 
 A working ancestry-and-institution sequence is:
 
@@ -58,7 +60,7 @@ A working ancestry-and-institution sequence is:
 
 Approximate inherited genealogical presence is **60% in Reltronland** through Tron-linked ancestry and **75% in Depcutland** through Cut-linked ancestry or genealogical influence. These are descriptive worldbuilding estimates, **not genetic purity, superiority, exclusive citizenship, or rules that determine political allegiance**. Mixed ancestry, non-descendant immigration, intermarriage, and cultural transmission remain essential.
 
-Their strongest inheritance is a **method of choosing under existential constraint**, not obedience to their forebears. Descendants can criticize the ancestors while inheriting values that those ancestors helped propagate.
+Their strongest inheritance is a **method of choosing under existential constraint**, not obedience to their forebears. **Troner Rhett and Cutter Glouster became outspoken critics of Tron and Cut's destructive methods** (*The Founders' Corrective Inheritance*), and in planned Season 45 (*Working Blueprint — Post-Season 44*), modern Reltronland and Depcutland apply the **Recursive Ancestral Criticism Principle** by critically reassessing Troner Rhett's and Cutter Glouster's own institutional judgments as well. See [The Tron and Cut Ancestral Lineage](../events/tron-cut-ancestral-lineage.md) for the complete H1–H4 causal matrix and eight-stage chronology.
 
 ### 2.2 The Depeisit legacy
 
@@ -346,7 +348,7 @@ The treaty's documented framework includes:
 
 1. **Mutual sovereignty recognition:** Reltronland's cyber-meritocratic republic and Depcutland's Merit Archival order remain independent.
 2. **Neiput realignment:** eastern Neiput / **Troneiput** becomes Reltronland territory; **Cutneiput** remains a central site of Depcutland historical memory. Reltronland's *Victory of Merit* and Depcutland's *Lost Glory* are **contested national interpretations**, not neutral moral verdicts.
-3. **Demilitarization and monitoring:** postwar Depcutland force reductions and third-party oversight involving **Beluftner, Kalgered and Aurastelia**.
+3. **Demilitarization and monitoring:** immediate post-war 1010 BAC Depcutland force reductions and third-party oversight involving **Beluftner, Kalgered and Aurastelia**. *(Historical evolution note: these post-war 1010 BAC restrictions evolved, were amended, or phased out across later centuries, reconciling the 1010 BAC settlement with modern Depcutland's ratified status as a top-tier independent military power alongside Reltronland—including nuclear and antimatter deterrence stewardship—without unified military command. Specific legal amendment mechanisms remain **Open Canon**, addressed under the Troncut Treaty Continuity sub-agenda of planned Season 45.)*
 4. **Population transition:** inhabitants of transferred Troneiput face choices recorded as **remaining under a meritocratic civic transition ('Redpillization') or relocating to Depcutland**, with international oversight. **Consent, equal protection, lawful residence and coercion risks remain subjects for narrative accountability**; do not characterize any forced ideological conversion or coerced displacement as benign.
 5. **Economic normalization:** embargo relief, reopened corridors, supervised technology transfer, industrial cooperation and anti-capture safeguards; technology-oriented recovery arrangements rather than a simple cash-reparations narrative.
 6. **Political guarantees:** non-interference, institutional independence and mechanisms for resolving future disputes without unilateral territorial expansion.
@@ -380,9 +382,9 @@ Their modern institutional cooperation can be **transactional in the broad sense
 
 | Reltronland supplies or contributes | Depcutland supplies or contributes |
 |---|---|
-| Reliable large-scale energy exports and technical innovation | Efficient sovereign maritime, land, air and—where applicable—outerspace route coordination |
-| Cross-border maintenance and energy infrastructure expertise | Strategic corridor and canal access in northern Depcutland |
-| Technology and productive industrial demand | Integrated multimodal traffic-control, navigation and logistics reliability |
+| Reliable large-scale energy exports (canonical structural dependence), plus freshwater and mineral exports *(Season 45 agenda expansion; exact volumes, pricing, and legal contracts remain **Open Canon**)* | Efficient sovereign maritime, land, air and—where applicable—outerspace route coordination |
+| Cross-border maintenance, energy/freshwater infrastructure expertise (including Rufintern domestic freshwater backbone), and technical innovation | Strategic corridor and canal access in northern Depcutland |
+| Technology, industrial safety/standards updates, and productive demand | Integrated multimodal traffic-control, navigation, logistics reliability, and certification provenance |
 | The largest Asthorteran financial-custody ecosystem and interplanetary financial network | Oracle of Asthortera archival custody, strategic memory, provenance and independent epistemic trust |
 
 **Depcutland remains structurally dependent on imported energy from Reltronland**, its largest and most consistent supplier, even while maintaining reserves and smaller alternative import channels. Reltronland benefits from stable demand and a large neighboring customer. Supply leverage is **not political ownership**.
@@ -464,7 +466,7 @@ Exact national renunciation procedures are **not fixed by this section**. Nor sh
 
 The very competence with which these neighbors translate one another's objections can create **an external illusion of alliance**. Other states may see Depcutland explaining Reltronland's legal position, or Reltronland cooperating with Depcutland's archive, and infer mutual political backing. **Explanatory accuracy is not allegiance, operational cooperation is not automatic agreement, and a specific joint response is not a permanent military alliance.**
 
-**Narrative evidence — planned, not retrospectively completed:** The [*The Abyss of Comfort* master narrative](../series/the-abyss-of-comfort.md) establishes the following **forward Season 18–40 architecture**, while the active story remains in Season 17:
+**Narrative evidence — planned, not retrospectively completed:** The [*The Abyss of Comfort* master narrative](../series/the-abyss-of-comfort.md) establishes the following **forward Season 18–45 architecture** (where Season 45 is a **Working Blueprint — Post-Season 44**), while the active story remains in **Mid-Season 17 — The Moreg Driftwar**:
 
 | Forward arc | Documented cooperative or contested mechanism | Limit of inference |
 |---|---|---|
@@ -472,6 +474,7 @@ The very competence with which these neighbors translate one another's objection
 | **Season 31** | **Reciprocal Continuity Protocol**, with the two institutions preserving evidence of their own possible failures | Sharing records does not elevate ancestry or replace sovereign judgment |
 | **Season 39** | Reltronland calls for early risk mitigation; Depcutland requires pre-remediation provenance; the forum negotiates a **minimum interoperable response** | Agreement on limited safety steps is not universal political consensus |
 | **Season 40** | Depcutland declines an unlimited **Reltronland planetary-guarantor label** and is accused by other delegations of defending its rival | Depcutland says **“You are confusing explanation with allegiance.”** Reltronland still reserves disagreement over Depcutland's allocation framework |
+| **Season 45 *(Working Blueprint — Post-S44)*** | Routine **Reltronland–Depcutland Bilateral Continuity Summit (RDBCS)** in **Stafelnden, Kalgered** auditing civilian/family mobility, energy/water/mineral & corridor interdependence, safety/standards advocacy, independent strategic defense (3%–4% GDP scenario; nuclear/antimatter stewardship; Troncut Treaty continuity), *Reciprocal Strategic Loneliness*, *Diplomatic Intimacy Paradox*, *Trial of Three Generations*, and *Sovereign Participation Gap* | Produces three separate outputs (**Bilateral Continuity Review**, **Strategic Defense Stewardship Review**, voluntary **SPF-45**); **no unified military command**, **no permanent alliance**, **no forced participation**, and Kalgered holds no right to read bilateral secrets |
 
 Season 40 further proposes the **Twin-Pillar Concentration Paradox**: Reltronland and Depcutland together represent **51–65% of planetary market capitalization in a fluctuating forward narrative model**. Reltronland's **40% market-cap reference floor**, its **42% planetary GDP share in NCCM V6.5**, and the combined **51–65% market-cap band** are **different metrics and narrative/accounting scopes**, not substitute numbers. Their extraordinary joint economic weight does not abolish other states' specialized capabilities or autonomy.
 
@@ -514,7 +517,7 @@ The same historical record can establish **Depcutland's first missile fire** whi
 - **Protecting Depcutland's research value does not require attributing predatory intent to Reltronland.**
 - **An issue-specific Henchoway response does not identify every critic with Henchoway or collapse Henchoway into Nytherion.**
 - **Foreign perceptions of mutual support do not create a common alliance, currency, treasury or unlimited shared liability.**
-- **Forward Seasons 30–40 are planning evidence, not already completed canon events.**
+- **Forward Seasons 30–45 are planning architecture (with Season 45 explicitly marked Working Blueprint — Post-Season 44), not already completed canon events; the active series remains in Mid-Season 17.**
 
 The user-facing history is an **exceptional historical causal chain** inside a much larger high-development Asthortera, not a description of how every Asthorteran city normally functions.
 

@@ -2730,11 +2730,11 @@ Coordinated archive deposits, infrastructure maintenance, investigation, emergen
 
 # 24. Strategic Behavior and Foreign Relations
 
-## Allies
+## Strategic Counterparts & Selective Partners
 
-- Depcutland — stable rival, conditional ally, and twin-pillar counterpart after the Troncut Treaty.
-- Aurastelia.
-- Krisberia.
+- Depcutland — sovereign competitor-counterpart and twin-pillar neighbor after the Troncut Treaty (bounded issue-specific cooperation without permanent military alliance or unified command).
+- Aurastelia — diplomatic and strategic partner on bounded multilateral frameworks.
+- Krisberia — constructive bilateral partner.
 
 ## Neutral Relations
 
@@ -3228,7 +3228,7 @@ The treaty creates:
 
 - recognition of sovereignty,
 - permanent border realignment,
-- demilitarization and oversight,
+- immediate post-war demilitarization and oversight *(later evolved/amended over subsequent centuries, reconciling 1010 BAC with modern Depcutland's ratified top-tier independent military and nuclear/antimatter posture; exact amendment instruments remain **Open Canon** and form part of planned Season 45's Troncut Treaty Continuity review)*,
 - supervised Troneiput transition,
 - economic reopening,
 - political guarantees,

@@ -924,7 +924,7 @@ They disagreed on what threatened it.
 
 ### Before the crisis: sovereign, competitive, yet diplomatically unfamiliar
 
-Reltronland's **1125 BAC founding under Troner Rhett** and later completion of sovereignty **preceded the 1057 BAC Depeisit Crisis**. Its mass-institutionalized **Tron-derived creation, engineering and entrepreneurship values** were not ancestor worship; citizens could dissent from historical Tron-era methods while preserving a shared civilizational orientation.
+Reltronland's **1125 BAC founding under Troner Rhett** and later completion of sovereignty **preceded the 1057 BAC Depeisit Crisis**. Its mass-institutionalized **Tron-derived creation, engineering and entrepreneurship values** were not ancestor worship: **Troner Rhett was an outspoken critic of the destructive mature-era Tron–Cut Institutional Fracture** (in which Tron exploited Cut's absence to burn library assets and Cut exploited Tron's absence to explode production assets over IP and *Technology-Driven Competitive Displacement* disputes), choosing institutional clarity over retaliatory asset destruction (*The Founders' Corrective Inheritance*). That ancestral rupture remained a pattern inheritance rather than the sole or deterministic cause of the 1048–1030 BAC war.
 
 Prewar Reltronland was **industrially and epistemically competitive**, but its diplomatic visibility was less developed than **Aurastelia, Astrostelia and Kalgered**, which still considered the two Depeisit-descended neighbors comparatively foreign.
 

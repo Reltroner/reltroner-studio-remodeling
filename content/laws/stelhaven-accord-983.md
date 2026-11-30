@@ -48,10 +48,11 @@ The *Stelhaven Accord*—also known as the *Kalgered Convention*—stands as the
 
 ## 🕊️ Legacy
 
-The Stelhaven Accord laid the **legal groundwork** for modern diplomatic stability in Asthortera. While challenged during the Reltronland-Depcutland tensions, the core articles remained intact and continued to serve as a reference for treaties like:
-- The *Troncut Treaty* (1010 BAC)
-- The *Interplanetary Transit Accord* (1008 BAC)
+The Stelhaven Accord laid the **legal groundwork** for modern multilateral diplomatic stability in Asthortera. Building on earlier post-conflict stabilization precedents—including the *Troncut Treaty* (1010 BAC) and the *Interplanetary Transit Accord* (1008 BAC), both of which preceded the 983 BAC ratification in backward-counting BAC chronology—the Stelhaven Accord consolidated planetary diplomatic principles and later served as a reference for subsequent milestones such as:
+- The *Formation of the Global Union in Stelhaven* (844 BAC)
 - The *Treaty of Virelyn* (71 AC)
+
+> **Kalgered Geography Guardrail:** **Stelhaven** remains Kalgered's institutional capital and the ratified site of the 983 BAC Accord; it is distinct from **Neuvalden** (Kalgered's political capital) and from **Stafelnden** (the separate bilateral summit location introduced in the planned Season 45 blueprint).
 
 Even in the age of interstellar expansion, the Stelhaven Accord remains the **philosophical ancestor** of Asthortera's sentient-rights doctrine.
 

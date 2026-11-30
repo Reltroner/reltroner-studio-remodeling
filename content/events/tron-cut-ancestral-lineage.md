@@ -613,6 +613,55 @@ This distinction becomes crucial later: the descendants do not inherit a sentime
 
 ---
 
+# XI-A. THE TRON–CUT INSTITUTIONAL FRACTURE (RATIFIED CANON)
+
+> **Status:** **Ratified Canon** (superseding earlier simplified accounts that omitted the mature-era rupture between Tron and Cut).
+
+During the mature period of their institutional leadership, **Tron** and **Cut** accumulated unresolved disputes over intellectual-property circulation, licensing authority, technological competition, market displacement, archival provenance, and institutional continuity. Both men were already established institutional owners and leaders at the time; the targeted assets represented substantial long-term institutional investments rather than early-career or disposable personal possessions.
+
+Tron increasingly perceived Cut's knowledge institution as a threat to his control over the commercial and intellectual products he had spent years creating. Cut increasingly perceived Tron's expanding production and distribution ecosystem as a threat to the relevance, identity, and long-term continuity of the institution he had spent years preserving.
+
+**Mandatory Canonical Terminology:** Cut's economic fear is canonically classified as **Technology-Driven Competitive Displacement** and **Institutional Continuity Displacement Risk**, without attributing unproven unlawful pricing misconduct to Tron.
+
+## Ratified Causal Matrix (H1–H4)
+
+| Stage | Tron (Mature Enterprise & Production Owner) | Cut (Mature Library & Archival Owner) |
+| :--- | :--- | :--- |
+| **H1 — Structural Pressure** | Prolonged disputes over usage, licensing, documentation, and circulation of his created IP | Mounting concern over **Technology-Driven Competitive Displacement** driven by Tron's production and distribution dominance |
+| **H2 — Institutional Fear** | Fear of losing control over creations, commercial rights, and narrative interpretation of his work | Fear of losing institutional continuity, relevance, provenance, and identity (**Institutional Continuity Displacement Risk**) |
+| **H3 — Trust Deterioration** | Negotiations fail; Tron increasingly views Cut's archival capacity as an existential threat to his control | Negotiations fail; **after Tron burns Cut's library assets**, Cut's trust collapses completely and the dispute turns into an existential security threat |
+| **H4 — Destructive Escalation** | **Exploits Cut's absence** from the library property and deliberately burns Cut's library assets | **Exploits Tron's absence** from the production property and deliberately destroys Tron's production assets via an explosion |
+
+## Official Eight-Stage Chronology
+
+1. Growth of both institutions into mature leadership and substantial asset ownership.
+2. Increasing economic overlap, licensing disputes, knowledge-distribution friction, and rivalry over influence.
+3. Accumulation of institutional fears (IP control versus competitive displacement and continuity risk).
+4. Breakdown of negotiations and competing interpretations of commercial authority versus archival preservation.
+5. **Tron exploits Cut's absence** from Cut's library property and deliberately destroys library assets by fire.
+6. Complete collapse of Cut's trust in Tron.
+7. **Cut exploits Tron's absence** from Tron's production property and deliberately destroys production assets through an explosion.
+8. **Open declaration of sustained competitive rivalry** grounded in each brother's distinct institutional identity and strategic interests.
+
+Neither destruction emerged from a single isolated argument; both resulted from accumulated structural and psychological pressures culminating in deliberate decisions for which each actor remained responsible.
+
+## Three-Level Conflict Evolution & Non-Determinism
+
+- **Level 1 — Destructive Institutional Rivalry (Ancestral):** Tron vs. Cut (IP/continuity fracture, mutual asset destruction via exploitation of absence, and open competitive rivalry).
+- **Level 2 — Sovereign Strategic Conflict (Founding & Wartime):** **Troner Rhett** and **Cutter Glouster** inherited productive and archival capabilities while becoming **outspoken critics of Tron and Cut's destructive methods** (*The Founders' Corrective Inheritance*). Later state-era structural pressures eventually culminated in the **War of Conscience (1048–1030 BAC)**.
+- **Level 3 — Critical Competitive Coexistence (Modern & Planned Season 45):** Modern Reltronland and Depcutland manage rivalry, sovereignty, and interdependence through audit, law, diplomacy, and bounded cooperation—while applying the **Recursive Ancestral Criticism Principle** (critically examining both Tron/Cut and the founding judgments of Troner Rhett and Cutter Glouster, while leaving their own decisions open to future scrutiny).
+
+**Historical Non-Determinism Guardrail:** The *Tron–Cut Institutional Fracture* is an early institutional pattern inheritance, **NOT** the sole, direct, or deterministic cause of the **War of Conscience (1048–1030 BAC)**, and inherited strategic solitude is **NOT** genetic trauma or a biological curse. The 1048–1030 BAC war retains its own distinct historical causal chain (1057 BAC Depeisit Economic Crisis, debt rollover, trade restrictions, patent-violating exports, the Reltronepolis CEO arrest, Neiput military movements, and contemporary state decisions).
+
+## Open Canon Boundaries (Unspecified — Do Not Fabricate)
+
+Only the absence of the respective property owners and the deliberate exploitation of that absence are established canon. The following remain **Open Canon** until explicitly authored:
+- Exact dates, years, geographic locations, or elapsed interval between the burning and the explosion.
+- Whether employees or other persons were present on site, whether casualties occurred, or whether either brother intended to avoid human casualties.
+- Exact asset valuations, specific disputed license terms, formal legal consequences, or verbatim speech texts of the rivalry declaration.
+
+---
+
 # XII. THE LONG DESCENDANT ERA
 
 After Tron and Cut, their respective descendants continued through many generations.
@@ -1051,7 +1100,7 @@ They represent the moment when two ancestral tendencies became recognizable stat
 
 The two founding moments therefore belong to the same broader historical process.
 
-Neither founding father is defined primarily by a mission to "honor Tron" or "honor Cut." Their importance lies in converting inherited capabilities into sovereign institutions capable of sustaining their own populations and civilizational trajectories.
+Neither founding father is defined primarily by a mission to "honor Tron" or "honor Cut." On the contrary, **Troner Rhett and Cutter Glouster became outspoken critics of Tron and Cut's destructive institutional methods** (*The Founders' Corrective Inheritance*), converting inherited productive and archival capabilities into sovereign institutions while rejecting retaliatory asset destruction. In planned Season 45 (*Working Blueprint — Post-Season 44; Active Series Remains Mid-Season 17*), modern Reltronland and Depcutland in turn apply the **Recursive Ancestral Criticism Principle**, subjecting Troner Rhett's and Cutter Glouster's own historical judgments to critical reassessment.
 
 ---
 
@@ -1880,12 +1929,12 @@ This is the civilizational-scale evolution of the original Tron–Cut relationsh
 
 ```text
 Tron and Cut
-lived beside one another despite disagreement
+escalated from institutional disputes into mutual asset destruction (exploiting each other's absence) and open competitive rivalry
 
         ↓
 
-Their descendants
-institutionalized different survival strategies
+Troner Rhett and Cutter Glouster
+criticized Tron and Cut's destructive methods while institutionalizing distinct sovereign survival strategies
 
         ↓
 
@@ -2090,6 +2139,10 @@ Establishes a privately owned property company and becomes a technopreneur
 Cut adulthood
 
 Builds a private library and accumulates books, archives, Scopus literature, and scholarly material
+
+Mature Tron–Cut institutional era (exact date Open Canon)
+
+Accumulated IP, licensing, Technology-Driven Competitive Displacement, and Institutional Continuity Displacement Risk disputes fail negotiation; Tron exploits Cut's absence to burn library assets; Cut's trust collapses; Cut exploits Tron's absence to explode production assets; both declare open competitive rivalry (casualties, legal outcomes, and interval remain Open Canon)
 
 Subsequent generations
 
