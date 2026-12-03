@@ -12,7 +12,9 @@ published: true
 **Also known as**: *Pact of Sentient Coexistence & Void Responsibility*  
 **Signed**: Year 109 AC (Asthortera Common)  
 **Location**: Reltronepolis Central Orbital Forum, Planet Asthortera  
-**Enforced by**: **Reltronland Space Command (RSC)** under Astralis Protocol
+**Enforced by**: **Reltronland Space Command (RSC)** under sovereign treaty mandate
+
+> **Historical & Multipolar Scope Note (R-10 / R-11 / R-12):** The treaty text below is preserved as a dated historical charter (`109 AC`). Under modern Asthorteran multipolar canon, sustained treaties and interstellar coordination preserve each signatory's independent sovereignty without creating permanent unconditional geopolitical alignment or requiring ideological Astralis affiliation.
 
 ---
 

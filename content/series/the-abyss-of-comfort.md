@@ -1042,7 +1042,7 @@ The revelation proves:
 The PN5401 operation is connected to:
 1. Public Law
 2. National Strategic Law
-3. Astralis Preservation Law
+3. Existential Preservation Law *(formerly titled Astralis Preservation Law in earlier canon drafts)*
 Classification does not eliminate accountability. It changes which authority may conduct the review.
 ### Act IV — Altair’s Evaluation
 Each member presents evidence:
@@ -8775,7 +8775,7 @@ Season 42 asks whether a technically compatible, socially familiar, or commercia
 Season 43 tests the same boundary at personal scale: even sincere love is not permission, a functioning tracking device is not authorized access, and a preserved record is not proof of institutional correction. Returning to Watson and the existing Endless Library custody address transforms an intimate breach into a durable responsibility without inventing a Henchoway operation or a guaranteed romance.
 Season 44 asks two complementary questions about continued agency. In **The Lobby of Six Unwritten Futures**, the six women learn through **Discovery 44-B** that real love and a vivid private imagined future do not establish a two-sided relationship. Later at Pearlwave Coast, Evara's chosen ordinary life helps Hana contemplate **Discovery 44-A**, the distinction between conscious sufficiency and Nytherion-shaped surrender. Hana continues to love Delwyn while accepting accountability; the five cautious bounty hunters remain focused on Henchoway and Nytherion. Neither discovery requires romantic closure, a new cosmic heir or a hidden threat in every act of service.
 ```
-Reltronland remains the recurring manifestation of Astralis Pinnacle:
+Reltronland remains a recurring apex institutional anchor within the saga:
 - The place where evidence converges
 - The place where strategies are judged
 - The place where victories are audited

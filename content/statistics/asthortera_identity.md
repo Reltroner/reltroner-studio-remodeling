@@ -271,7 +271,7 @@ It is also defined by **participation in a living civilization system**.
 | **Water Surface** | **~52%** |
 | **Approx. Land Area** | **~4.503 billion km²** |
 | **Approx. Water Area** | **~4.878 billion km²** |
-| **Surface Gravity** | **~11 m/s²** |
+| **Surface Gravity** | **1 g (9.80665 m/s² reference)** |
 | **Natural Moons** | **12** |
 | **Canonical Sentient Population** | **~4.412 trillion** |
 | **Average SDI** | **0.947 / 1.000** |
@@ -463,7 +463,7 @@ The lunar system is one of the strongest planetary signatures distinguishing Ast
 
 The established structure includes:
 
-- **4 major moons**, described as Earth-sized;
+- **4 major moons** with established diameters of 6,900–7,300 km, all smaller than Earth;
 - **8 minor moons**, functioning as smaller dwarf satellites;
 - and a symbolic connection between the twelve moons and a twelve-month calendar framework.
 
@@ -538,13 +538,7 @@ Their primary visual role is often to communicate:
 
 # 10. 🪐 Surface Gravity
 
-Asthortera's established surface gravity is approximately:
-
-> **11 m/s²**
-
-This is stronger than Earth's but still compatible with long-term human and human-like habitation under Asthorteran biological and medical conditions.
-
-The larger planetary diameter does not automatically imply an extreme gravitational value because Asthortera's complete mass, density, and internal structure are not defined here through an Earth-only planetary model.
+Asthortera's established surface-gravity reference is **1 g (9.80665 m/s²)**. The [Aurioneir system](/places/aurioneira-system) records the adopted mass reference of approximately 18.37 Earth masses and the spherical density reference of approximately 1.2838 g/cm³. Internal structure remains open. Its 365-day civil year governs BAC/AC and demographic periods, while natural seasons follow the roughly 668-day astronomical revolution.
 
 The canonical gravity value should therefore be treated as an **Asthorteran planetary property**, not as a simple scaling result derived from Earth composition.
 
@@ -1377,7 +1371,7 @@ The following principles should remain stable unless explicitly revised by futur
 - Surface area: **9,381,109,394 km²**.
 - Volume: **85,415,845,262,387 km³**.
 - Approximate land-water balance: **48% land / 52% water**.
-- Surface gravity: **~11 m/s²**.
+- Surface gravity: **1 g (9.80665 m/s² reference)**.
 - Natural moons: **12**.
 - Sentient population: **~4.412 trillion**.
 - Average SDI: **0.947 / 1.000**.
@@ -1400,12 +1394,10 @@ The latest creator-defined anchors are **1030 BAC ceasefire recovery**, **1010 B
 
 The following may be developed later without invalidating the planetary foundation:
 
-- exact planetary mass;
-- average density;
-- internal planetary composition;
-- exact orbital period;
+- internal planetary composition and departures from the mass and density reference model;
+- more precise orbital parameters;
 - axial tilt;
-- rotation period;
+- the relationship between the 24-hour civil day and detailed sidereal or mean solar rotation;
 - magnetic-field structure;
 - full atmospheric chemistry;
 - exact ocean-current systems;

@@ -20,7 +20,7 @@ tags: ["temple", "spirituality", "red pill", "consciousness"]
 
 ## 📍 **Overview**
 
-The Astralis Temple is the most sacred and intellectually elevated structure in Reltronland. It functions not as a place of worship, but as a **mental refinement institution**, **ritual zone**, and **doctrinal archive** for sentient beings seeking to ascend through truth, clarity, and unyielding awareness. It is the **spiritual nerve center** of the Astralis Pinnacle philosophy.
+The Astralis Temple is a prominent spiritual sanctuary and philosophical institution in Reltronland. It functions not as a compulsory civic organ or place of worship, but as a voluntary **mental refinement institution**, **ritual zone**, and **doctrinal archive** for sentient beings who choose to explore the **Astralis Pinnacle** philosophy through truth, clarity, and discipline. Citizenship, employment, and public standing in Reltronland never require Temple participation.
 
 ---
 
@@ -186,7 +186,7 @@ To enter the **Astralis Temple**, candidates must fulfill all cognitive and ethi
 
 ---
 
-If Reltronland is the body of Astralis Pinnacle, then Astralis Temple is its **nervous system** — absorbing illusions, processing reality, and projecting truth into every node of civilization.
+Within Reltronland's broader plural civic landscape, the Astralis Temple serves as a dedicated spiritual sanctuary for willing practitioners — distinct from state governance, public law, and autonomous commercial nodes.
 
 ---
 

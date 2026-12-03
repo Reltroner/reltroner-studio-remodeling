@@ -87,11 +87,11 @@ SDI ranges are categorized into tiers:
 - Individuals found manipulating SDI inputs will face:
   - **3 million $REL fine**
   - **Revocation of all access rights**
-  - **Blacklisting from Astralis Vanguard talent pools**
+  - **Disqualification from elite strategic talent pools**
 
 ---
 
 ## 📌 Closing Insight
 > _“Skill can be learned. Status can be given. But SDI — must be built.”_
 
-SDI is the heartbeat of Reltronland’s **cyber-meritocratic system** — ensuring that power flows only to those who are truly sentient, disciplined, and worthy of building the future.
+SDI is a key institutional metric within Reltronland's **Distributed Sovereign Node Governance (DSNG)** — supporting accountability and merit-linked evaluation across public and institutional roles without equating SDI thresholds to intrinsic human worth.

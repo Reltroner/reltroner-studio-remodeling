@@ -1,20 +1,20 @@
 ---
 title: "Reltronland’s Three-Layer Legal Architecture"
-description: "A canonical institutional framework explaining how Reltronland separates public law, classified national strategic law, and Astralis preservation law to defend society, sovereignty, and existence without contradicting its cyber-meritocratic rule of law."
+description: "A canonical institutional framework explaining how Reltronland separates public law, classified national strategic law, and Existential Preservation Law to defend society, sovereignty, and existence within its Distributed Sovereign Node Governance (DSNG) rule of law."
 image: "/images/reltronland-three-layer-law.webp"
 author: "Rei Reltroner"
 date: "2026-07-30"
 published: true
 world: "Asthortera"
-category: "Reltronland · Law · Governance · National Security · Astralis"
+category: "Reltronland · Law · Governance · National Security · Existential Continuity"
 canonicalStatus: "Apex-state legal architecture canon"
 ---
 
 # ⚖️ Reltronland’s Three-Layer Legal Architecture
 
-## Public Law, National Strategic Law, and Astralis Preservation Law
+## Public Law, National Strategic Law, and Existential Preservation Law
 
-> **“Public law preserves society. Strategic law preserves sovereignty. Astralis law preserves existence.”**  
+> **“Public law preserves society. Strategic law preserves sovereignty. Existential Preservation Law preserves existence.”**
 > — Professor Altair, classified lecture on Reltronian state architecture
 
 ---
@@ -23,7 +23,7 @@ canonicalStatus: "Apex-state legal architecture canon"
 
 Reltronland is not governed by a single visible body of law.
 
-As an apex cyber-meritocratic civilization with a **Sentient Development Index of 0.984**, Reltronland treats law as an engineered architecture composed of different layers for different classes of threat.
+As an aggregate apex sovereign state organized under **Distributed Sovereign Node Governance (DSNG)** with a **Sentient Development Index of 0.984**, Reltronland treats law as an engineered architecture composed of different layers for different classes of threat.
 
 The public legal system governs ordinary civic life. A classified strategic system protects national sovereignty. A deeper preservation system responds to existential threats that can exploit public legality, international commerce, diplomacy, artificial intelligence, culture, and institutional procedure as channels of infiltration.
 
@@ -39,7 +39,7 @@ Its legal system is therefore divided into three sovereign layers:
 2. **Layer 2 — National Strategic Law**  
    Preserves national security, infrastructure, intelligence capacity, and sovereign continuity.
 
-3. **Layer 3 — Astralis Preservation Law**  
+3. **Layer 3 — Existential Preservation Law**
    Preserves civilizational existence against threats capable of weaponizing the first two layers.
 
 The layers are not competing constitutions.
@@ -93,7 +93,7 @@ It asks three separate questions:
 
 1. **Does this preserve lawful civic order?**
 2. **Does this preserve sovereign strategic continuity?**
-3. **Does this preserve Astralis against existential capture?**
+3. **Does this preserve civilizational existence against existential capture?**
 
 The relevant legal layer depends on the threat domain.
 
@@ -101,7 +101,7 @@ A theft, contract dispute, border application, workplace violation, or ordinary 
 
 Foreign espionage, covert infrastructure sabotage, strategic technology theft, or classified counterintelligence belongs to National Strategic Law.
 
-Nytherion penetration, reality-level cognitive corruption, lawful institutional capture, or a threat capable of using treaties and legitimate systems to destroy Astralis belongs to Astralis Preservation Law.
+Nytherion penetration, reality-level cognitive corruption, lawful institutional capture, or a threat capable of using treaties and legitimate systems to destroy civilizational continuity belongs to Existential Preservation Law.
 
 ---
 
@@ -140,7 +140,7 @@ Therefore:
 |---|---|---|---|---|---|
 | **Layer 1** | Public Law | Preserve society | Public | Crime, civil disputes, immigration, commerce, public administration | Rights, procedure, transparency |
 | **Layer 2** | National Strategic Law | Preserve sovereignty | Classified | Espionage, infrastructure sabotage, strategic technology theft, foreign covert action | Compartmentalization, proportionality, national resilience |
-| **Layer 3** | Astralis Preservation Law | Preserve existence | Deeply classified / existence-deniable | Nytherion infiltration, lawful capture, civilizational corruption, existential manipulation | Continuity of Astralis above compromised interfaces |
+| **Layer 3** | Existential Preservation Law | Preserve existence | Deeply classified / existence-deniable | Nytherion infiltration, lawful capture, civilizational corruption, existential manipulation | Civilizational continuity above compromised interfaces |
 
 Each layer is legal within Reltronland.
 
@@ -360,15 +360,15 @@ It means that Reltronland accepts that sovereign systems can produce conflicting
 
 ---
 
-# V. Layer 3 — Astralis Preservation Law
+# V. Layer 3 — Existential Preservation Law
 
 ## 1. Definition
 
-**Astralis Preservation Law** is the highest and most restricted legal layer of Reltronland.
+**Existential Preservation Law** is the highest and most restricted legal layer of Reltronland.
 
 Its purpose is not merely to preserve public order or national security.
 
-Its purpose is to preserve the continued existence of Astralis-aligned civilization when ordinary legal systems have become insufficient, compromised, or weaponized by an existential adversary.
+Its purpose is to preserve the continued existence of civilizational continuity when ordinary legal systems have become insufficient, compromised, or weaponized by an existential adversary.
 
 Layer 3 exists because Nytherion does not always attack from outside the law.
 
@@ -391,11 +391,11 @@ When the adversary can use legal compliance as an infiltration channel, public l
 
 ## 2. Core Principle
 
-> **Astralis Preservation Law may bypass a compromised interface, but it may not abandon the purpose of law itself.**
+> **Existential Preservation Law may bypass a compromised interface, but it may not abandon the purpose of law itself.**
 
 Its purpose is continuity, not personal power.
 
-It does not authorize unlimited action merely because an official invokes Astralis.
+It does not authorize unlimited action merely because an official invokes existential emergency.
 
 It activates only when the threat concerns:
 
@@ -404,7 +404,7 @@ It activates only when the threat concerns:
 - Nytherion penetration;
 - mass cognitive corruption;
 - reality-level information distortion;
-- destruction of Astralis continuity;
+- destruction of civilizational continuity;
 - exploitation of lower legal layers as hostile infrastructure.
 
 ---
@@ -414,10 +414,12 @@ It activates only when the threat concerns:
 Layer 3 is associated with Reltronland’s highest classified authorities, including:
 
 - the **High Sentient Authority**;
-- the **Committee of Five Astralis Strategists**;
-- the **Astralis Strategic Authority**;
+- the **Committee of Five Strategic Advisers**;
+- the **National Strategic Authority**;
 - selected continuity cells within the **Vanguard Corps**;
 - sealed constitutional and existential-integrity reviewers.
+
+Under Distributed Sovereign Node Governance (DSNG), independent private and non-state productive nodes cannot acquire Layer 2 or Layer 3 classified, coercive, or sovereign authority through economic capacity or philosophical affiliation alone; lawful public mandate is always required.
 
 Not every senior minister, judge, military commander, intelligence officer, or provincial leader has access to this layer.
 
@@ -429,7 +431,7 @@ The state assumes that concentration of total knowledge would itself create a ca
 
 ## 4. Activation Conditions
 
-Astralis Preservation Law may be activated only when all of the following are established:
+Existential Preservation Law may be activated only when all of the following are established:
 
 1. **Existential Classification**  
    The threat exceeds ordinary crime, espionage, war, or political instability.
@@ -441,7 +443,7 @@ Astralis Preservation Law may be activated only when all of the following are es
    The adversary is exploiting the legal, diplomatic, technological, or institutional system itself.
 
 4. **Continuity Necessity**  
-   Inaction would expose Astralis-aligned civilization to irreversible capture, collapse, or erasure.
+   Inaction would expose civilizational continuity to irreversible capture, collapse, or erasure.
 
 5. **Restricted Authorization**  
    The operation receives convergent approval from the relevant apex authorities.
@@ -524,7 +526,7 @@ The apex-state question is therefore not:
 
 It is:
 
-> “Can this person help preserve Astralis, and can the risk of using them be contained?”
+> “Can this person help preserve civilizational existence, and can the risk of using them be contained?”
 
 ---
 
@@ -554,7 +556,7 @@ Reltronland does not claim that its internal authorization automatically binds e
 
 A covert extraction may be:
 
-- lawful under Astralis Preservation Law;
+- lawful under Existential Preservation Law;
 - classified under National Strategic Law;
 - invisible within Public Law;
 - illegal under the foreign state’s criminal law;
@@ -586,12 +588,12 @@ National Sovereignty
 
 ↓
 
-Astralis Continuity
+Civilizational Continuity
 ```
 
 Under normal conditions, Reltronland seeks compatibility across all four levels.
 
-Under existential conditions, Astralis continuity becomes the final constraint.
+Under existential conditions, civilizational continuity becomes the final constraint.
 
 This does not mean that foreign consequences disappear.
 
@@ -626,7 +628,7 @@ Institutional Penetration Continues
 
 ↓
 
-Astralis Response Arrives Too Late
+Preservation Response Arrives Too Late
 
 ↓
 
@@ -652,7 +654,7 @@ Critical People or Knowledge Secured
 
 ↓
 
-Long-Term Astralis Continuity
+Long-Term Civilizational Continuity
 ```
 
 For Reltronland, Layer 3 action may become the **less catastrophic option**.
@@ -711,7 +713,7 @@ Under Public Law, he may remain associated with cybercrime, unauthorized access,
 
 Under National Strategic Law, his technical capability may qualify him for restricted recruitment.
 
-Under Astralis Preservation Law, he may be granted a mission-specific protected identity if his expertise is necessary to understand or counter a Nytherion-linked system.
+Under Existential Preservation Law, he may be granted a mission-specific protected identity if his expertise is necessary to understand or counter a Nytherion-linked system.
 
 His access remains compartmentalized.
 
@@ -790,7 +792,7 @@ Because it passed, he records the anomaly and follows protocol.
 |---|---|
 | Aircraft operations, visible border processing, ordinary passenger systems | **Layer 1 — Public Law** |
 | Classified passenger reclassification, secure manifests, protected research custody | **Layer 2 — National Strategic Law** |
-| Extraction of externally wanted individuals for existential anti-Nytherion purposes | **Layer 3 — Astralis Preservation Law** |
+| Extraction of externally wanted individuals for existential anti-Nytherion purposes | **Layer 3 — Existential Preservation Law** |
 
 PN5401 is therefore not a mission without law.
 
@@ -860,7 +862,7 @@ Citizens remain comfortable.
 
 Yet the civilization loses the will and clarity required to defend itself.
 
-Astralis Preservation Law exists because legal functionality is not the same as civilizational integrity.
+Existential Preservation Law exists because legal functionality is not the same as civilizational integrity.
 
 ---
 
@@ -872,7 +874,7 @@ Reltronland treats its legal architecture like a critical distributed system.
 |---|---|
 | Normal operation | Public Law |
 | Restricted administrative mode | National Strategic Law |
-| Disaster recovery / root access | Astralis Preservation Law |
+| Disaster recovery / root access | Existential Preservation Law |
 | Role-based access control | Security clearance hierarchy |
 | Audit log | Sealed legal record |
 | Fault isolation | Compartmentalization |
@@ -971,7 +973,7 @@ When the existential condition ends:
 - public systems resume authority wherever safe;
 - sealed actions remain subject to historical accountability.
 
-Astralis Preservation Law protects the future of law.
+Existential Preservation Law protects the future of law.
 
 It cannot legitimately replace all law forever.
 
@@ -993,7 +995,7 @@ Reltronland’s citizens may describe an event differently depending on access l
 
 > “A high-value fugitive and a hostile-system specialist were transferred into controlled research custody.”
 
-## Astralis Authority Understanding
+## Existential Preservation Perspective
 
 > “Two necessary cognitive assets were removed from compromised jurisdictions before Nytherion could absorb, silence, or redirect them.”
 
@@ -1075,11 +1077,11 @@ To preserve consistency, the three-layer system should not be interpreted as mea
 - every secret operation is automatically moral;
 - foreign legal systems are irrelevant;
 - public law is fake;
-- all officials know about Astralis Preservation Law;
+- all officials know about Existential Preservation Law;
 - high SDI makes abuse impossible;
 - every fugitive becomes innocent after Reltronland recruits them;
 - every hacker receives unlimited immunity;
-- Astralis is a rhetorical excuse for private ambition;
+- existential emergency is a rhetorical excuse for private ambition;
 - secrecy is inherently superior to transparency.
 
 The correct interpretation is:
@@ -1122,7 +1124,7 @@ Each character acts from a different legal horizon.
 
 A foreign government may accurately accuse Reltronland of violating its sovereignty.
 
-Reltronland may accurately respond that the operation was necessary under Astralis Preservation Law.
+Reltronland may accurately respond that the operation was necessary under Existential Preservation Law.
 
 Both positions can be internally valid.
 
@@ -1132,7 +1134,7 @@ Because secrecy is powerful, Nytherion may attempt to infiltrate the very instit
 
 This creates a critical question:
 
-> **Who preserves Astralis when the preservation system itself becomes compromised?**
+> **Who preserves civilizational integrity when the preservation system itself becomes compromised?**
 
 ## 5. The Price of Apex Responsibility
 
@@ -1152,7 +1154,7 @@ Public Law maintains the visible life of society.
 
 National Strategic Law protects sovereign systems that cannot survive full exposure.
 
-Astralis Preservation Law defends existence when hostile forces turn legality, comfort, trade, diplomacy, and institutional procedure into weapons.
+Existential Preservation Law defends existence when hostile forces turn legality, comfort, trade, diplomacy, and institutional procedure into weapons.
 
 Delwyn’s entry is therefore not best understood as ordinary illegal smuggling.
 
@@ -1170,7 +1172,7 @@ The final canon is:
 >
 > **An action may be illegal to another jurisdiction without being lawless inside Reltronland.**
 >
-> **Public procedure governs normal civilization. Strategic authority governs sovereign danger. Astralis Preservation Law governs the moment when existence itself becomes the contested system.**
+> **Public procedure governs normal civilization. Strategic authority governs sovereign danger. Existential Preservation Law governs the moment when existence itself becomes the contested system.**
 
 ---
 
@@ -1178,8 +1180,8 @@ The final canon is:
 
 > **Public law preserves society.**  
 > **Strategic law preserves sovereignty.**  
-> **Astralis law preserves existence.**
+> **Existential Preservation Law preserves existence.**
 >
-> **When Nytherion walks through the legal gate, Astralis must possess a door the Abyss cannot see.**
+> **When Nytherion walks through the legal gate, Reltronland must possess a lawful preservation door the Abyss cannot see.**
 
 **Let Astralis protect the law, the civilization behind the law, and the existence that makes law meaningful.**

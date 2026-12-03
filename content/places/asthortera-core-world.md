@@ -22,7 +22,7 @@ It is a planet of **civilizational reinvention**.
 
 Across the galaxy, Asthortera is viewed as the place where stagnant, collapsed, exiled, or displaced civilizations attempt to rebuild themselves through clarity, education, discipline, and conscious evolution.
 
-It is the birthplace of **Reltronland**, the dominant apex nation of Asthortera and the strongest institutional manifestation of Astralis-aligned civilization.
+It is the birthplace of **Reltronland**, the modern aggregate apex sovereign state of Asthortera organized under **Distributed Sovereign Node Governance (DSNG)** — shaped by Astralis philosophy while coexisting with independent peer civilizations that resist Nytherion through their own institutions and values.
 
 Asthortera is not perfect.
 It is awake, contested, ambitious, and constantly tested by the tension between **Astralis** and **Nytherion Abyss**.
@@ -62,7 +62,7 @@ Asthortera must therefore be understood first through its own internal civilizat
 | **Volume**                        | 85,415,845,262,387 km³                                       |
 | **Land Surface**                  | ~48% (~4.503 billion km²)                                    |
 | **Water Surface**                 | ~52% (~4.878 billion km²)                                    |
-| **Surface Gravity**               | ~11 m/s²                                                     |
+| **Surface Gravity**               | 1 g (9.80665 m/s² reference)                                                     |
 | **Natural Moons**                 | 12                                                           |
 | **Galactic Region**               | Central Worlds Belt                                          |
 | **Quadrant**                      | South-Central                                                |
@@ -95,7 +95,7 @@ Its established planetary measurements are:
 - **Volume:** 85,415,845,262,387 km³
 - **Land surface:** ~48%, or approximately 4.503 billion km²
 - **Water surface:** ~52%, or approximately 4.878 billion km²
-- **Surface gravity:** ~11 m/s²
+- **Surface gravity:** 1 g (9.80665 m/s² reference)
 - **Natural moons:** 12
 
 Using Earth only as an external scale benchmark, these values correspond approximately to:
@@ -204,7 +204,7 @@ Asthortera is orbited by **12 natural satellites**.
 
 The established lunar system includes:
 
-- **4 major moons**, described as Earth-sized;
+- **4 major moons** with established diameters of 6,900–7,300 km, all smaller than Earth;
 - **8 minor moons**, functioning as smaller dwarf satellites;
 - and a symbolic relationship between the twelve moons and the twelve-month calendar framework.
 
@@ -374,9 +374,9 @@ The earlier “40–44 years” demographic range should be treated only as an o
 
 ### Gravity and Biological Adaptation
 
-Asthortera's established surface gravity is approximately **11 m/s²**.
+Asthortera's established surface-gravity reference is **1 g (9.80665 m/s²)**.
 
-Its human and human-like populations remain physically healthy under this environment through the interaction of long-term biological adaptation and advanced civilization systems.
+The recorded biological and medical traits reflect long habitation and advanced civilizational systems.
 
 Relevant adaptations include:
 
@@ -395,7 +395,7 @@ Established average adult heights remain approximately:
 - **Male:** 174.8 cm
 - **Female:** 162.4 cm
 
-The larger planetary diameter should not be interpreted through a simple “Earth composition multiplied upward” assumption. Asthortera's exact planetary mass, average density, and internal composition remain separate physical-canon variables.
+The [Aurioneir system](/places/aurioneira-system) records a mass reference of approximately 18.37 Earth masses and a spherical density reference of about 1.2838 g/cm³. Internal composition and any departures from the reference model remain open. The 24-hour civil day and 365-day civil year are distinct from the planet's roughly 668-day astronomical revolution.
 
 The canonical surface-gravity value is therefore treated as an established Asthorteran planetary property.
 
@@ -1083,7 +1083,7 @@ The following planetary properties are established unless explicitly revised by 
 - Surface area: **9,381,109,394 km²**.
 - Volume: **85,415,845,262,387 km³**.
 - Approximate surface balance: **48% land / 52% water**.
-- Surface gravity: **~11 m/s²**.
+- Surface gravity: **1 g (9.80665 m/s² reference)**.
 - Natural moons: **12**.
 - Sentient population: **~4.412 trillion**.
 - Average planetary SDI: **0.947 / 1.000**.

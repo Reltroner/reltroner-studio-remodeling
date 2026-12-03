@@ -18,8 +18,8 @@ Asthortera is a battleground of ideology, energy, and evolution — where consci
 
 ## II. Factions and Nations
 
-### 🌟 Reltronland — "The Manifestation of Astralis Pinnacle"
-- **Government Type:** Cyber-meritocratic Republic
+### 🌟 Reltronland — A Rebellious Sovereign State
+- **Government Type:** Distributed Sovereign Node Governance (DSNG)
 - **Capital:** Reltralia
 - **Philosophy:** Red Pill Realism, Self-discipline, Sentient Development
 - **Key Symbols:** Skyscrapers, white-collar uniforms, national Castella cake

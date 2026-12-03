@@ -34,7 +34,7 @@ image: "/images/clarity-bank-of-reltronland.webp"
 ## Role in Reltronland’s Financial Ecosystem
 
 - **CBR** is the premier *civic-commercial bank*; open to all citizens, organizations, and public projects.
-- **RACB** (Reltronland Astralis Central Bank) governs monetary policy and currency issuance, while CBR delivers trust-based, auditable banking and investment services at all scales.
+- **RCB** (Reltronland Central Bank; formerly referenced as RACB) governs monetary policy and currency issuance, while CBR delivers trust-based, auditable banking and investment services at all scales.
 - **CBR** stands as the public face of Red Pill economics – a safeguard against financial illusion, corruption, and comfort-based stagnation.
 
 ---
@@ -146,7 +146,7 @@ The principal clarity-driven bank of Reltronland, serving as the public and comm
 The **Clarity Bank of Reltronland (CBR)** is not the central bank, but the leading commercial, civic, and trust-based bank in the nation.  
 CBR provides financial clarity, transparency, and merit-based services to all layers of society—individuals, organizations, civic groups, and the state.
 
-- **RACB (Reltronland Astralis Central Bank):** The sovereign authority for currency issuance, macroeconomic policy, and systemic stability.  
+- **RCB (Reltronland Central Bank):** The sovereign authority for currency issuance, macroeconomic policy, and systemic stability.
   – *Analogy: The Fed (US), ECB (EU), BI (Indonesia), Bank of England.*
 - **CBR:** The operational heart of daily finance—where citizens save, invest, borrow, manage assets, and grow social capital.  
   – *Analogy: DBS, ICBC, UOB, HSBC, BCA, Mandiri, but with maximum transparency and Red Pill ethics.*
@@ -165,7 +165,7 @@ CBR provides financial clarity, transparency, and merit-based services to all la
 ## 3. Analogy Table – CBR vs RACB vs Real-World Banks
 
 Comparison of two core financial institutions in **Reltronland**:  
-RACB = Reltronland Astralis Central Bank  
+RCB = Reltronland Central Bank
 CBR = Civic Bank of Reltronland
 
 ---

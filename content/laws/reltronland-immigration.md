@@ -231,7 +231,7 @@ Below are the most critical immigration violations in Reltronland and their corr
 ---
 
 ## 🧾 Introduction
-The **Reltronian Naturalization Oath** is a solemn declaration made by all new citizens of Reltronland. It is not merely a procedural formality — it is a ritual of ideological alignment. Taking the oath symbolizes the official rebirth of an individual into the philosophy, discipline, and reality of the **Astralis Pinnacle**.
+The **Reltronian Naturalization Oath** is a solemn civic declaration made by all new citizens of Reltronland. It affirms commitment to constitutional law, anti-feudal integrity, and public accountability — without requiring compulsory spiritual or ideological affiliation with Astralis Pinnacle.
 
 > _“To swear this oath is to transcend comfort, illusion, and weakness — and to step forward into the future of sentient excellence.”_
 
@@ -253,7 +253,7 @@ Before taking this oath, candidates must:
 > 
 > That I relinquish all ties, loyalties, and illusions of my former citizenship, and now devote my consciousness, skill, and ambition to the advancement of Reltronland.
 >
-> That I accept the way of **Astralis Pinnacle**, and shall uphold its principles without compromise: clarity over comfort, discipline over distraction, reality over delusion.
+> That I uphold Reltronland's constitutional law, civic accountability, and anti-feudal principles: clarity over manipulation, integrity over corruption, and respect for lawful sovereign order.
 >
 > That I shall serve this nation not only with labor and innovation, but with unwavering honesty, ethical excellence, and resilience in the face of fear.
 >
@@ -263,7 +263,7 @@ Before taking this oath, candidates must:
 >
 > And that I shall rise — every day — not merely to survive, but to build, protect, and elevate the destiny of Reltronland.
 >
-> _So I vow, before the Tribunal and the light of Astralis._
+> _So I vow, before the Citizenship Tribunal and the Constitution of Reltronland._
 
 ---
 
@@ -283,7 +283,7 @@ This oath is designed not to command obedience — but to awaken clarity. To be 
 ## VII. Closing Doctrine
 > _“Entry into Reltronland is not a right — it is a declaration of readiness to contribute to the peak of civilization.”_
 
-This act reflects Reltronland’s role as the **embodiment of Astralis Pinnacle**, where immigration is a **ritual of merit, not mercy.**
+This act reflects Reltronland’s merit-linked civic immigration standards under Distributed Sovereign Node Governance, without conditioning naturalization or basic human dignity on religious or philosophical affiliation.
 
 ## 📌 Final Thoughts
 💡 **Not everyone can enter Reltronland — only those destined to elevate it.**  
@@ -301,7 +301,7 @@ This act reflects Reltronland’s role as the **embodiment of Astralis Pinnacle*
 ## 📘 Overview
 The **Reltronian Integration Pact (RIP)** is a mandatory civil and ethical agreement signed by all newly naturalized citizens and long-term residents of Reltronland. This pact is not ceremonial — it is binding and enforceable under the **Reltronland Social Harmony Framework**.
 
-Where the **Naturalization Oath** is a personal vow of allegiance, the RIP is a societal contract — a mutual agreement between the individual and the state to uphold the values, behaviors, and disciplines that sustain the Astralis Pinnacle civilization.
+Where the **Naturalization Oath** is a civic vow of constitutional allegiance, the RIP is a lawful civil contract — a mutual agreement between the resident and the state to uphold legal accountability, public safety, and anti-capture standards.
 
 ---
 
@@ -353,8 +353,7 @@ Where the **Naturalization Oath** is a personal vow of allegiance, the RIP is a 
 ## 🔺 Final Declaration
 > _"Reltronland is not a place I enter — it is a system I choose to uphold."
 >
-> By signing this pact, I confirm my commitment to align my lifestyle, intention, and contribution 
-with the philosophy of the Astralis Pinnacle._
+> By signing this pact, I confirm my commitment to uphold Reltronland's constitutional law, civic accountability, and anti-capture standards._
 
 ---
 
@@ -371,9 +370,9 @@ with the philosophy of the Astralis Pinnacle._
 ---
 
 ## 📘 Overview
-The **Loyalty & Integration Examination (LIE)** is the final gate before a resident of 
-Reltronland becomes a full citizen. It is a **multi-layered psycho-ideological assessment** 
-designed to verify the applicant’s internal alignment with the core values of the Astralis Pinnacle.
+The **Loyalty & Integration Examination (LIE)** is the final civic gate before a resident of
+Reltronland becomes a full citizen. It is a **multi-layered civic and behavioral assessment**
+designed to verify constitutional literacy, anti-capture awareness, and lawful civic readiness — not compulsory ideological or spiritual conformity.
 
 This exam is not just a test — it is a mirror. A revelation of whether the individual truly 
 embodies the spirit of discipline, honesty, and mental clarity required to thrive in Reltronland.
@@ -385,9 +384,9 @@ embodies the spirit of discipline, honesty, and mental clarity required to thriv
 ## 🧩 Structure of the Exam
 
 ### Phase I: Philosophical Alignment Survey
-- Evaluates understanding and internalization of Astralis vs Nytherion philosophy
-- Includes narrative scenarios and moral dilemmas
-- Scored by **Astralis Algorithmic Concordance Index (AACI)**
+- Evaluates civic literacy regarding Reltronland's anti-capture laws and counter-manipulation safeguards (without requiring personal Astralis affiliation)
+- Includes narrative scenarios and ethical dilemmas
+- Scored by **Civic Readiness Concordance Index (CRCI)**
 
 ### Phase II: Behavioral Simulation Module
 - AI-generated simulations of workplace, leadership, and social conflict
@@ -556,7 +555,7 @@ Only those who walk in clarity may walk its streets.
 ---
 
 **Issued by:** Reltronland Citizenship Tribunal (RCT)  
-**Monitored by:** Astralis Integrity Network (AIN)
+**Monitored by:** Civic Integrity Network (CIN)
 
 ![Anti-Feudal Law Enforced](/images/anti-feudal-law.webp)
 

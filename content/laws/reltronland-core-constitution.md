@@ -11,7 +11,7 @@ image: "/images/reltronland-core-constitution.webp"
 
 > "Built not by bloodline, but by principle. Defended not by weapons, but by clarity." — Founding Doctrine
 
-This is the **spiritual and structural backbone** of the civilization known as **Reltronland**. The constitution is not a set of legalese—it is a **living doctrine** that binds all governance, institutions, education, and sentient behavior within its border and beyond.
+This is the **ethical and structural legal backbone** of **Reltronland**. Within Reltronland's Distributed Sovereign Node Governance (DSNG), the constitution binds public governance, statutory accountability, and anti-feudal rights independently of personal spiritual or ideological affiliation.
 
 ---
 
@@ -51,8 +51,8 @@ This is the **spiritual and structural backbone** of the civilization known as *
 - All algorithmic decision-making must be paired with moral transparency.
 
 ## IX. Civil Reflection Rites
-- Citizens reflect publicly and spiritually on their progress twice a year.
-- This act serves as **both confession and calibration**.
+- Reltronland maintains twice-yearly public civic reflection traditions for voluntary personal and institutional calibration.
+- Participation in spiritual rites is never a precondition for legal rights, citizenship, or ordinary dignity.
 
 ## X. Perpetual Worldbuilding
 - Reltronland is never “finished.”
@@ -73,10 +73,10 @@ We, the creators and citizens of Reltronland, declare this constitution as the f
 
 ## II. Article 1: The Nature of Dual Existence
 
-Reltronland exists in two fundamental states:
+Reltronland exists in two distinct contexts that must not be conflated:
 
-* **1.1 Fictional Sovereignty** – As the central superpower in the Asthortera universe, Reltronland stands as a bastion of meritocracy, sentient development, and resistance against illusionary comfort.
-* **1.2 Digital Reality** – As a functional sovereign micro-nation manifested through digital platforms, applications, repositories, and operational systems authored under the Reltroner identity.
+* **1.1 Fictional Sovereignty** – As an aggregate apex state in the Asthortera universe organized under **Distributed Sovereign Node Governance (DSNG)**, Reltronland maintains lawful public institutions, independent productive nodes, anti-feudal accountability, and ordinary civic dignity.
+* **1.2 Digital Creator Charter** – As a symbolic studio manifesto authored under the Reltroner identity across repositories, lore archives, and software projects. Participation in Reltroner Studio's digital ecosystem is a voluntary creator covenant and does **not** constitute physical Asthorteran citizenship law or literal state jurisdiction.
 
 ## III. Article 2: Manifestations of the Nation
 
@@ -174,8 +174,7 @@ We do not declare war on existing states, systems, or societies. But we **withdr
 
 ## ✨ Closing Statement
 
-Reltronland is not a rebellion.
-Reltronland is **a replacement for what has stopped evolving.**
+Reltronland is not reckless disorder — it is a rebellious sovereign state that challenges stagnation and inherited capture to build durable alternatives.
 
 ---
 
@@ -233,7 +232,7 @@ Every digital citizen is a sovereign individual, united not by location—but by
 
 ---
 
-🕊️ Drafted and sustained under the Astralis Pinnacle Doctrine.
+🕊️ Historically influenced by Astralis Pinnacle philosophy; enforced as Reltronland's sovereign anti-feudal constitutional law.
 
 ![Anti-Feudal Law Enforced](/images/anti-feudal-law.webp)
 

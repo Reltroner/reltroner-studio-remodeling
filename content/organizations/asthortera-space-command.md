@@ -963,7 +963,7 @@ It provided:
 ### Funding
 
 - **ASC:** Member-state contributions and public systems
-- **RSC:** Sovereign resource rights, Astralis Bonds, licensing, and independent revenue
+- **RSC:** Sovereign resource rights, Sovereign Strategic Bonds, licensing, and independent revenue
 
 ## 12.3 Secession in 47 BAC
 

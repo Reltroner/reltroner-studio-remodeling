@@ -76,7 +76,7 @@ The culinary and immersive food division that bridges the world of fiction with 
 
 > *"To build a legacy that survives stagnation, one must not only create — but also protect, fund, and evolve."*
 
-Reltroner Studio Holdings serves as the manifestation of Astralis Pinnacle in organizational form: radical, merit-based, multidimensional, and eternally progressing.
+Reltroner Studio Holdings operates as an independent multidimensional enterprise inspired by Astralis principles of merit, clarity, and long-horizon building, while maintaining its own corporate governance distinct from state institutions.
 
 ---
 

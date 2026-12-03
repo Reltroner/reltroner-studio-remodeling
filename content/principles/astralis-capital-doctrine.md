@@ -1,6 +1,6 @@
 ---
 title: "💎 Astralis Capital Doctrine"
-description: "The supreme philosophical code guiding all economic and fiscal behavior in Reltronland — replacing greed-driven capitalism with clarity-based capital stewardship."
+description: "A Reltronland philosophical capital-stewardship framework influenced by Astralis Pinnacle — emphasizing clarity, circulation, and sentient uplift alongside independent private enterprise under Distributed Sovereign Node Governance."
 author: "Rei Reltroner"
 date: "2025-05-14"
 tags: \["Astralis Doctrine", "Reltronland", "Capital Philosophy", "Clarity Economics", "Post-Capitalism"]
@@ -14,8 +14,8 @@ image: "/images/astralis-capital-doctrine.webp"
 
 ## I. Core Purpose
 
-The **Astralis Capital Doctrine** is the highest moral-economic framework of Reltronland.
-It redefines capital not as accumulation of wealth, but as **amplification of clarity**.
+The **Astralis Capital Doctrine** is an influential moral-economic philosophy in Reltronland. Within Reltronland's Distributed Sovereign Node Governance (DSNG), it articulates ethical principles of capital stewardship rather than serving as a compulsory state creed or replacing statutory public law.
+It redefines capital not as passive hoarding, but as **amplification of clarity**.
 
 > “Capital is not what you store. It’s what you refine, share, and evolve.”
 
@@ -95,12 +95,12 @@ To prevent hoarding and economic decay:
 
 ---
 
-## VI. Astralis-Informed Economic Agents
+## VI. Economic Stewardship and Review
 
 Every major system (RXS, Fiscal Grid, HRM Payroll, SDI Uplift Engine) is monitored by:
 
 * **Clarity Watchdogs**: AI+Human hybrid ethics review teams
-* **Astralis Simulators**: Forecast emotional-economic impact before deployment
+* **Economic Impact Simulators**: Forecast emotional-economic impact before deployment
 * **Purpose Auditors**: Manual review of high-capital decisions based on resonance reports
 
 ---

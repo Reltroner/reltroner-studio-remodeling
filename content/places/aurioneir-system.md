@@ -21,6 +21,7 @@ A star system pulsing with ancient energy and sentient ambition located in the H
 ![aurioneir](/images/aurioneira.webp)
 
 * **Type:** G1V Yellow Main Sequence
+* **Mass:** 1.05 solar masses
 * **Diameter:** \~1.12x Sun
 * **Surface Temp:** 5,920 K
 * **Stellar Lifespan:** \~10.2 billion years
@@ -134,14 +135,23 @@ A star system pulsing with ancient energy and sentient ambition located in the H
 
 * **Type:** Super Earth (12 Moons)
 * **Diameter:** 54646 km
-* **Mass:** 14.3 × Earth
-* **Gravity:** 12.5 m/s²
+* **Adopted mass reference:** Approximately 18.37 Earth masses
+* **Surface gravity reference:** 1 g (9.80665 m/s²)
+* **Civil day and year:** 24 hours and 365 civil days
 * **Core Concept:** Core of culture, philosophy, rebellion.
 * **Narrative Function:** Birthplace of Reltronland and Astralis-Nytherion conflict.
 * **Strategic Use:** Civilizational epicenter.
 * **Orbital Distance:** 1.52 AU  
-* **Orbital Period:** 525 days  
+* **Astronomical revolution:** Approximately 668 civil days
 * **Notes:** Habitable Super Earth; capital of sentient civilization  
+
+#### Established canon, reference calculations and open questions
+
+Asthortera is a rocky planet in an independent universe. Its assigned size, gravity reference, civil day, orbital distance, revolution and Aurioneir's assigned properties are the established anchors. The civil year keeps twelve moon-named months. Economies, ages and BAC/AC records use that civil calendar. Natural seasons follow the astronomical revolution and drift against civil dates.
+
+For Earth-scale comparison, take G = 6.67430 × 10⁻¹¹ m³ kg⁻¹ s⁻², 1 Earth mass = 5.9722 × 10²⁴ kg, 1 solar mass = 1.98847 × 10³⁰ kg, and 1 AU = 149,597,870,700 m. With radius R = 27,323 km, the spherical Newtonian model gives M = gR²/G ≈ 1.09691181956 × 10²⁶ kg and mean density M/(4πR³/3) ≈ 1.2838 g/cm³. The Kepler reference P = 2π√(a³/[G(M★ + M)]) gives 667.96 civil days at 1.52 AU. The relative incident flux is 1.15/1.52² ≈ 0.49775. These calculations assign neither internal composition nor surface climate.
+
+Open Physical Canon includes the internal mechanisms, the sidereal versus mean solar distinction, detailed lunar orbits and the following reference tensions. With a solar effective temperature of 5,772 K, a blackbody comparison using 1.12 solar diameters and 5,920 K gives about 1.388 solar luminosities against the assigned 1.15. With a circular orbit and negligible moon mass, Nytrion's 333-day period places it at roughly 0.91 of the reference Hill radius. Ordinary prograde stability assumptions do not establish its actual dynamics. Both tensions stay open, and the assigned stellar values and lunar periods stand. This model does not revise the other planets.
 
 ### 🌬️ 5. **Celdronyx** — *The Storm Crown Giant*
 

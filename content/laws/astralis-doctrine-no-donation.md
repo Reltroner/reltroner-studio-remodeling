@@ -1,6 +1,6 @@
 ---
-title: "Astralis Doctrine – No Donation Policy"
-description: "An official declaration of the strict no-donation spiritual principle within the Astralis Pinnacle Temple of Reltronland."
+title: "Temple of Astralis — No Donation Policy"
+description: "The internal spiritual no-donation discipline practiced within the Temple of Astralis — distinct from compulsory state law or public civic status in Reltronland."
 slug: "astralis-doctrine-no-donation"
 author: "Reltroner Studio"
 date: "2025-07-09"
@@ -13,7 +13,7 @@ tags: [astralis, doctrine, redpill, donation, policy]
 
 ---
 
-# 🟥 Astralis Doctrine: The No Donation Policy
+# 🟥 The Temple’s No Donation Policy
 
 The **Astralis Pinnacle** stands not as a place to receive, but as a monument to _absolute internal awakening_.
 
@@ -21,7 +21,7 @@ The **Astralis Pinnacle** stands not as a place to receive, but as a monument to
 
 > “You don’t give to the Temple. You give to yourself. The Temple will never beg nor receive. Only the weak do.”
 
-In **Reltronland**, any attempt to donate, contribute, or give alms to the Astralis Temple is considered a **severe violation of the Red Pill Ethos**. This policy is not merely cultural, but **spiritual and constitutional**.
+Within the **Temple of Astralis**, any attempt to donate, contribute, or give alms to the Temple is considered a **violation of Temple spiritual discipline**. This rule governs voluntary Temple participation and internal sanctuary conduct — it is a **spiritual and institutional Temple code**, not a compulsory state religious law governing civic standing or ordinary public rights in Reltronland.
 
 ---
 
@@ -35,8 +35,8 @@ In **Reltronland**, any attempt to donate, contribute, or give alms to the Astra
 
 ## 🚫 Legal & Ritual Enforcement
 
-> In Astralis Territories, donation is not a virtue—it is a **distortion** of true will.  
-> Contribution must emerge from *clarity*, not illusionary charity.
+> Within Temple sanctuaries, donation is not a virtue—it is a **distortion** of spiritual discipline.
+> Sanctuary contribution must emerge from *clarity*, not illusionary charity.
 
 ---
 
@@ -58,7 +58,7 @@ In **Reltronland**, any attempt to donate, contribute, or give alms to the Astra
 
 🔹 **Repeated offense**  
 > 🔁 Trigger: Multiple donations over time  
-> 🚷 Consequence: **Permanent banishment** from Astralis Territories
+> 🚷 Consequence: **Permanent exclusion** from Temple sanctuaries (without revoking public civil rights or national citizenship)
 
 ---
 

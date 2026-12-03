@@ -162,7 +162,7 @@ Publicly, Hargenbor is known as:
 
 Strategically, however, Hargenbor holds a deeper and more dangerous role:
 
-> **Hargenbor is the primary geopolitical proxy through which Nytherion Abyss projects influence against Reltronland, the state-level manifestation of Astralis Pinnacle.**
+> **Hargenbor is a legitimate sovereign maritime nation whose strategic geography and comfort-centered vulnerabilities are exploited by Henchoway and localized Nytherion pressures as an asymmetric counterweight against Reltronland and other independent Asthorteran states.**
 
 This does not make Hargenbor an illegal state, a collapsed puppet, or a civilization destined for destruction. Hargenbor remains a legitimate sovereign nation, internationally recognized, culturally rich, economically productive, and legally represented within the planetary diplomatic order of Asthortera.
 
@@ -1871,7 +1871,7 @@ Hargenbor is a sovereign loop-coast maritime civilization of Asthortera, renowne
 
 It is publicly known as the Guardian of the Central Seas and internationally recognized as a legitimate member of the United Assembly of Asthortera.
 
-However, beneath its legal sovereignty and admired beauty, Hargenbor functions as the primary geopolitical proxy of Nytherion Abyss. Nytherion does not seek to destroy Hargenbor. It cultivates Hargenbor as a beautiful, competitive, maritime counterweight against Reltronland, the direct state-level manifestation of Astralis Pinnacle.
+However, beneath its legal sovereignty and admired beauty, Hargenbor's maritime position and comfort-centered vulnerabilities are actively exploited by Henchoway and localized Nytherion pressures. Nytherion does not seek to destroy Hargenbor, nor does Henchoway own the entire sovereign state; rather, adversarial actors attempt to cultivate Hargenbor as a beautiful, competitive maritime counterweight against Reltronland — Asthortera's modern aggregate apex state — and against independent civic resilience across the planet.
 
 Through Hargenbor, Nytherion gains leverage over:
 

@@ -11,7 +11,7 @@ world: "Asthortera"
 country: "Reltronland"
 category: "Reltronland · Law · Economic Integrity · Commercial Ethics · SDI Governance"
 sourceOfTruth: "Reltronland — Country Profile"
-canonicalStatus: "Upgraded with current Reltronland Country Profile doctrine, SDI framework, cyber-meritocratic economy, anti-illusion commerce, and dignity-based labor principles"
+canonicalStatus: "Upgraded with current Reltronland Country Profile doctrine, SDI framework, Distributed Sovereign Node Governance (DSNG), anti-illusion commerce, and dignity-based labor principles"
 ---
 
 # 💼 No-Tipping & Anti-Charity Commercial Act (NTACCA)
@@ -32,7 +32,7 @@ The act exists to protect the central Reltronland principle that economic life m
 - public trust in pricing;
 - and the rejection of illusion-based economic behavior.
 
-Reltronland is a civilization of **Astralis Pinnacle**, **cyber-meritocracy**, **anti-illusionism**, **sentient development**, and **structural clarity**. Its economy does not treat emotional pressure as an acceptable commercial tool.
+Reltronland is a sovereign civilization organized under **Distributed Sovereign Node Governance (DSNG)**, shaped by **Astralis Pinnacle** philosophy, **anti-illusionism**, **sentient development**, and **structural clarity**. Its economy does not treat emotional pressure as an acceptable commercial tool.
 
 In Reltronland, no worker should need tips to survive, no merchant should hide labor costs behind customer guilt, and no charity should be inserted into a purchase flow as a psychological trap.
 
@@ -42,13 +42,13 @@ In Reltronland, no worker should need tips to survive, no merchant should hide l
 
 This upgraded edition aligns NTACCA with the current **Reltronland — Country Profile**.
 
-The source-of-truth profile defines Reltronland as an apex cyber-meritocratic civilization built on clarity, disciplined growth, meritocratic value creation, anti-illusionism, and sentient development. Reltronland's institutions, economy, public culture, digital systems, labor allocation, and civic services are designed to resist stagnation and convert pressure into coherent progress.
+The source-of-truth profile defines Reltronland as an apex sovereign state organized through **Distributed Sovereign Node Governance (DSNG)**, combining autonomous productive nodes with lawful public institutions built on clarity, disciplined growth, meritocratic value creation, anti-illusionism, and sentient development. Reltronland's institutions, economy, public culture, digital systems, labor frameworks, and civic services are designed to resist stagnation and convert pressure into coherent progress.
 
 The following source-of-truth principles are especially relevant to NTACCA:
 
 | Country Profile Principle | NTACCA Interpretation |
 |---|---|
-| **Cyber-Meritocratic Republic** | Compensation must be structured, measurable, and merit-linked. |
+| **Distributed Sovereign Node Governance (DSNG)** | Compensation across public and private employers must be structured, measurable, and lawfully transparent. |
 | **SDI 0.984** | Commercial systems must improve dignity, clarity, and civic maturity. |
 | **Near-zero unemployment through purpose-aligned labor** | Workers should not depend on random customer generosity. |
 | **Universal access to essential services** | Aid must be systemic, not checkout-based pity. |
@@ -796,7 +796,7 @@ in cooperation with:
 - Labor Merit Standards Office;
 - Public Interface Ethics Directorate;
 - Civic Anti-Illusion Commission;
-- and local cyber-meritocratic commerce councils.
+- and local merit-standards commerce councils.
 
 The enforcement system is automated where possible and human-reviewed where context matters.
 

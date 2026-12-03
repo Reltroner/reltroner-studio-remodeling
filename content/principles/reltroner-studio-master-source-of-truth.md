@@ -2,10 +2,10 @@
 title: "Reltroner Studio — Master Apex Architecture, Operating, Narrative, Branding, and Worldbuilding Constitution"
 description: "Binding Apex Source of Truth for Creative Compound Systems, Civilizational Simulation, Canon Architecture, Narrative Modes, Brand Positioning, Distribution, Studio Operations, and Long-Term Worldbuilding"
 author: "Rei Reltroner"
-version: "2.3"
+version: "2.4"
 status: "Binding Apex Source of Truth"
 date: "2026-10-07"
-lastUpdated: "2026-11-17"
+lastUpdated: "2026-12-01"
 published: true
 image: "/images/reltroner-studio-master-source-of-truth.webp"
 tags:
@@ -114,6 +114,8 @@ Changes to this master document should happen only when:
 5. a major narrative or operating principle matures.
 
 Changes should be explicit, documented, and versioned.
+
+The revision of 1 December 2026 integrates creator decisions R-01 through R-14. The physical, narrative, institutional and communication clauses below supersede conflicting earlier descriptions within that scope. The [Communication Framework](/principles/reltroner-studio-communication-framework) governs reader-facing implementation under this constitution. Ratified numerical accounts remain in the [active NCCM ledger](https://github.com/Reltroner/reltroner-studio/blob/main/data/asthortera/nccm-v6-active-cross-domain.json).
 
 ## 0.4 Source Authority and Evidence Semantics
 
@@ -810,6 +812,10 @@ It may appear as:
 - person vs their own dependency,
 - system vs its original purpose.
 
+Astralis is the default protagonist principle. Nytherion Abyss is the default existential antagonist. Henchoway is the default intentional antagonist and remains an actor distinct from Nytherion. Evaluate narrative role, the evidence for a claim, and the legitimacy and effects of an action separately. An antagonist can identify a real grievance. A protagonist can cause real harm and face lasting consequences.
+
+Asthorteran civilizations can resist Nytherion using their own values, institutions and practices. Their resistance retains its own identity and credit. Astralis adherents can disagree, compete or fight for reasons independent of either antagonist. A state or institution's name does not establish its alignment. Rest, ordinary comfort, refusal, solitude and lawful disagreement require independent evidence before any causal claim about Nytherion.
+
 ## 6.2 The Conflict Is Not Binary Good vs Evil
 
 The studio must avoid reducing this to:
@@ -1090,7 +1096,11 @@ Reltronland is best used as:
 - research hub,
 - strategic coordinator,
 - accountability architecture,
-- Astralis manifestation at civilization scale.
+- a society influenced by Astralis whose public institutions and citizens retain independent identities.
+
+In the modern order Reltronland ranks first in aggregate national capacity among individual sovereign states. Leadership, elite ranks and specific capabilities can change. Peer states and local actors can outperform it, correct it or impose lasting losses. Reltronland is a rebellious nation and an anomaly among Asthorteran states. Its willingness to challenge established technical and institutional limits makes it among the most misunderstood. External criticism can identify real harm, just as it can arise from unfamiliarity. Reltronland records the highest absolute number of errors, failures and experiments. This direction assigns no count or failure rate.
+
+Year 0 GDP shares of 42% for Reltronland and 58% for the rest of Asthortera describe economic output only. A coordinated group could exceed its capacity or defeat it in a hypothetical conflict. No outcome or coalition follows from the GDP figures. SDI is a bounded composite and cannot be added across countries or used as a measure of military strength.
 
 ## 10.3 Reltronland Should Not Host Every Problem
 
@@ -1139,6 +1149,16 @@ The same distinction applies to spatial mobility: more frequent 4D or 5D use in 
 
 ---
 
+## 10.6 Distributed Sovereign Node Governance
+
+Reltronland is one sovereign state. Autonomous private and other non-state nodes supply the principal development and innovation capacity and help determine where the civilization goes. They own productive assets, finance their work and make independent decisions. Lawful public contracts and investment remain possible. The Supreme Coordinator represents the state with a national mandate. The office continues across occupants and carries national coordination and representation responsibilities without automatic control of every node or its assets.
+
+Public and private institutions can perform similar services. Legal status, ownership, jurisdiction and accountability determine who may exercise a public mandate. Ability to operate infrastructure grants no criminal-law, citizenship or treaty powers. Node autonomy grants no hereditary sovereignty or immunity. Capture, patronage, coordination failures, unequal capacity and conflicts of interest remain possible and subject to scrutiny.
+
+Shared REL, everyday Reltronic language, defense and self-protection traditions, escape and disaster or existential preparedness, and respect for contributions from ordinary residents to frontier innovators sustain national cohesion. Lawful dissent and rivalry coexist with that cohesion. Material dignity and rights are preserved across levels of achievement and participation. Locals often know their own leaders better than the changing national representative. Overlapping public and private functions and Reltronland's distinctive capitalism invite misunderstanding as well as legitimate criticism. The [national profile](/factions/reltronland) specifies the institutional boundaries. Node counts, state-private shares, officeholder identity and appointment mechanics remain open.
+
+---
+
 # 11. Role of Depcutland
 
 ## 11.1 Primary Branding Identity
@@ -1176,6 +1196,10 @@ Depcutland is best used as:
 - memory sovereign,
 - historical external auditor,
 - long-term keeper of uncomfortable evidence.
+
+Depcutland can explain Reltronland's unusual governance and incentives to other nations and convey their concerns back to Reltronland. It can defend an accurate account, criticize actual wrongdoing, or decline cooperation. Its judgment and strategic interests remain independent.
+
+In the modern multipolar order, sovereign states may sustain trade, treaties, family relationships, research and security cooperation. Cooperation leaves strategic independence intact. The rule applies to the modern order and does not overwrite established historical coalitions. Reltronland and Depcutland have deep civilian links, separate custody and command, and specific obligations under their treaties. Outsiders can read their coordination as allegiance even when both retain independent judgment.
 
 ## 11.4 Important Constraint
 
@@ -1457,8 +1481,15 @@ Earth comparisons are external reader-facing scale translations, **not** part of
 | Planetary average SDI | **0.947 / 1.000** |
 | SDI measurement | **Average individual capability + institutional quality** | Fixed composite definition; specific component weights and unmeasured national subindices remain model candidates |
 | Median age / life expectancy | **~252 years / ~475 years** |
-| Surface gravity | **~11 m/s²** |
-| Natural moons | **12** |
+| Surface gravity reference | **1 g (9.80665 m/s²)** |
+| Natural moons | **12 (4 major, 8 minor)** |
+| Civil day and year | **24 hours; 365 civil days** |
+| Astronomical revolution | **~668 civil days at 1.52 AU** |
+| Aurioneir | **1.05 solar masses; 1.15 solar luminosities** |
+
+Aurethea, Forthena, Morelyon and Curethea have established diameters of 7,300 km, 7,050 km, 7,150 km and 6,900 km, respectively. Lunar names and established periods keep their place in the [moon registry](/places/asthortera-12-orbiting-moons). The civil calendar has twelve moon-named months and 73 five-day weeks. Use civil years for BAC/AC, ages, demographic periods, GDP and administration. Use the astronomical revolution for natural seasons and orbital context. Cultural dates may follow local tradition. Natural seasons drift against civil dates.
+
+Asthortera is an independent fictional universe. Established Canon covers assigned anchors. Reference Models use declared assumptions to compare scale, including the adopted gravitational mass reference of approximately 18.37 Earth masses and the spherical density reference of approximately 1.2838 g/cm³. Open Physical Canon includes unassigned internal mechanisms and unresolved reference-model tensions. See the [Aurioneir system](/places/aurioneira-system) for constants and limitations.
 
 Population divided by total land area is approximately **980 sentients/km²**, but this average says little about local conditions. Three distinct facts coexist:
 
@@ -1810,6 +1841,8 @@ These are **candidate satellite indicators**, not current NCCM V6.5 measurements
 **Narrative discipline:** Preserve the [series' planned *Right to Be Ordinary* theme](../series/the-abyss-of-comfort.md), the 60/40 individual/institutional SDI concept, nation-specific cultures and the fact that **most Asthorterans are not living the exceptional tragedies followed by the story**. The setting's high-quality knowledge economy can create new competitive pressures without being reduced to a universal dystopia.
 
 ---
+
+Ordinary work, family, love, grief, friendship and rest remain legitimate subjects in materially secure civilizations. Recognition and institutional access can be scarce while basic material dignity remains secure. A family comedy, a professional disagreement or a quiet story without a villain can reveal this world as clearly as a crisis. Follow the consequence that matters at the scale of the story.
 
 ## 18.7 Asthortera Civilizational Engineering Integration (2026-11-17)
 
@@ -3185,6 +3218,8 @@ A season may end.
 
 The causal system does not reset.
 
+The continuous-series rule applies to the saga's internal consequences. Independent short and standalone stories can enter the same BAC/AC continuity from different characters and places. A shared event retains its established order and consequences. Each character knows what their perspective and accessible evidence support. Crossovers are optional and require a causal reason. A new reader can follow an independent story without following this saga. This direction grants no production or publication status to proposed stories.
+
 ## 48.3 Season → Episode → Chapter Decomposition
 
 The production hierarchy is:
@@ -3484,6 +3519,8 @@ If a major canonical change is ever necessary, it should be explicit through:
 - documented revision,
 - or another clearly communicated continuity mechanism.
 
+Critical canon debugging remains possible after release with explicit creator approval. Document the old and revised facts, authority, affected dependencies and narrative consequences against a versioned source. R-11 and R-12 are editorial retcons of public and institutional naming and its architectural implications. Preserve functions, jurisdictions, source history and established chronology. Spiritual, creator-analytical and historically necessary attributed names may remain in their proper contexts. Link or retain legacy routes and anchors. The naming correction adds no in-world reform event.
+
 ## 50.5 Canon Status Vocabulary
 
 Reltroner Studio should distinguish at least:
@@ -3496,7 +3533,7 @@ Reltroner Studio should distinguish at least:
 - **published canon**,
 - **superseded / archived draft** where applicable.
 
-This protects audience trust and internal creative freedom.
+This protects audience trust and internal creative freedom. Track canon authority, production and release progress, version, and any debugging need separately within the same lifecycle. A published source page can describe material at several production stages.
 
 ## 50.6 Brand Rule
 
@@ -3706,6 +3743,8 @@ It should:
 - reduce unnecessary complexity,
 - preserve the core idea,
 - invite participation rather than perform superiority.
+
+Give new readers the human stakes, the choice and the world-specific consequence before internal vocabulary. Explain terms in context and offer deeper material through optional links. Use the [Communication Framework](/principles/reltroner-studio-communication-framework) for editorial and reader validation under the existing journeys.
 
 ## 53.2 Marketing
 
@@ -4734,6 +4773,12 @@ Reltroner Studio must preserve the following truths:
 45. **Community branding favors reciprocal participation and learning before owned-community expansion or monetization.**
 46. **Phase 2 engineering is maintenance-first and business-evidence-driven, while urgent security, reliability and compliance work remains mandatory.**
 47. **No new channel, subscription, feature or monetization hypothesis becomes an active commitment merely because it is aligned with the studio vision.**
+48. **Opposition to Nytherion can arise independently in every civilization. Narrative alignment does not settle whether a claim is true or an action legitimate.**
+49. **Reltronland's modern aggregate apex and Distributed Sovereign Node Governance coexist with sovereign peers, dynamic leadership, accountable fallibility and independent criticism.**
+50. **Modern cooperation preserves sovereign independence. Depcutland's interpretation of Reltronland is an independent contribution.**
+51. **The 365-day civil year and approximately 668-day astronomical revolution serve different purposes. Assigned anchors, external physical models and open canon remain distinguishable.**
+52. **Shared continuity allows independent points of view and standalone entry. Record critical corrections through the existing canon lifecycle.**
+53. **Public institutional wording describes functions. Preserve spiritual and necessary historical references in context, and use the minimum lore the reader needs for the current choice.**
 
 ---
 
