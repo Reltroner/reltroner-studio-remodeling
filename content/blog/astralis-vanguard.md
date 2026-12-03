@@ -83,5 +83,7 @@ The title of **Astralis Vanguard Leader** is awarded to individuals who have sur
 
 ---
 
+*(Creator archive note: this personal philosophical self-assessment uses Reltroner Studio's reflective terminology and is distinct from Reltronland's in-world public institutions, including the Vanguard Corps.)*
+
 **Let Astralis light the unknown.**
 

@@ -40,7 +40,7 @@ It is subordinate to the [Reltroner Studio Master Source of Truth](../principles
 | Historical vulnerability | Depeisit-linked financial contagion, unpaid receivables, institutional overconfidence | Rollover debt, dependence on energy and technology imports, captured governing networks |
 | Wartime strategic fear | Loss of economic continuity and recurrence of Depeisit-type systemic failure | Loss of industry, independent agency, territory and national continuity |
 | Modern reciprocal dependency | Uses Depcutland's strategic corridors and navigation systems | Uses Reltronland's efficient energy and technology ecosystems |
-| Modern governmental form | Cyber-meritocratic republic | Reformed Merit Archival government |
+| Modern governmental form | Distributed Sovereign Node Governance | Reformed Merit Archival government |
 | Civilizational shorthand | **Clarity that acts** | **Memory that can hold power accountable** |
 
 ## 2. Shared Origin: Tron, Cut, and Depeisit
@@ -410,6 +410,8 @@ An archival civilization can be wrong; a clarity civilization can be unclear abo
 ### 8.4 From territorial war to internal institutional competition
 
 Modern disagreements increasingly arise inside each decentralized society: regulator versus corporation, center versus province, established firm versus startup, investor versus public interest, university versus bureaucracy, and preservation versus modernization.
+
+Depcutland can explain Reltronland's decentralized power and economic incentives to others while bringing their concerns back to Reltronland. It can disagree with both foreign interpretations and Reltronland's actions. This independent bridge can coexist with existing treaty obligations, civilian interdependence, strategic competition and separate command.
 
 High SDI is best read as an **aggregate institutional feedback indicator**, not proof of perfect citizens, historically uninterrupted prosperity or innate superiority. **Decentralization without anti-capture integrity can reproduce the very failures these societies fear.**
 

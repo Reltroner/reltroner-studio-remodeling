@@ -95,6 +95,26 @@ The national **religion of the Aurora people and their descendants**, grounded i
 
 Queen Valethra's disclosed family, with genuinely distinct professional and personal paths: spiritual institutional leadership, commerce and Aurora-energy industry, astronomy, heritage and education, and Hana's independent science/design/community work. Royal lineage neither dictates religion nor guarantees professional authority. Names marked *working* in [the family record](../series/house-of-valethra.md) remain unratified.
 
+### 🏛️ **Distributed Sovereign Node Governance (DSNG)**
+
+Reltronland's sovereign national governance architecture. One sovereign state combines lawful public institutions and the president-like office of the **Supreme Coordinator** with autonomous private and non-state local nodes that supply the principal drivers of development, innovation, and long-horizon direction. Functional service overlap never automatically grants private nodes criminal-law, citizenship, or treaty authority; public law and accountability apply across all nodes. [Canonical profile](../factions/reltronland.md).
+
+### 📅 **Dual Calendar (Civil Year vs. Astronomical Revolution)**
+
+Asthortera separates its **365-day civil year** (12 moon-named months, 73 five-day weeks — governing BAC/AC chronology, ages, life expectancy, GDP, demography, and public administration) from its **~668-day astronomical revolution** around Aurioneir (governing natural seasons, solstices, and orbital context). Because natural seasons drift against civil dates, the word "year" always takes its domain context. [Chronology reference](../principles/reltroner-studio-chronology-calendar-system.md).
+
+### 🌐 **Multipolar Sovereign Loneliness**
+
+The modern Asthorteran geopolitical invariant: sovereign nations sustain deep trade, treaties, family ties, scientific partnerships, and issue-specific security coordination without surrendering strategic independence or forming permanent unconditional loyalty blocs. Even deeply intertwined neighbors such as Reltronland and Depcutland preserve separate command, custody, and independent judgment. [Master Source of Truth](../principles/reltroner-studio-master-source-of-truth.md).
+
+### 🛡️ **Plural Resistance**
+
+The ratified canon rule that every Asthorteran civilization can resist Nytherion Abyss through its own institutions, culture, values, and agency without Astralis affiliation. Narrative role (protagonist vs. antagonist default) never substitutes for evidence of truth or legitimacy of action, and ordinary rest, solitude, or lawful disagreement never proves Nytherion influence. [Master Source of Truth](../principles/reltroner-studio-master-source-of-truth.md).
+
+### 🔬 **Independent Natural Law (Established / Reference / Open Physical Canon)**
+
+Asthortera is a separate fictional universe, not alternate Earth. Physical descriptions distinguish **Established Canon** (creator-assigned anchors such as 54,646 km diameter, 1 g reference gravity, and the four major moon diameters of 6,900–7,300 km), **Reference Models** (conditional Earth/Newtonian/Kepler scale comparisons), and **Open Physical Canon** (unassigned internal mechanisms and unresolved reference-model tensions). [Aurioneir system reference](/places/aurioneira-system).
+
 ---
 
 ## 🔐 Legal Protection Notice

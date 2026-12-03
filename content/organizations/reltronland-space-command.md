@@ -629,7 +629,7 @@ during:
 
 ------------------------------------------------------------------------
 
-# 12. 🧱 Command Structure & Astralis Protocol Hierarchy
+# 12. 🧱 Command Structure & Authorization Hierarchy
 
 > **"Order is clarity. Authority is earned --- not given."**
 
@@ -650,12 +650,14 @@ Seniority alone does not confer authority.
 
 ## 12.1 🛡️ Supreme Void Authority
 
-### 👑 Astralis Sovereign Executor (ASE)
+### 👑 Sovereign Strategic Executor
+
+**Technical role identifier:** ASE
 
 -   **Current Holder:** Reyvin Castor
 -   **Rank Code:** ∆-0
 -   **Role:** Highest operational and doctrinal authority of RSC
--   **Authority:** Strategic override within defined Astralis
+-   **Authority:** Strategic override within defined RSC
     sovereignty protocols
 -   **Clearance:** Level 9
 
@@ -683,9 +685,9 @@ it does not constitute a separate command structure.
 -   Oversees personnel development, combat cognition, Astralis Trials,
     and symbiotic AI integration.
 
-### 🛡️ Director of Astralis Defense Systems (ADS)
+### 🛡️ Director of Defense Systems
 
--   **Rank Code:** ∆-4
+-   **Rank Code:** ∆-4 (role identifier: ADS)
 -   Oversees defense technology, planetary shield systems, strategic
     weapons safety, and technical modernization.
 
@@ -697,11 +699,11 @@ it does not constitute a separate command structure.
 
 ------------------------------------------------------------------------
 
-# 13. 🔒 Astralis Protocol Clearance Levels
+# 13. 🔒 Strategic Protocol Clearance Levels
 
 Clearance reflects both authority and earned trust.
 
-## 🟪 Level 9 --- Astralis Sovereign Executor
+## 🟪 Level 9 --- Sovereign Strategic Executor
 
 Full strategic authority over RSC's classified systems and existential
 response architecture.
@@ -812,7 +814,7 @@ from ordinary annual political budgeting.
 -   Strategic technology partnerships
 -   Approved defense and resilience services
 
-### 4. Astralis Bond Programs
+### 4. Sovereign Strategic Bond Programs
 
 Long-duration investment instruments used to fund:
 
@@ -913,7 +915,7 @@ for Reltronland's civilization.
 -   Preserve strategic sovereignty.
 -   Maintain independent deep-space capability.
 -   Protect sentient development.
--   Operate according to Astralis Doctrine.
+-   Follow RSC’s operational doctrine.
 
 ## III. Strategic Mandates
 
@@ -955,7 +957,7 @@ These systems are governed by RSC's strategic ethics protocols.
 
 Maintain independent funding through:
 
--   Astralis Bonds
+-   Sovereign Strategic Bonds
 -   Resource rights
 -   Strategic licensing
 -   Infrastructure revenue
@@ -1088,9 +1090,9 @@ families.
 
 ------------------------------------------------------------------------
 
-## 21.4 🏰 Astralis Colossus Stations
+## 21.4 🏰 Colossus Stations
 
-![astralis-colossus-stations](/images/astralis-colossus-stations.webp)
+![Colossus Stations](/images/astralis-colossus-stations.webp)
 
 -   **Role:** Orbital command fortress and sentient citadel node
 -   **Height:** \~23 km
@@ -1101,7 +1103,7 @@ families.
     -   Planetary Shield Uplink
     -   Blackhole Resonance Stabilizer
     -   Interdimensional Tribunal Chambers
-    -   Astralis Mirror Network Anchor
+    -   Strategic Mirror Network Anchor
 -   **FTL:** Slow hyperspace relocation
 -   **Operational Registered Mass:** \~140 million metric tons
 -   **Expanded Structural/Anchored Mass Envelope:** \~30--60 billion
@@ -1186,7 +1188,7 @@ It emphasizes:
 
 ### Legend
 
--   **\[AC\]** = Astralis Colossus Station
+-   **\[AC\]** = Colossus Station
 -   **\[TP\]** = Tron-Prime Capital Ships
 -   **\[QS\]** = Quantum Supercruisers
 -   **\[EI\]** = Elite Interceptor Wings
@@ -1198,7 +1200,7 @@ It emphasizes:
 
 ### Central Fortification
 
-Astralis Colossus Station anchors the formation.
+Colossus Station anchors the formation.
 
 ### Capital Wing Flanks
 
@@ -1232,7 +1234,7 @@ Reltronian strategic philosophy.
 
 ------------------------------------------------------------------------
 
-# 24. 📓 Astralis Tactical Logs
+# 24. 📓 RSC Tactical Logs
 
 > *"Each battle leaves behind a whisper --- these are the echoes that
 > define our path."* --- **Vanguard Thaleon**, Command Debrief, Arc-22
@@ -1379,7 +1381,7 @@ Provide high-speed strategic deployment across designated corridors.
 Adapts defensive characteristics to the operator's cognitive and
 physiological state.
 
-### Astralis EMP
+### Nytherion-Resonance Disruption System
 
 A specialized disruption system designed against Nytherion-resonance
 technology within defined operational parameters.
@@ -1770,7 +1772,7 @@ It is to ensure that greater power is accompanied by greater clarity.
     -   Void Pulse Lasers
     -   Mirage Splitter Countermeasures
 
-### \[ASSET CODE: AC-STX\] --- Astralis Colossus Stations
+### \[ASSET CODE: AC-STX\] --- Colossus Stations
 
 -   Designation: Voidfortress Tier Omega
 -   Dimensions: 23 km vertical × 12 km diameter
@@ -1780,7 +1782,7 @@ It is to ensure that greater power is accompanied by greater clarity.
 -   Capabilities:
     -   Planetary Defense Uplink
     -   Interdimensional Tribunal Facility
-    -   Astralis Mirror Network Anchor
+    -   Strategic Mirror Network Anchor
 -   FTL: Slow gravitational hyperspace relocation --- Class ZR
 
 ### \[ASSET CODE: VF-SP50\] --- Voidfront Surveillance Probes
@@ -1795,12 +1797,12 @@ It is to ensure that greater power is accompanied by greater clarity.
 
 ------------------------------------------------------------------------
 
-# 39. 🔐 Astralis Priority Note
+# 39. 🔐 Classified Information Handling
 
 > **"In the presence of RSC, war becomes obsolete. Strategy becomes
 > structure."**
 
-Classified material is subject to Astralis security procedures and may
+Classified material is subject to RSC security procedures and may
 be destroyed under authorized emergency protocols.
 
 **Command Phrase:** `OBLIVION DELTA ZERO`

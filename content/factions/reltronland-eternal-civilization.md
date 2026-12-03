@@ -1,6 +1,6 @@
 ---
-title: "Reltronland — The Eternal Civilization of Astralis"
-description: "A civilizational overview of Reltronland as the primary existential defense mechanism of Astralis Pinnacle against Nytherion Abyss, exploring its multidimensional sovereignty, anti-stagnation philosophy, Void Energy foundation, and long-term continuity across cosmic cycles."
+title: "Reltronland — Long-Horizon Civilizational Continuity"
+description: "A civilizational overview of Reltronland's long-horizon continuity architecture against stagnation and Nytherion Abyss, exploring its Distributed Sovereign Node Governance, multidimensional sovereignty, Void Energy foundation, and resilience across cosmic cycles."
 image: "/images/reltronland-eternal-civilization.webp"
 author: "Rei Reltroner"
 date: "2026-06-03"
@@ -17,7 +17,7 @@ tags:
   - Asthortera
 ---
 
-# 🌌 RELTRONLAND — THE ETERNAL CIVILIZATION OF ASTRALIS
+# 🌌 RELTRONLAND — LONG-HORIZON CONTINUITY
 
 ## An Existential Civilization Beyond the Limits of Time, Space, and Stagnation
 
@@ -29,9 +29,9 @@ tags:
 
 If the entirety of Reltronland's worldbuilding can be distilled into a single statement, it would be this:
 
-> **Reltronland is not merely a nation-state.**
+> **Reltronland is not merely a conventional nation-state.**
 >
-> **Reltronland is the existential defense mechanism of Astralis Pinnacle against Nytherion Abyss.**
+> **Reltronland is an aggregate apex sovereign state whose public institutions and independent local nodes build long-horizon continuity against stagnation and Nytherion Abyss — alongside sovereign peer civilizations that resist through their own values and institutions.**
 
 This foundational role explains why, within the lore of Asthortera, Reltronland possesses an exceptionally high probability of surviving through multiple cosmic cycles.
 
@@ -240,7 +240,7 @@ Within Asthorteran geopolitical theory, strategic clarity requires separating **
 
 - **[Hargenbor](hargenbor.md)** is a legitimate, sovereign maritime civilization and recognized planetary participant with its own independent government, citizens, navy, and sectoral cooperation record on shared risks—**not** a uniform proxy or legal possession of Nytherion or Henchoway.
 - **[Henchoway](henchoway.md)** is a non-sovereign transnational organization operating near the Tremora Trench and exploiting comfort-driven stillness; its operational network can be investigated and countered lawfully without attributing every sovereign hesitation or market friction to Henchoway.
-- **Reltronland** functions as a state-level institutional expression of **Astralis Pinnacle**, confronting **Nytherion Abyss** as an existential condition rather than treating any sovereign Asthorteran state as an inherent enemy.
+- **Reltronland** is a sovereign state influenced by **Astralis Pinnacle** philosophy and organized under **Distributed Sovereign Node Governance (DSNG)**, confronting **Nytherion Abyss** as an existential condition without claiming exclusive resistance or treating any sovereign Asthorteran state as an inherent enemy.
 
 ---
 
@@ -343,7 +343,7 @@ Supporting the broader monetary ecosystem through $REL.
 
 ### 🌌 The Home of Astralis Pinnacle
 
-Acting as the primary institutional embodiment of Astralis philosophy.
+A primary historical and cultural center of Astralis philosophical thought, while its public institutions and citizens retain independent legal and personal identities.
 
 ### 🌌 The Eternal Adversary of Nytherion Abyss
 
@@ -386,7 +386,7 @@ Within the mythology and philosophy of Asthortera, Reltronland stands as:
 
 **Classification:** Civilizational Doctrine Overview  
 **Status:** Public Archive Edition  
-**Authority:** Astralis Pinnacle Historical Registry
+**Authority:** Reltronland National Historical Registry
 
 ---
 
@@ -593,7 +593,7 @@ The threat is becoming unnecessary.
 
 ---
 
-## Example: Astralis Researcher
+## Example: Researcher
 
 A researcher discovers that a promising breakthrough may unintentionally accelerate Nytherion infiltration.
 
@@ -601,7 +601,7 @@ The conflict becomes ethical rather than technical.
 
 ---
 
-## Example: Astralis Colossus Officer
+## Example: Colossus Officer
 
 An officer begins questioning whether the institution they serve still remembers its original purpose.
 

@@ -40,7 +40,7 @@ The **Entropy Firewall** is a high-intelligence national defense system designed
 
 ### 3. **Cognitive Drift Monitoring (CDM)**
 - Uses neural rhythm tracking to flag behavior regressions, escapist routines, or stagnation rituals
-- Sends alerts to the Astralis Integrity Network for ethical reinforcement
+- Sends alerts to the Civic Integrity Network for ethical and security review
 
 ### 4. **Entropy Isolation Protocol (EIP)**
 - Cuts off infected data nodes or psychological agents from the main grid

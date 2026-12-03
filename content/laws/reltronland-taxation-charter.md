@@ -38,7 +38,7 @@ It is a system that prioritizes:
 > Reltronland’s Central Tax Interface closes your tax year automatically once all verifiable withholding data is uploaded.
 
 #### 4. **Real-Time Transparency Ledger**
-> Citizens can view all their tax events in a real-time digital ledger, audited by Astralis Council with open-access protocols.
+> Citizens can view all their tax events in a real-time digital ledger, audited by the National Fiscal Audit Council with open-access protocols.
 
 #### 5. **Sanction-Free Voluntary Correction**
 > Citizens who discover an error in their report may correct it **at any time** within 3 years — with **zero fines** if done voluntarily.
@@ -48,7 +48,7 @@ It is a system that prioritizes:
 > Government fails first, not the citizen.
 
 #### 7. **AI-Powered Guidance**
-> All tax forms include **Astralis Assistant**, a built-in AI explainer that translates policy into plain language.  
+> All tax forms include the **Civic Tax Assistant**, a built-in AI explainer that translates policy into plain language.
 > All citizens get digital walkthroughs — **no jargon allowed.**
 
 ---
@@ -91,7 +91,7 @@ It is a system that prioritizes:
 ---
 
 ## 🧾 Reltronland Tax Integrity Declaration  
-**Issued by the Ministry of Fiscal Order and Astralis Compliance**
+**Issued by the Ministry of Fiscal Order and Public Compliance**
 
 ### 📌 Purpose  
 To establish a clear and ethical framework for taxation in Reltronland that eliminates redundancy, prevents administrative overreach, and reinforces trust between the citizen and the system.
@@ -117,7 +117,7 @@ Under Reltronland Tax Integrity Code:
 
 - Such actions are subject to:
   - 🛑 Legal audit by the **Fiscal Ethics Tribunal**  
-  - 🔍 Investigation by the **Bureau of Astralis Tax Intelligence (BATI)**  
+  - 🔍 Investigation by the **Bureau of Tax Intelligence (BTI)**
   - ⚖️ Civil protection protocols for any citizens affected
 
 ---

@@ -146,7 +146,7 @@ canonStatus: "C — ratified NCCM V6.5 Year 0 national values; open fields remai
 
 **Depcutland** is one of Asthortera's two **highest-SDI Tier 1 civilizations**, alongside **Reltronland**. Known as the **Oracle of Asthortera**, it is the planet's second apex civilization: a technologically advanced, post-aristocratic **Merit Archival** society that transforms memory, aesthetics, literature, law, contextual reasoning, and historical continuity into civilizational capacity. Its neoclassical architecture and library-centered aesthetic are **not indicators of technological backwardness**.
 
-Where Reltronland advances through **discipline, productivity, red-pill realism, structural clarity, and cyber-meritocratic acceleration**, Depcutland evolves through **reflection, preservation, structured aesthetics, ethical discourse, cultural diplomacy, and archival sovereignty**.
+Where Reltronland advances through **discipline, productivity, red-pill realism, structural clarity, and Distributed Sovereign Node Governance**, Depcutland evolves through **reflection, preservation, structured aesthetics, ethical discourse, cultural diplomacy, and archival sovereignty**.
 
 > *"To refine the past is to empower the future."*
 
@@ -1457,7 +1457,7 @@ Their border is shared. Their trade is high. Their respect is complex. Their riv
 | Dimension | Reltronland | Depcutland |
 |---|---|---|
 | **Archetype** | The Disciplinary Meritocracy | The Archive of Grace and Thought |
-| **Government Type** | Cyber-Meritocratic Republic | Archival-Meritocracy |
+| **Government Type** | Distributed Sovereign Node Governance | Archival-Meritocracy |
 | **Capital** | Reltralia | Depsetica |
 | **Philosophy** | Red Pill Realism, Self-Mastery, Sentient Development | Depsophia, Post-Feudal Classicism, Thought Preservation |
 | **Core Values** | Meritocracy as morality, discipline as liberty, awareness as survival | Elegance as strength, literacy as power, tradition as depth |
@@ -1470,7 +1470,7 @@ Their border is shared. Their trade is high. Their respect is complex. Their riv
 
 ## Reltronland Essence
 
-Reltronland views life as a battle against stagnation. Its Astralis Doctrine rejects illusions, promotes rationality, and defines identity by action rather than birth.
+Astralis is one influence on Reltronland's rejection of stagnation and inherited authority. Depcutland independently interprets how Reltronland's public and private roles overlap, communicates external concerns, and can criticize real harm or decline cooperation. It keeps its own interests, custody and sovereign judgment.
 
 Core statements:
 

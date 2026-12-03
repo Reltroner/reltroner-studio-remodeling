@@ -1,6 +1,6 @@
 ---
 title: "🏛️ Clarity Politics of Reltronland"
-description: "A DAO-based political framework where governance is determined by citizens with SDI ≥ 0.990, ensuring meritocratic, depersonalized, and future-oriented decision making."
+description: "The documented DAO process for national policy proposals within Reltronland’s wider Distributed Sovereign Node Governance."
 slug: "clarity-politics-reltronland"
 author: "Reltroner Studio"
 date: "2025-09-09"
@@ -18,7 +18,7 @@ image: "/images/clarity-politics-reltronland.webp"
 ---
 
 ## 📍 Overview
-The political system of **Reltronland** operates through a **Decentralized Autonomous Organization (DAO)** where only citizens with a **Sentient Development Index (SDI) ≥ 0.990** may participate in governance.  
+Reltronland's national policy process includes a **Decentralized Autonomous Organization (DAO)**. The documented **SDI ≥ 0.990** threshold applies to voting on proposals in that layer. Other civic participation, private initiative and the Supreme Coordinator's national mandate have separate scopes. The Coordinator's appointment process is unassigned.
 
 Unlike Earth nations where politics often revolves around figures, campaigns, and personality-driven theatrics, Reltronland rejects the notion of politics as a stage for individuals. Instead, it embraces **clarity politics** — depersonalized, technocratic, and data-driven.  
 
@@ -27,8 +27,7 @@ Unlike Earth nations where politics often revolves around figures, campaigns, an
 ## ✦ 1. Core Principles
 
 ### 🔹 DAO Threshold
-- Voting rights are automatically granted only to citizens with **SDI ≥ 0.990**.  
-- This ensures that governance is shaped by the **most conscious, responsible, and meritocratic minds**.  
+- Eligibility to vote on DAO proposals requires **SDI ≥ 0.990** in this policy process. Civic dignity and ordinary rights are independent of this threshold.
 
 ### 🔹 Policy over Personality
 - No election campaigns, no party politics, no cult of individuals.  
@@ -43,7 +42,7 @@ Unlike Earth nations where politics often revolves around figures, campaigns, an
 ## ✦ 2. Political Structure
 
 - **Policy Nodes**  
-  Governance is divided into nodes (Economy, Energy, Research, Security, Urban Planning). Each node represents a policy pipeline, not a political faction.  
+  The Economy, Energy, Research, Security and Urban Planning nodes describe administrative policy pipelines. They are distinct from autonomous productive nodes with their own assets and financing.
 
 - **DAO Decision Layer**  
   Citizens with SDI ≥ 0.990 cast their votes on policy proposals submitted by experts, researchers, or AI simulations.  
@@ -68,8 +67,8 @@ Unlike Earth nations where politics often revolves around figures, campaigns, an
 
 ## ✦ 4. Systemic Effects
 
-- **No Polarization**  
-  Without personality politics, there is no fanatical division into pro/anti factions. Discourse is focused purely on **policy substance**.  
+- **Policy Disagreement**
+  Citizens and institutions can dispute evidence, methods and public trade-offs. Procedure gives disputes a forum and provides no guarantee against polarization, capture or error.
 
 - **Efficiency & Cost**  
   Billions are not wasted on campaign theatrics. Resources are redirected toward research, education, and infrastructure.  
@@ -89,4 +88,4 @@ Reltronland politics aligns with the doctrine of the **Astralis Pinnacle**:
 
 ---
 
-⚖️ **Clarity Politics transforms governance from personality to policy, from short-term ambition to long-term vision, ensuring Reltronland remains the sanctuary of Red Pill Civilization.**
+The DAO is one documented policy mechanism. Reltronland's other public functions and independent productive institutions follow the wider [national governance profile](/factions/reltronland#6-governance-and-leadership).

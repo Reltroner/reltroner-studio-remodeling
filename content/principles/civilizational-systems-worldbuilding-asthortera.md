@@ -1304,6 +1304,10 @@ PLANETARY COORDINATION
 
 Each layer has different responsibilities.
 
+Reltronland's [Distributed Sovereign Node Governance](/factions/reltronland#6-governance-and-leadership) is a national architecture within this larger system. Independent private and non-state nodes are its principal productive and developmental drivers. Similar service capabilities do not transfer a sovereign mandate. The state's national representative and public authorities retain lawful national functions. Other civilizations follow their own architectures and can scrutinize Reltronland's decisions.
+
+The modern order retains independent sovereign interests. A shared threat permits commitments and issue-specific cooperation under existing treaties. Civilizations can resist Nytherion in their own ways, and the International Strategic Council confers no central command or ideological affiliation. Depcutland can interpret or criticize Reltronland as an independent peer. The Apex Triad describes complementary civilizational strengths.
+
 ## 23. The Coordination Principle
 
 The purpose of planetary institutions is not to replace

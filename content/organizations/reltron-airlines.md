@@ -132,8 +132,8 @@ Unique benefits:
 
 ## 🌌 Symbolism & Lore
 
-Reltron Airlines is more than an airline. It is the **physical manifestation of Astralis Pinnacle in the skies**.  
-Every flight is a ritual: departure from RAIA through the **Astralis Departure Ring** → emotional balance → **Time Compression Corridor** → boarding into **clarity alignment**.
+Reltron Airlines is Reltronland's flagship aerospace carrier, shaped by national standards of operational clarity, precision, and high-reliability passenger transit.
+Departures from RAIA move through the **Primary Departure Ring** → emotional-stability cabin calibration → **Time Compression Corridor** → structured high-clarity transit.
 
 > _“Let Astralis light the unknown.”_
 

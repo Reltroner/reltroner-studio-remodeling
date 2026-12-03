@@ -2,10 +2,10 @@
 title: "Reltroner Studio — Communication, Value Translation, Community Branding, and Ethical Outreach Framework"
 description: "An evidence-bound Reltroner Studio communication framework for value translation, community branding, narrative storytelling, stakeholder outreach, professional articulation, and source-routed AI communication quality control."
 author: "Rei Reltroner"
-version: "1.3"
-status: "Proposed Operational Framework — Subordinate to Binding Apex Source of Truth"
+version: "1.4"
+status: "Operational Framework (v1.4 Scoped Creator-Ratified Revision at §24) — Subordinate to Binding Apex Source of Truth"
 date: "2026-10-22"
-lastUpdated: "2026-11-07"
+lastUpdated: "2026-12-01"
 published: true
 image: "/images/reltroner-studio-communication-framework.webp"
 tags:
@@ -43,7 +43,7 @@ tags:
 
 ### 0.1 Source of truth and precedence
 
-This framework is derived from and subordinate to the **[Reltroner Studio Master Apex Architecture, Operating, Narrative, Branding, and Worldbuilding Constitution, v2.3](https://github.com/Reltroner/reltroner-studio/blob/main/content/principles/reltroner-studio-master-source-of-truth.md)**, read from the `main` branch on 22 October 2026 (source blob SHA `2120f3d11f45718a4a13fc17499753b53866609b`).
+This framework is derived from and subordinate to the **[Reltroner Studio Master Apex Architecture, Operating, Narrative, Branding, and Worldbuilding Constitution, v2.4](https://github.com/Reltroner/reltroner-studio/blob/main/content/principles/reltroner-studio-master-source-of-truth.md)** (originally drafted against v2.3 on 22 October 2026, blob SHA `2120f3d11f45718a4a13fc17499753b53866609b`, and updated to v1.4 on 1 December 2026 to integrate creator-ratified decisions R-01 through R-14 in §24 without blanketing unrelated proposed operational text as ratified constitution).
 
 Its principal constitutional anchors are §§0, 1–2, 5, 19, 24–29, 42–43, 46–47, 49–55. In particular:
 
@@ -1314,6 +1314,109 @@ Revisit this extension when: the referenced skill changes its material routing o
 
 ---
 
+## 24. Reader Accessibility, Canon Harmonization, and Narrative Integrity (v1.4 — R-01–R-14)
+
+> **Status:** Scoped creator-ratified operational revision (`v1.4`, integrated 1 December 2026) implementing creator decisions **R-01 through R-14** under the binding Master Source of Truth (`v2.4`). It preserves all unrelated sections (§§0–23), **L1–L5**, **COM-01–COM-34**, **ENM (§22)**, and source-routed AI safeguards (§23) without creating a second constitution or turning proposed commercial examples in Appendix A into active commitments.
+
+### 24.1 Minimum Necessary Lore (R-03)
+
+Begin with human experience, stakes, choices, and visible consequences before introducing internal Asthortera terminology. A new reader must never need a wiki, prior series, or glossary as a prerequisite to care about a scene or understand a decision.
+
+- Introduce unfamiliar world terms in context in plain language, then offer optional links for deeper archive exploration.
+- Use roughly **three newly introduced specialized terms per short introductory passage** as an editorial review heuristic — not a hard token cap, automated rejection rule, or obligation to inject jargon.
+- Preserve the existing five communication layers (**L1** human hook → **L2** recognizable problem → **L3** value proposition → **L4** methodology → **L5** internal architecture) and progressive disclosure across `/`, `/readers`, `/explore`, `/creators`, and collection archives. Deep lore remains rich and discoverable without blocking entry.
+
+### 24.2 Rebellious Anomaly, Civilizational Fallibility, and Decentralized National Power (R-04, R-14)
+
+When presenting Reltronland, communicate its aggregate strength alongside real limits, fallibility, and decentralized agency under **Distributed Sovereign Node Governance (DSNG)**:
+
+- Reltronland ranks first in modern aggregate national capacity among individual sovereign states, yet rankings of leaders, elites, and specific domains remain dynamic. Peer nations and local actors can outperform, correct, or impose lasting losses on Reltronland.
+- Present Reltronland explicitly as a **rebellious sovereign state**, an anomaly among Asthorteran civilizations, and among the most misunderstood — recording the highest absolute number of experiments, errors, and failures (without inventing a failure rate, count, or misunderstanding ranking).
+- Illustrate DSNG concretely when helpful (marked illustrative when hypothetical): e.g., a resident may know a local autonomous research or enterprise leader far better than the changing Supreme Coordinator; a private research center and a state institution may deliver comparable public-facing services while criminal law, citizenship, and treaty authority remain strictly public legal mandates; autonomous power carries real risks of capture, uneven local capacity, coordination friction, and legitimate external criticism of Reltronland's distinctive capitalism.
+
+### 24.3 Multipolar Sovereign Loneliness (R-10)
+
+Communicate Asthortera's modern geopolitical order as genuinely multipolar: sovereign states sustain trade, diplomacy, treaties, family bonds, scientific exchanges, and security coordination without unconditional geopolitical alignment, permanent loyalty blocs, or erasure of strategic independence. This is an invariant of the modern order — do not retroactively erase historical coalitions or confuse strategic independence with universal personal hostility.
+
+### 24.4 Depcutland Independent Bridging (R-04, R-10, R-14F)
+
+Describe Depcutland's bridging role accurately: Depcutland can independently interpret Reltronland's unusual governance and economic incentives for external peers, convey outside concerns back to Reltronland, and criticize both unfair misinterpretation and genuine wrongdoing. Depcutland is never a subordinate, official spokesperson, compulsory intermediary, or unconditional ally; its own archival civilization, custody, and strategic judgment remain independent.
+
+### 24.5 Philosophical Alignment and Plural Resistance (R-05)
+
+Keep narrative roles, factual evidence, and moral/legal legitimacy strictly separate:
+
+- **Default narrative architecture:** Astralis is the default protagonist principle; Nytherion Abyss is the default existential antagonist; Henchoway is the default intentional antagonist (distinct from Nytherion itself).
+- **No binary moral shortcut:** Evaluate (1) narrative role, (2) truth/evidence of a claim, and (3) legitimacy and consequences of an action independently. An antagonist may voice a valid grievance without justifying manipulation; a protagonist may cause real harm and bear lasting consequences.
+- **Plural resistance:** Every Asthorteran civilization can resist Nytherion through its own institutions, culture, and agency without Astralis affiliation or relabeling. Astralis adherents can also disagree, compete, or fight for reasons unrelated to Henchoway or Nytherion.
+- **Ordinary life is not Abyss:** Healthy rest, comfort, solitude, refusal, failure, quiet ordinary life, or lawful disagreement are never sufficient evidence of Nytherion without independent causal evidence.
+
+### 24.6 Astralis Institutional De-labeling (R-11, R-12)
+
+Use neutral, function-based names for public governments, statutes, agencies, infrastructure, firms, and technologies (for example, *Existential Preservation Law*, *Colossus Stations*, *Sovereign Strategic Bonds*, *Reltronland Central Bank*, *Committee of Five Strategic Advisers*). Preserve **Astralis Pinnacle** (metaphysical/philosophical concept), **Temple of Astralis** (voluntary spiritual sanctuary and rites), creator-analytical essays, and historically attributed names (such as the 39 BAC statute record) in their proper contexts. Legacy URLs, slugs, and preserved compatibility heading IDs act as opaque navigation locators, not active institutional branding.
+
+### 24.7 Independent Universe Boundary (R-01, R-02, R-06)
+
+Asthortera is an independent fictional universe, not alternate Earth. Every physics or scale reference must stay visibly within one of three classes:
+
+1. **Established Canon:** creator-assigned physical anchors (e.g., 54,646 km diameter, 1 g = 9.80665 m/s² reference, 4 major moons at 7,300 / 7,050 / 7,150 / 6,900 km, Aurioneir 1.05 M☉ / 1.15 L☉, 1.52 AU, ~668-day revolution, 365-day civil year with 12 moon-named months and 73 five-day weeks).
+2. **Reference Models:** external Earth/Newtonian/Kepler scale comparisons stating assumptions, constants, units, and rounding without declaring universal Earth physics inside Asthortera.
+3. **Open Physical Canon:** unassigned internal mechanisms and documented model tensions (such as stellar blackbody luminosity tension or Nytrion's orbital stability), kept explicitly open rather than patched by invented technology or exotic matter.
+
+Always specify whether "year" means the **365-day civil year** (BAC/AC, age, life expectancy, GDP, demography, administration) or the **~668-day astronomical revolution** (natural seasons, solstices, orbital context).
+
+### 24.8 Lived Civilization and Ordinary Dignity (R-07)
+
+Communicate Asthortera's high-SDI post-scarcity baseline without flattening human life into elite performance or perpetual crisis. Baseline material security and ordinary human dignity do not depend on exceptional output, elite ranking, or philosophical affiliation, even though recognition, epistemic prestige, and institutional access remain genuinely scarce. Show lived micro (personal/family), meso (community/institution), and macro (civilizational) consequences where relevant to the story rather than lecturing in abstract slogans.
+
+### 24.9 Narrative Diversity and Independent POV (R-07, R-08, R-13)
+
+Reader-facing storytelling explicitly welcomes romance, comedy, family, slice of life, friendship, adventure, professional tension, philosophical reflection, science fiction, and stories without a villain or existential crisis — alongside existing thriller and horror modes. Characters act from limited POV knowledge and accessible evidence. Standalone reader stories inside shared Asthortera continuity are an approved independent direction (`R-08`) with truthful production status: until the creator completes and releases dedicated standalone fiction, report availability transparently as **`PENDING_CREATOR_PRODUCTION`** rather than presenting working concepts or hypothetical previews as released canon.
+
+### 24.10 Shared Continuity (R-13)
+
+All main stories share one BAC/AC timeline and established causal consequences, while each series remains independently approachable without compulsory crossover. Protect established story anchors: `tron-cut-ancestral-lineage.md` H1–H4 Ratified Canon, *The Abyss of Comfort*'s active position at **Mid-Season 17 — The Moreg Driftwar**, approved forward architecture (Seasons 18–44), **Season 45 — The Stafelnden Summit** as a **Working Blueprint (Post-Season 44)**, and *Asthortera Ball*'s P6 genuine mouth and two detached 3D hands contract.
+
+### 24.11 Canon Lifecycle and Critical Debugging (R-12, R-13)
+
+Integrate all canon updates into the existing §50.5 lifecycle (`concept`, `development material`, `planned forward architecture`, `structured canon`, `production candidate`, `published canon`, `superseded / archived draft`) without creating a parallel registry. Track canon authority, production/release progress, version, and debugging need as separate attributes; `published: true` on a website page never proves that planned seasons have occurred or aired. Treat R-11 and R-12 as creator-approved **editorial retcons** documented through Git and versioned change notes — never invent an in-world political reform, coup, or decree to explain renamed institutional labels.
+
+### 24.12 Contextual Glossary (R-03, R-09)
+
+Provide concise in-context definitions first and offer the [Asthortera Glossary](/blog/asthortera-glossary) as an optional deeper reference rather than a mandatory upfront reading barrier. Keep glossary definitions aligned with current ratified canon and spoiler-aware framing.
+
+### 24.13 Canon-to-Reader Continuity and Existing Gates (R-03, R-09)
+
+Apply existing **COM-04, COM-06, COM-07, COM-15, and COM-21–COM-34** in §18 rather than creating duplicate editorial checklists. Every public page, preview, and companion summary must distinguish visibly between (a) ratified canon, (b) planned forward architecture / working blueprints, (c) non-canon hypothetical reader illustrations, and (d) real-world Studio analysis.
+
+### 24.14 Human Reader Validation Protocol and Evidence Boundary (R-09, AC12)
+
+Reltroner Studio sets a reader-accessibility **target** of **≥ 9.0 / 10 overall weighted mean** and **no individual dimension below 8.0 / 10** — explicitly a target to test, **never** a claimed achieved result prior to real participant measurement. Historical 6.5/10 lore-only and 8.3/10 frontend heuristics are technical reviews, not human reader measurements.
+
+When conducting a formative human reader validation study:
+
+- **Participants:** Target **10–20 voluntary real new readers** with informed consent, no prior Asthortera lore prerequisite, and no coaching (formative assessment, not population inference).
+- **Required documentation:** Actual sample size `n`, site version/commit SHA, date/time window, desktop/mobile devices, exact task prompts, anonymized individual scores, weighted and per-dimension sample means, task success/error observations, qualitative feedback, and concrete revision consequences.
+- **Weighted rubric (0–10 observable scale per dimension):**
+
+| Dimension | Weight | Observable focus / sample task |
+|---|---:|---|
+| Premise clarity | 20% | Explain in plain language what Asthortera is and why choices still matter |
+| Character & conflict legibility | 20% | Identify one character's choice and its immediate human stakes |
+| Navigation & progressive disclosure | 15% | Locate one relevant next page without feeling forced into an encyclopedia |
+| Trade-off understanding | 15% | Explain one concrete trade-off or tension shown in the scenario |
+| Canon / spoiler clarity | 10% | Distinguish hypothetical illustrations and planned blueprints from published canon |
+| Continued exploration intent | 10% | Decide freely whether and where to explore next |
+| Emotional engagement | 10% | Direct reader self-report (never inferred from dwell time alone) |
+
+- **Evidence rule:** Absent actual human participant data, record **`HUMAN_VALIDATION: NOT_RUN`** alongside this test plan. Technical cold-reader reviews, automated tests, and browser QA are reported separately and never substitute for human validation scores.
+
+### 24.15 Frontend Preservation (R-09, AC28)
+
+Implement reader accessibility within the existing Next.js website architecture — preserving `/`, `/readers`, `/creators`, `/explore`, `/about`, `/contact`, existing `--rs-*` visual tokens, `ReadingPreview`, `ReaderConnections`, `ReaderScales`, `ExploreClient` curiosity tracks and optional lore toggle, `CreatorNotebook` local state and Markdown export, keyboard/mobile accessibility, contact/newsletter consent boundaries, and zero incremental spend (`Rp0`). Do not introduce a new frontend framework, redesign the shell, or require user accounts.
+
+---
+
 ## Appendix A — Professional English Articulation and Freelance Client Negotiation Lab (Hypothetical)
 
 > **Authority and applicability:** This appendix is a reusable communication training module. It does not announce that Reltroner Studio sells SaaS development, has performed the example contract, guarantees an outcome, or has established standard public prices. The example business, client, quote, dates, and transactions are fictional. Actual commercial engagement would require an independent founder decision, capability validation, contract, current provider quotations, and applicable legal/tax review.
@@ -1655,7 +1758,7 @@ For an actual external proposal or client message, apply COM-01–COM-20 and the
 
 **Primary, governing source:**
 
-- [Reltroner Studio — Master Apex Architecture, Operating, Narrative, Branding, and Worldbuilding Constitution, v2.3](https://github.com/Reltroner/reltroner-studio/blob/main/content/principles/reltroner-studio-master-source-of-truth.md) — especially §§0, 1–2, 5, 19, 24, 43, 46–47, 49–55. Retrieved from `main` on 22 October 2026; source blob SHA `2120f3d11f45718a4a13fc17499753b53866609b`.
+- [Reltroner Studio — Master Apex Architecture, Operating, Narrative, Branding, and Worldbuilding Constitution, v2.4](https://github.com/Reltroner/reltroner-studio/blob/main/content/principles/reltroner-studio-master-source-of-truth.md) — especially §§0, 1–2, 5–19, 24, 43, 46–55 (originally aligned to v2.3 retrieved 22 October 2026, blob SHA `2120f3d11f45718a4a13fc17499753b53866609b`; harmonized to v2.4 / R-01–R-14 on 1 December 2026).
 
 **Additional presentation reference (subordinate):** Carmine Gallo, *Talk Like TED* (2014), used only for the emotional / novel / memorable presentation adaptation in §22. See [author overview](https://www.carminegallo.com/books/talk-like-ted/) and [author discussion](https://www.carminegallo.com/the-3-things-the-worlds-best-presentations-have-in-common-salesforce-com-blog/).
 

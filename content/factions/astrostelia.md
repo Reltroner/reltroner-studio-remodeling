@@ -1037,7 +1037,7 @@ Over time, major ideological disagreements emerged.
 ## 13.5 Funding and Structure
 
 - **ASC:** Politically bound and multilateral
-- **RSC:** Sovereign and self-funded through Astralis Bonds, resource rights, and strategic licensing
+- **RSC:** Sovereign and self-funded through Sovereign Strategic Bonds, resource rights, and strategic licensing
 
 ## 13.6 Year 47 BAC
 

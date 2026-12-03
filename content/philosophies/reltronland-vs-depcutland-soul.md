@@ -1143,7 +1143,7 @@ It is psychological, economic, philosophical, and aesthetic.
 |---|---|---|
 | Civilizational archetype | The Disciplinary Meritocracy | The Merit Archival Civilization |
 | Soul metaphor | Engine of clarity | Archive of grace |
-| Core doctrine | Astralis Doctrine / Red Pill Realism | Depsophia / Merit Archival Continuity |
+| Core philosophical influence | Astralis Pinnacle / Red Pill Realism (influential philosophy, not compulsory state creed) | Depsophia / Merit Archival Continuity |
 | Moral center | Meritocracy as morality | Memory as sovereignty |
 | Emotional rhythm | Pressure into trajectory | Silence into depth |
 | Relationship with time | Future-driven | Reflective and cyclical |
@@ -1174,7 +1174,7 @@ Reltronland's SDI is driven by:
 - productivity infrastructure,
 - technical education,
 - long-term strategic clarity,
-- cyber-meritocratic governance,
+- Distributed Sovereign Node Governance and merit-linked institutions,
 - and Red Pill realism.
 
 Depcutland's SDI is driven by:

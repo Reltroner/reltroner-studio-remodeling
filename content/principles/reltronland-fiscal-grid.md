@@ -90,7 +90,7 @@ Preparedness fund for abyssal crises, spiritual disarray, or tech shockwaves.
 
 * **No lobbying. No submission forms. No corruption.**
 * Budgets flow like water — towards pressure points of sentient strain
-* Every \$REL must prove alignment with **Astralis Capital Doctrine**
+* Public \$REL allocations are audited for lawful transparency and measurable civic stewardship (philosophically influenced by, rather than legally conditioned on, the **Astralis Capital Doctrine**)
 
 ---
 

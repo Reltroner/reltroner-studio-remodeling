@@ -2025,9 +2025,9 @@ RSC's institutional autonomy is supported by:
 - void mining and resource extraction;
 - quantum and interstellar technology licensing;
 - private-sector partnerships;
-- Astralis Bond programs.
+- Sovereign Strategic Bond programs (historically also referenced under the 39 BAC statute framing).
 
-Its strategic command structure includes the Astralis Sovereign Executor, High Void Command Council, and specialized strategic divisions.
+Its strategic command structure includes the Sovereign Strategic Executor (historically styled *Astralis Sovereign Executor*), High Void Command Council, and specialized strategic divisions.
 
 RSC is not a branch of ASC, not an ASC successor, not a private military corporation, and not a conventional navy.
 

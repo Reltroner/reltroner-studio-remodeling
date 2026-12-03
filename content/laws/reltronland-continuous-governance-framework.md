@@ -15,7 +15,7 @@ category: "Governance · Systems Architecture · National Infrastructure"
 
 **Legal Status:** National Governance Doctrine  
 **Jurisdiction:** Reltronland (3D–5D)  
-**Authority:** Astralis Pinnacle Constitutional Framework  
+**Authority:** Constitutional Framework of Reltronland
 
 Reltronland operates under a Continuous Governance model structurally analogous to CI/CD (Continuous Integration / Continuous Deployment) architecture.
 
@@ -45,13 +45,13 @@ Deployment is reversible.
 
 # II. NATIONAL PIPELINE ARCHITECTURE
 
-All structural reforms must pass through the following legal pipeline:
+All national public structural reforms and regulated cross-boundary public standards must pass through the following legal pipeline. Under Reltronland's Distributed Sovereign Node Governance (DSNG), independent private and non-state node initiatives are not automatically government-owned or government-funded; they remain autonomous in financing and internal direction while complying with applicable public law, interoperability interfaces, and dimensional safety audits where regulated boundaries apply. Exact legal boundaries for borderline private-public mandates remain open unless separately codified.
 
 ---
 
 ## 1️⃣ Ideation Layer — National Policy Sandbox
 
-All proposed policies:
+All proposed national public policies:
 
 - Enter the National Sandbox Environment  
 - Are simulated within 3D–5D Digital Twin systems  

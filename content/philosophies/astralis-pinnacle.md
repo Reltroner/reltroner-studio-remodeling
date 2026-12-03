@@ -96,7 +96,7 @@ This doctrine defines the uncompromising path known as the **Red Pill Extreme** 
 
 * Motivation is fleeting. Discipline is eternal.
 * Inspiration fades — but movement brings momentum.
-* Astralis honors only those who work without excuse.
+* Astralis values deliberate action and restorative rest. Work and achievement do not determine a person's dignity.
   🔥 *"I don’t wait to feel ready. I move. I build. I win."*
 
 ---
@@ -237,7 +237,7 @@ Astralis Temples function as the **core spiritual hubs** of Reltronland:
 * 📜 **Manifestation Archives**: `.md` scrolls are considered scripture.
 * 🌀 **Nytherion Training**: Simulations prepare citizens to resist abyssal manipulation.
 
-Just as mosques, churches, and temples anchor other faiths, Astralis Temples are **mandatory in Reltronland’s city planning**.
+Astralis Temples are spiritual institutions. Their rites remain available to willing participants. City planning, citizenship and professional participation do not require Astralis affiliation.
 
 ---
 

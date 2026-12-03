@@ -6,7 +6,7 @@ image: "/images/series-roadmap.webp"
 author: "Reltroner Studio"
 published: true
 date: "April 8, 2025"
-lastUpdated: "2026-11-08"
+lastUpdated: "2026-12-01"
 ---
 
 # Asthortera Novel Series Roadmap
@@ -20,6 +20,8 @@ The owner-approved TV **visual-performance direction** retains the P6 genuine 3D
 **Status separation:** screen development plan ≠ chronology of novel canon ≠ published episode. See the [master release doctrine](../principles/reltroner-studio-master-source-of-truth.md) for canon approval and freeze rules.
 
 **Abyss of Comfort season alignment (2026-11-29):** The established [series narrative master](the-abyss-of-comfort.md) retains **Mid-Season 17 — The Moreg Driftwar** as the active narrative position, documents approved forward architecture through **Seasons 18–44**, and records **Season 45 — The Stafelnden Summit** as a **Working Blueprint (Post-Season 44)**. This inter-series roadmap remains a cross-series companion, not a second episode master; none of Seasons 18–45 are published or completed events on the active timeline.
+
+**Shared continuity, independent POV, and standalone reader stories (2026-12-01 — R-07, R-08, R-12, R-13):** All Asthortera narratives share one main BAC/AC continuity (365-day civil years) while supporting independent cameras, limited character knowledge, and optional causal crossovers. Standalone and short stories spanning ordinary lived experience, romance, comedy, family, professional tension, and non-crisis arcs are creator-ratified as an independent reader-accessible direction (`R-08`), without requiring prior knowledge of *The Abyss of Comfort* or connection to Rei Reltroner or Delwyn's team. Current release status for standalone reader stories: **`PENDING_CREATOR_PRODUCTION`** (working brainstorming ideas are not canonized releases, and *Boarding Pass to Trouble* remains an earlier concept retained for provenance in [Asthortera Ball](asthortera-ball.md)). Within the existing §50.5 canon lifecycle, canon authority, production/release progress, version, and critical debugging needs are tracked separately; `published: true` on a planning page never promotes forward architecture into released canon.
 
 ---
 
@@ -343,8 +345,8 @@ There was only the choice to wake up."*
     > _"Let Astralis light the unknown."_  
   → **This moment becomes the defining Year 0** of Asthortera history.
 
-> **⏳ Result:**  
-All other series exist *after* this awakening. No story predates it. No other survivor has ever left the Abyss before Rei.
+> **⏳ Result (Rei-lineage saga arc):**
+Within the *Rei in Abyss* → *The Abyss of Comfort* novel lineage below, these post-0 AC arcs unfold after Rei's awakening. Under shared Asthortera continuity (R-05, R-08, R-13), this does not prohibit pre-0 AC histories, independent non-Astralis resistance across other civilizations, or standalone stories with independent protagonists.
 
 ---
 
@@ -358,7 +360,7 @@ It was infected with memory."*
   - Spiral containment protocols
   - Societal architecture in Reltronland
 
-This moment lays the philosophical DNA for all resistance in later centuries.
+This moment shapes one major philosophical thread in Reltronland and the post-0 AC saga, alongside independent resistance traditions developed by other sovereign civilizations through their own values and institutions.
 
 ---
 
@@ -413,10 +415,7 @@ I built my mind with fire."_
 
 ### 🔺 Conclusion
 
-**Every protagonist after Year 0 walks in Rei’s footsteps—knowingly or not.**  
-Their victories are **echoes of Rei’s first resistance**.  
-The Spiral still exists, but it no longer defines fate.  
-Because someone once woke up, alone, in silence.
+Within the *Rei in Abyss* → *Abyss of Comfort* causal thread, later protagonists often intersect with the institutional and philosophical consequences of Year 0 — whether directly or indirectly. Across wider Asthortera continuity, however, sovereign peoples, ordinary residents, and standalone stories retain their own independent agency, POV, and forms of resistance without requiring a personal connection to Rei.
 
 ---
 

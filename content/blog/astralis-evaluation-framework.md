@@ -1,6 +1,6 @@
 ---
-title: "Astralis-Based Developer Evaluation Framework"
-description: "A unique evaluation framework that measures developers by clarity, resilience, and legacy — not just technical skills."
+title: "Developer Evaluation Framework — Clarity, Resilience, and Legacy"
+description: "A Reltroner Studio creator evaluation rubric assessing developers on clarity, resilience, and legacy orientation alongside technical skill."
 author: "Raidan"
 date: "2025-03-26"
 published: true
@@ -9,14 +9,14 @@ image: "/images/astralis-evaluation-banner.webp"
 
 ---
 
-# ⚖️ Astralis-Based Developer Evaluation Framework
+# ⚖️ Developer Evaluation Framework
 
 > _“We don’t just assess skills. We evaluate awareness, endurance, and the will to reject the Abyss.”_  
 > — Legacy Principle of Reltroner Studio
 
 ## 🧭 Purpose
 
-This framework is designed to assess developers beyond technical ability — by evaluating their mindset, consistency, and legacy orientation through **Astralis Core Values**. It ensures alignment with long-term value creation, not just short-term output.
+This Reltroner Studio creator framework assesses developers beyond technical ability — by evaluating mindset, consistency, and legacy orientation across three functional pillars inspired by Astralis philosophy. It is an optional creator reflection and evaluation rubric, not an in-world state employment or citizenship requirement.
 
 ---
 
@@ -107,7 +107,7 @@ Each indicator is rated on a scale of `0 – 4`:
 
 ---
 
-## 🧠 Astralis Developer Ranking
+## 🧠 Developer Evaluation Tiers
 
 ### ⚫ Abyss Bound
 - **Score Range:** 0 – 12  

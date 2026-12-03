@@ -109,7 +109,7 @@ Tetration provides a **conceptual ruler** long enough to measure dreams as large
 
 **Solution:**
 
-* RSC deploys **Astralis Colossus Station** and **Quantum Supercruisers** to channel energy calculated by:
+* RSC deploys **Colossus Stations** and **Quantum Supercruisers** to channel energy calculated by:
 
   ```math
   E = 10↑↑1.2 Joule

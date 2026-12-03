@@ -1,6 +1,6 @@
 ---
 title: "💱 Reltronland Financial Ecosystem: Institutions Beyond Survival"
-description: "An overview of Reltronland's advanced financial institutions—AFRI, RIDA, SAVA, and CERA—designed to replace outdated models like IMF and World Bank through meritocratic consciousness, economic clarity, and sovereign AI governance."
+description: "An overview of Reltronland's advanced financial institutions—Reltronland Financial Resilience Institution, RIDA, SAVA, and CERA—designed to replace outdated models like IMF and World Bank through meritocratic consciousness, economic clarity, and sovereign AI governance."
 slug: "reltronland-financial-institutions"
 image: "/images/reltronland-financial-institutions.webp"
 author: "Rei Reltroner"
@@ -18,7 +18,7 @@ In the world of Reltronland, financial sovereignty is not a tool for dominance �
 
 ## 🏦 Key Financial Institutions
 
-### 1. **AFRI** — *Astralis Financial Resilience Institution*
+### 1. *Reltronland Financial Resilience Institution*
 
 * **Equivalent to:** IMF
 * **Mission:** To stabilize planetary economies not through austerity, but through consciousness-aligned clarity.
@@ -41,7 +41,7 @@ In the world of Reltronland, financial sovereignty is not a tool for dominance �
   * Conscious urban redevelopment
 * **Funding Model:**
 
-  * **Astralis Sovereign Bond Pool**
+  * **Sovereign Resilience Bond Pool**
   * **Void-backed Digital Credit Protocols**
 
 ---
@@ -53,7 +53,7 @@ In the world of Reltronland, financial sovereignty is not a tool for dominance �
 * **Instruments Managed:**
 
   * **Merit Score Tokens (MST)**
-  * **Astralis Value Contracts (AVC)**
+  * **Value Stewardship Contracts (VSC)**
   * **Deprivation-Awareness Derivatives (DAD)**
 * **Security Model:** Zero-trust vault infrastructure governed by quantum-AI consensus.
 
@@ -82,7 +82,7 @@ The council does not command — it anchors direction.
 
 ### 🧠 Eligibility  
 No civilization can integrate by force or deception.  
-Access is only granted to those who have passed the **Astralis Alignment Assessment** — a measure of their internal consistency, ethical structure, and consciousness development.
+Access is granted to institutions that meet statutory compliance under the **Institutional Integrity Assessment** — a measure of governance accountability, ethical structure, and risk discipline (independent of personal philosophical affiliation).
 
 ---
 

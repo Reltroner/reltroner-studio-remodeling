@@ -15,7 +15,7 @@ category: "Legislation · Infrastructure · Governance"
 
 **Legal Status:** National Structural Doctrine  
 **Jurisdiction:** Reltronland (3D–5D)  
-**Authority:** Astralis Pinnacle Constitutional Framework  
+**Authority:** Constitutional Framework of Reltronland
 
 ---
 
@@ -49,7 +49,7 @@ Modularity is defined as a development structure in which:
 4. No unit may evolve into a single point of systemic dominance.
 
 Modularity is not fragmentation.  
-It is structured interdependence with resilience.
+It is structured interdependence with resilience. Under Reltronland's Distributed Sovereign Node Governance (DSNG), autonomous productive and research nodes may originate outside the state and interoperate through nationally standardized interfaces without becoming state departments. The statutory thresholds in Articles 2, Layer 1, and Article 14 apply within their stated national operational-layer, provincial baseline-autonomy, and macroeconomic-sector domains rather than imposing a universal private-asset ownership cap.
 
 ---
 

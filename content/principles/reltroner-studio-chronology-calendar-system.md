@@ -38,7 +38,7 @@ Instead, it is best understood as a **four-layer chronology system** designed to
 
 The system preserves four major ideas:
 
-1. Asthortera has a physical astronomical calendar based on its twelve moons.
+1. Asthortera has a 365-day civil calendar with twelve moon-named months and a separate astronomical revolution of about 668 civil days.
 2. Each civilization may retain its own local calendar and historical year zero.
 3. BAC/AC functions as a universal historical translation layer.
 4. The beginning of *The Abyss of Comfort* marks the central narrative reference point of the Reltroner Studio Universe.
@@ -67,28 +67,26 @@ The mature structure of the Reltroner Studio calendar system consists of four la
 
 | Layer | Name | Function |
 |---:|---|---|
-| 1 | Astronomical Calendar of Asthortera | Natural planetary calendar based on Asthortera's moons |
+| 1 | Asthorteran civil calendar and astronomical cycles | Moon-named civil months, with natural phenomena described on their astronomical time bases |
 | 2 | Civilizational Calendars | Local calendars used by nations, cultures, archives, and institutions |
 | 3 | BAC/AC Meta-Chronology | Universal historical translation system for documentation and readers |
 | 4 | Narrative Epoch System | Large-scale story-era classification for franchise structure |
 
 These layers do not replace each other. They coexist.
 
-The astronomical layer explains how time physically works on Asthortera. The civilizational layer explains how different societies experience and record time. The BAC/AC layer translates those timelines into one readable framework. The narrative epoch layer organizes the entire universe into major historical arcs.
+Layer 1 distinguishes civil dates from the planet's astronomical cycles. The civilizational layer explains how different societies experience and record time. The BAC/AC layer translates those timelines into one readable framework. The narrative epoch layer organizes the entire universe into major historical arcs.
 
 ---
 
 ## 3. Layer 1 — Astronomical Calendar of Asthortera
 
-The Astronomical Calendar of Asthortera is the physical and natural calendar of the planet.
+Layer 1 distinguishes two time bases. The civil calendar uses 24-hour days, a 365-day year and twelve months named after the moons. The astronomical revolution around Aurioneir takes approximately 668 civil days, or about 1.83 civil years. Use it for natural seasons, solstices, astronomical observations and orbital navigation.
 
-It is based on the twelve orbiting moons of Asthortera.
+Civil years govern BAC/AC elapsed time, age, life expectancy, GDP, growth, demographic model periods and administration. Work and education use civil or established local schedules. Festivals may follow civil dates or local tradition. Natural seasons drift relative to civil dates, and a named month guarantees neither visibility of its moon nor a universal harvest or solstice date.
 
 Core structure:
 
-> **1 Asthorteran year = 365 days**  
-> **12 months = 12 moon-months**  
-> **Each month is named after one of Asthortera's moons**
+> One Asthorteran civil year has **365 days**. Its **12 months** are each named after one of Asthortera's moons.
 
 The twelve moons are not merely astronomical objects. They also function as symbolic, ritual, emotional, and philosophical markers in Asthorteran civilization.
 
@@ -135,7 +133,7 @@ This structure allows the calendar to remain clean, symbolic, and numerically co
 
 To avoid making Asthortera feel like a direct copy of Earth, its week system should not be based on a seven-day week.
 
-The recommended Asthorteran week uses a **five-day cycle**.
+The Asthorteran civil week uses a **five-day cycle**.
 
 This creates a clean mathematical structure:
 
@@ -756,14 +754,14 @@ The following rules should govern the Reltroner Studio chronology system.
 1. BAC/AC does not replace local calendars.
 2. BAC/AC is a historical translation system for readers, scholars, archives, and cross-civilizational documentation.
 3. 0 AC always refers to the beginning of *The Abyss of Comfort*.
-4. Asthortera retains a 365-day astronomical calendar based on its twelve moons.
+4. Asthortera retains its 365-day civil calendar with twelve moon-named months and a distinct astronomical revolution of approximately 668 civil days.
 5. Every civilization may have its own year zero.
 6. Main Reltroner Studio documents should use BAC/AC to prevent timeline confusion.
 7. Local calendar terms may be used in dialogue, cultural documents, rituals, and nation-specific archives.
 8. Large historical timelines should follow cause → event → consequence, not only date listing.
 9. BAC ranges must move from larger BAC numbers to smaller BAC numbers.
 10. Voidnight is a calendar phenomenon, not a thirteenth month.
-11. The astronomical calendar provides physical structure.
+11. Layer 1 pairs the 365-day civil calendar with the planet's astronomical cycles for natural physical structure.
 12. Civilizational calendars provide cultural identity.
 13. BAC/AC provides universal readability.
 14. Narrative epochs provide franchise-scale organization.

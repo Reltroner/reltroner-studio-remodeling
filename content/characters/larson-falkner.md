@@ -701,7 +701,7 @@ This layer governs classified national-security activity, including:
 
 Strategic law preserves the state and its critical systems.
 
-## Layer Three — Astralis Preservation Law
+## Layer Three — Existential Preservation Law
 
 This is the highest and most restricted legal layer.
 
@@ -710,11 +710,11 @@ It exists for threats that exceed conventional politics, crime, or military conf
 Its purpose is the preservation of:
 
 - civilizational consciousness,
-- Astralis continuity,
+- long-term sovereign and institutional continuity,
 - resistance against Nytherion,
 - and the long-term survival of an apex civilization.
 
-Astralis Preservation Law preserves existence.
+Existential Preservation Law preserves existence.
 
 ## Larson’s Position Within the System
 

@@ -51,7 +51,7 @@ published: true
 
 ## 1. Executive Overview
 
-Reltronland is an **Apex Superpower Nation-Faction** governed as a **Cyber-Meritocratic Republic**. Its military is one of the strongest expressions of national technological capability, strategic independence, national unity, and civilization-scale continuity.
+Reltronland is an **Apex Superpower Nation-Faction** organized under **Distributed Sovereign Node Governance (DSNG)**. Its military is one of the strongest expressions of national technological capability, strategic independence, national unity, and civilization-scale continuity, while sovereign defense command remains a lawful public state mandate rather than a private node prerogative.
 
 Reltronland's defining military characteristic is **distributed military power** rather than simple numerical mass. Command, sensors, bases, logistics, industrial capacity, research, aerospace assets, and strategic infrastructure are distributed across its enormous territory.
 
@@ -423,7 +423,7 @@ Existing strategic assets include:
 - Quantum Supercruisers
 - Tron-Prime Capital Ships
 - Elite Interceptor Wings
-- Astralis Colossus Stations
+- Colossus Stations
 - Voidfront Surveillance Probes
 
 These are strategic space assets and should not be counted as ordinary airbases, groundbases, or seabases.

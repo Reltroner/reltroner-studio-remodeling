@@ -329,7 +329,7 @@ If a black diver appears near Hargenbor Bay, the deeper question is not only who
 
 - [Henchoway — Organization and Operations](../organizations/henchoway.md)
 - [Hargenbor — Sovereign Maritime Civilization](./hargenbor.md)
-- [Reltronland — Manifestation of Astralis Pinnacle](./reltronland.md)
+- [Reltronland — Country Profile](./reltronland.md)
 - [Nytherion Abyss](../philosophies/nytherion-abyss.md)
 - [Nytherion Abyss Temple](../places/nytherion-temple.md)
 - [The Abyss of Comfort — Master Narrative Architecture](../series/the-abyss-of-comfort.md)

@@ -11,7 +11,7 @@ image: "/images/asthortera-12-orbiting-moons.webp"
 
 ## 🌕 Asthortera's 12 Orbiting Moons and Calendar System
 
-Asthortera is orbited by **12 natural satellites**, forming the symbolic foundation of its **12-month, 365-day calendar system**. These moons are categorized into **4 major moons** (Earth-sized) and **8 minor moons** (dwarf satellites). Each month in the Asthorteran calendar is named after one of these moons.
+Asthortera is orbited by **12 natural satellites**, forming the symbolic foundation of its **12-month, 365-day civil calendar**. These moons are categorized into **4 major moons**, all smaller than Earth by diameter, and **8 minor moons** (dwarf satellites). Each month in the Asthorteran calendar is named after one of these moons.
 
 Each moon of Asthortera is not merely a celestial object. Each is a **symbolic pillar in the sentient rhythm of time**, shaping calendars, rituals, cultural memory, emotional symbolism, astronomical observation, and the philosophies of civilizations across the planet.
 
@@ -298,7 +298,7 @@ Morelyon's midyear prominence makes it strongly associated with reflection and r
 
 ### Narrative Role
 
-Curethea marks the final agricultural harvest.
+Curethea symbolizes the final harvest in established cultural traditions. Local harvests and natural seasons can drift against civil dates.
 
 Mythologically, it is said to guard the **“Bridge of Becoming”**, a metaphysical test of one's discipline, endurance, and work ethic.
 
@@ -440,6 +440,8 @@ Its rarity contributes directly to the concept of **Voidnight** and to its assoc
 
 ---
 
+The four major diameters span 6,900–7,300 km, with a median of 7,100 km and a spread of 400 km. This registry leaves minor diameters unassigned by the current ratification.
+
 # 📅 The Twelve-Moon Calendar
 
 The Asthorteran calendar contains **12 months**, each named after one of the planet's natural satellites.
@@ -462,14 +464,14 @@ The Asthorteran calendar contains **12 months**, each named after one of the pla
 The calendar is therefore simultaneously:
 
 * a chronological system;
-* an astronomical system;
+* a civil system whose month names commemorate astronomical bodies;
 * a cultural framework;
 * a symbolic system;
 * and a planetary identity system.
 
 The calendar month named after a moon does **not** require that moon to be continuously visible throughout that month.
 
-The calendar name is a cultural and chronological designation, while actual lunar visibility continues to follow orbital mechanics.
+The calendar name is a cultural and chronological designation. The natural revolution takes about 668 civil days. Actual visibility follows geometry, illumination and location.
 
 ---
 
@@ -479,7 +481,7 @@ The calendar name is a cultural and chronological designation, while actual luna
 
 The following registry is maintained by the **Reltronian Observatory of Celestial Mechanics** to track the movement and observational behavior of the twelve natural satellites orbiting Asthortera.
 
-The **visibility frequency** represents an approximate observational statistic rather than a guarantee that the moon will be visible on a fixed set of dates.
+The legacy visibility estimates below were recorded in days/year without a calibrated denominator, geography or sampling frame. They are retained as historical observational estimates. A month name or season guarantees no visibility, and the counts cannot be rescaled between civil and astronomical years.
 
 Visibility varies according to location, orbital geometry, atmospheric clarity, illumination, and observational conditions.
 
@@ -488,6 +490,7 @@ Visibility varies according to location, orbital geometry, atmospheric clarity, 
 ### **Aurethea**
 
 * **Type:** Major Moon
+* **Diameter:** 7,300 km (established)
 * **Orbital Period:** 30 days
 * **Rotational Sync:** Synchronous
 * **Avg Visibility:** 240 days/year
@@ -518,6 +521,7 @@ Visibility varies according to location, orbital geometry, atmospheric clarity, 
 ### **Forthena**
 
 * **Type:** Major Moon
+* **Diameter:** 7,050 km (established)
 * **Orbital Period:** 72 days
 * **Rotational Sync:** Synchronous
 * **Avg Visibility:** 260 days/year
@@ -548,6 +552,7 @@ Visibility varies according to location, orbital geometry, atmospheric clarity, 
 ### **Morelyon**
 
 * **Type:** Major Moon
+* **Diameter:** 7,150 km (established)
 * **Orbital Period:** 91 days
 * **Rotational Sync:** Synchronous
 * **Avg Visibility:** 215 days/year
@@ -578,6 +583,7 @@ Visibility varies according to location, orbital geometry, atmospheric clarity, 
 ### **Curethea**
 
 * **Type:** Major Moon
+* **Diameter:** 6,900 km (established)
 * **Orbital Period:** 84 days
 * **Rotational Sync:** Synchronous
 * **Avg Visibility:** 250 days/year

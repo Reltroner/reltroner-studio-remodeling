@@ -37,7 +37,7 @@ tags:
 
 **Classification:** National Infrastructure Protocol  
 **Jurisdiction:** Reltronland (3D–5D)  
-**Authority:** Astralis Pinnacle Governance Framework  
+**Authority:** Reltronland Governance Framework
 
 Applies to:
 

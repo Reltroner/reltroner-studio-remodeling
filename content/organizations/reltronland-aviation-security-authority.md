@@ -222,7 +222,7 @@ The globe-like navigation lines behind the central tower represent:
 - Strategic situational awareness
 - Asthortera-wide mobility
 
-## Red Astralis Accent
+## Red Compass-Star Accent
 
 The small red compass-star accent represents:
 
@@ -809,9 +809,9 @@ RASA may interface with this layer through authorized liaison channels.
 
 Strategic law preserves the state and its critical systems.
 
-## Layer Three — Astralis Preservation Law
+## Layer Three — Existential Preservation Law
 
-Astralis Preservation Law exists for threats that exceed ordinary public and national-security categories.
+Existential Preservation Law exists for threats that exceed ordinary public and national-security categories.
 
 It is designed for:
 
@@ -819,7 +819,7 @@ It is designed for:
 - Nytherion influence
 - Civilizational-memory compromise
 - Strategic consciousness preservation
-- Long-term Astralis continuity
+- Long-term civilizational continuity
 
 RASA does not control this legal layer.
 
@@ -834,7 +834,7 @@ When that occurs, RASA’s responsibility is to:
 - Protect public safety
 - Maintain institutional integrity
 
-Astralis Preservation Law preserves existence.
+Existential Preservation Law preserves existence.
 
 ---
 
@@ -870,7 +870,7 @@ Coordinates:
 
 Redley Ris represents an important example of this interface.
 
-## Astralis Institute of Civilizational Research
+## Civilizational Research Institute
 
 RASA may support research involving:
 
