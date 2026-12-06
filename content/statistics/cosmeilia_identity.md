@@ -16,7 +16,7 @@ Cosmeilia is a planet unlike any other—rooted in cosmic elegance and spiritual
 ---
 
 ## 🌠 Core Identity
-- **SDI (Sentient Development Index):** `0.907 / 1.000`
+- **SDI (Sentient Development Index):** `0.915 / 1.000`
 - **Dominant Population:** Cosmeilia-Human (cosmic aesthetic sentient lineage)  
 - **Total Sentient Population:** ~3.7 trillion  
 

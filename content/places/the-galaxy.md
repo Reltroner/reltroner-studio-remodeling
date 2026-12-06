@@ -125,7 +125,7 @@ Formalizes mutual interstellar ethics, sentient preservation, and hyperspace sec
 ---
 
 ## 🧠 **Cistheta**
-- **SDI:** 0.898  
+- **SDI:** 0.908
 - **Population:** ~10 trillion  
 - **Galactic Role:**  
   Known for techno-governance, digital enlightenment, and balanced post-human philosophy.
@@ -133,7 +133,7 @@ Formalizes mutual interstellar ethics, sentient preservation, and hyperspace sec
 ---
 
 ## ✨ **Cosmeilia**
-- **SDI:** 0.907  
+- **SDI:** 0.915
 - **Population:** ~3.7 trillion  
 - **Galactic Role:**  
   Spiritual diplomacy capital of the cosmos.  
@@ -142,7 +142,7 @@ Formalizes mutual interstellar ethics, sentient preservation, and hyperspace sec
 ---
 
 ## ⚙️ **Theartenra**
-- **SDI:** 0.889
+- **SDI:** 0.922
 - **Population:** ~1.6 trillion  
 - **Galactic Role:**  
   Center of industrial AI, orbital manufacturing, and asteroid resource extraction.
@@ -219,7 +219,7 @@ Each region offers descriptive relationships among **population scale, median ag
 ## 🌠 1. Central Region — *Central Core Belt*
 
 ### 🌍 Overview
-The **Central Region** represents the most balanced and stable civilizations — the seat of power, research, and governance. The listed Central worlds have **SDI values from 0.889 to 0.947**, including Cistheta at 0.898 and Theartenra at 0.889. High development describes aggregate capacity, not perfection or uniform ideological alignment.
+The **Central Region** represents the most balanced and stable civilizations — the seat of power, research, and governance. The four profiled Central worlds range from **0.908 to 0.947** in current planetary SDI. In descending order they are **Asthortera (0.947), Theartenra (0.922), Cosmeilia (0.915), and Cistheta (0.908)**. High development describes aggregate capacity, not perfection or uniform ideological alignment.
 
 ### **Asthortera**
 
@@ -234,7 +234,7 @@ The **Central Region** represents the most balanced and stable civilizations —
 
 * **Population:** Approximately 3.7 trillion
 * **Median Age:** 249 years
-* **Sentient Development Index (SDI):** 0.907
+* **Sentient Development Index (SDI):** 0.915
 * **Key Traits:** Cosmeilia serves as the capital of spiritual diplomacy, defined by its emphasis on radiant consciousness and metaphysical governance.
 
 ---
@@ -243,7 +243,7 @@ The **Central Region** represents the most balanced and stable civilizations —
 
 * **Population:** Approximately 10 trillion
 * **Median Age:** 215 years
-* **Sentient Development Index (SDI):** 0.898
+* **Sentient Development Index (SDI):** 0.908
 * **Key Traits:** Cistheta is a hyper-urbanized world characterized by advanced techno-governance and large-scale systemic control.
 
 ---
@@ -252,7 +252,7 @@ The **Central Region** represents the most balanced and stable civilizations —
 
 * **Population:** Approximately 1.6 trillion
 * **Median Age:** 258 years
-* **Sentient Development Index (SDI):** 0.889
+* **Sentient Development Index (SDI):** 0.922
 * **Key Traits:** Theartenra operates as an industrial stronghold, specializing in artificial intelligence development and asteroid-based resource extraction.
 
 ### 🧠 Regional Summary
@@ -356,7 +356,7 @@ Vanyathra, once a thriving frontier colony, now serves as a cautionary tale of c
 
 * **Median Age:** Between 240 and 264 years
 * **Population Range (per planet):** Approximately 100 billion to 10 trillion
-* **Sentient Development Index (SDI):** Ranges from 0.85 to 0.947
+* **Sentient Development Index (SDI):** The older regional estimate of 0.85 to 0.947 has no documented membership. The four profiled Central worlds currently span 0.908 to 0.947.
 * **Developmental State:** Balanced and enlightened civilizations with mature institutional stability and high sentient awareness.
 * **Dominant Ideology:** Astralis Pinnacle, emphasizing clarity, conscious advancement, and equilibrium between progress and responsibility.
 
@@ -548,9 +548,9 @@ Keep this model as a worldbuilding heuristic for **causal investigations**, not 
 | World | Belt | Median Age | Population | SDI |
 |---|---|---:|---:|---:|
 | Asthortera | Central | **252 years** | ~4.4 trillion | 0.947 |
-| Cosmeilia | Central | **249 years** | ~3.7 trillion | 0.907 |
-| Cistheta | Central | **215 years** | ~10 trillion | 0.898 |
-| Theartenra | Central | **258 years** | ~1.6 trillion | 0.889 |
+| Theartenra | Central | **258 years** | ~1.6 trillion | 0.922 |
+| Cosmeilia | Central | **249 years** | ~3.7 trillion | 0.915 |
+| Cistheta | Central | **215 years** | ~10 trillion | 0.908 |
 | Depeisit | Deep | **307 years** | ~25 trillion | 0.852 |
 | Vanyathra | Outer Veil | **144 years** | ~1.3 billion | ~0.413 |
 
@@ -580,7 +580,7 @@ In this worldbuilding framework, the quoted view is a **philosophical metaphor**
 * **Population Range (per planet):** Approximately 100 billion to 10 trillion
 * **Distance from Core:** Roughly 0–10 kiloparsecs
 * **Civilizational State:** Balanced, with stable demographic structures and long-matured institutions.
-* **Average SDI:** Around 0.91, reflecting high sentient awareness and systemic coherence.
+* **Earlier regional SDI estimate:** Around 0.91. Its cohort and weighting are unspecified, so it is retained as a historical estimate.
 * **Dominant Energy:** Astralis, expressed through clarity, disciplined advancement, and equilibrium between progress and responsibility.
 
 ---

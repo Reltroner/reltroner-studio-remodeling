@@ -104,19 +104,19 @@ Asthortera is a **Type 1.9 civilization**, lower than:
 
 **🪐 Cistheta**  
 - **Kardashev Level:** 2.4  
-- **SDI:** 0.898  
+- **SDI:** 0.908 (current); 0.898 (legacy estimate)
 - **Traits:** Precision, order, and ancestral technoculture  
 
 **🌠 Cosmeilia**  
 - **Kardashev Level:** 2.5+  
-- **SDI:** 0.907  
+- **SDI:** 0.915 (current); 0.907 (legacy estimate)
 - **Traits:** Beauty and universal consciousness  
 
 ---
 
 ## 🌌 Sentient Composition Across Planets — Separate Data Authorities
 
-This is a **comparative narrative overview of four named worlds**: Asthortera, Depeisit, Cosmeilia and Cistheta. **Only Asthortera's Year 0 statistics** are ratified by the NCCM V6.5 ledger; the other worlds' quoted populations, ancestry and SDIs remain legacy narrative references, not measured comparatives established by this ledger.
+This is a **comparative narrative overview of four named worlds**: Asthortera, Depeisit, Cosmeilia and Cistheta. **Only Asthortera's Year 0 statistics** are ratified by the NCCM V6.5 ledger; the other worlds' quoted populations and ancestry remain legacy narrative references. The current Cistheta and Cosmeilia SDIs come from the separate creator-ratified planetary comparison in [The Galaxy](/places/the-galaxy).
 
 ### 🌍 Planet Asthortera
 
