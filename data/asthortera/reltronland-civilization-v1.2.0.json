@@ -28284,7 +28284,8 @@
       "firm-peak-gap",
       "thermal-load-rejection-and-recovery-closure",
       "orbital-panel-module-area-material-identities",
-      "monitoring-zone-traffic-and-backbone-budget"
+      "monitoring-zone-traffic-and-backbone-budget",
+      "continuity-water-and-food-reserve-scenario-parity"
     ]
   },
   "ratification_events": [
@@ -28385,6 +28386,150 @@
       ],
       "engineering_limit": "Modeled rates and screening-only backbone capacity. No measured traffic, rollout, or failover performance was verified.",
       "ratification_id": "rs-ic-dc4b2dc16dc712e576eb3c28"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "RCCM.water_90d_actual",
+      "model_version": "RCCM V0.2",
+      "source_pointer": "/tables/metrics/358/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "km3",
+      "decimal_result": "1154.25",
+      "period": "90 civil days for the actual population scope",
+      "formula_id": "F45",
+      "formula_pointer": "/tables/formula_registry/44",
+      "inputs": {
+        "population": "855000000000",
+        "days": "90",
+        "daily_per_person": "15",
+        "unit_divisor": "1E+12"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/1/value",
+        "/tables/metrics/353/value",
+        "/tables/metrics/356/value"
+      ],
+      "checks": [
+        "decimal-equality",
+        "distinct-population-scenario",
+        "person-day-unit-conversion",
+        "continuity-reserves-table-parity",
+        "owner-decision-R15-B"
+      ],
+      "engineering_limit": "Conditional total at the supplied ration rate. This does not establish nutritional adequacy, available inventory, or delivery.",
+      "ratification_id": "rs-ic-efced9bc7bda835a2c631ccf"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "RCCM.food_90d_actual",
+      "model_version": "RCCM V0.2",
+      "source_pointer": "/tables/metrics/360/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "tonne",
+      "decimal_result": "4.617E+10",
+      "period": "90 civil days for the actual population scope",
+      "formula_id": "F46",
+      "formula_pointer": "/tables/formula_registry/45",
+      "inputs": {
+        "population": "855000000000",
+        "days": "90",
+        "daily_per_person": "0.6",
+        "unit_divisor": "1000"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/1/value",
+        "/tables/metrics/353/value",
+        "/tables/metrics/357/value"
+      ],
+      "checks": [
+        "decimal-equality",
+        "distinct-population-scenario",
+        "person-day-unit-conversion",
+        "continuity-reserves-table-parity",
+        "owner-decision-R15-B"
+      ],
+      "engineering_limit": "Conditional total at the supplied ration rate. This does not establish nutritional adequacy, available inventory, or delivery.",
+      "ratification_id": "rs-ic-bdda9794a6117b998b82114e"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "RCCM.water_90d_design",
+      "model_version": "RCCM V0.2",
+      "source_pointer": "/tables/metrics/359/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "km3",
+      "decimal_result": "3375",
+      "period": "90 civil days for the design population scope",
+      "formula_id": "F45",
+      "formula_pointer": "/tables/formula_registry/44",
+      "inputs": {
+        "population": "2500000000000",
+        "days": "90",
+        "daily_per_person": "15",
+        "unit_divisor": "1E+12"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/2/value",
+        "/tables/metrics/353/value",
+        "/tables/metrics/356/value"
+      ],
+      "checks": [
+        "decimal-equality",
+        "distinct-population-scenario",
+        "person-day-unit-conversion",
+        "continuity-reserves-table-parity",
+        "owner-decision-R15-B"
+      ],
+      "engineering_limit": "Conditional total at the supplied ration rate. This does not establish nutritional adequacy, available inventory, or delivery.",
+      "ratification_id": "rs-ic-ca9f2bb5c2f93832f510ff1c"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "RCCM.food_90d_design",
+      "model_version": "RCCM V0.2",
+      "source_pointer": "/tables/metrics/361/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "tonne",
+      "decimal_result": "1.35E+11",
+      "period": "90 civil days for the design population scope",
+      "formula_id": "F46",
+      "formula_pointer": "/tables/formula_registry/45",
+      "inputs": {
+        "population": "2500000000000",
+        "days": "90",
+        "daily_per_person": "0.6",
+        "unit_divisor": "1000"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/2/value",
+        "/tables/metrics/353/value",
+        "/tables/metrics/357/value"
+      ],
+      "checks": [
+        "decimal-equality",
+        "distinct-population-scenario",
+        "person-day-unit-conversion",
+        "continuity-reserves-table-parity",
+        "owner-decision-R15-B"
+      ],
+      "engineering_limit": "Conditional total at the supplied ration rate. This does not establish nutritional adequacy, available inventory, or delivery.",
+      "ratification_id": "rs-ic-6166667b791e51e81718bbe9"
     }
   ]
 }

@@ -3,7 +3,7 @@ title: "Cistheta Identity"
 description: "A hyper-urbanized planet of ancestral discipline and digital precision. Cistheta leads the galaxy in technocultural synthesis, merging tradition with high-speed innovation."
 author: "Rei Reltroner" 
 date: "2025-04-07"
-published: true,
+published: true
 image: "/images/cistheta_identity.webp"
 ---
 
