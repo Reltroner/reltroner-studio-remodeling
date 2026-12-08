@@ -28285,7 +28285,8 @@
       "thermal-load-rejection-and-recovery-closure",
       "orbital-panel-module-area-material-identities",
       "monitoring-zone-traffic-and-backbone-budget",
-      "continuity-water-and-food-reserve-scenario-parity"
+      "continuity-water-and-food-reserve-scenario-parity",
+      "intervention-complexes-city-cohort-and-owner-decision"
     ]
   },
   "ratification_events": [
@@ -28530,6 +28531,42 @@
       ],
       "engineering_limit": "Conditional total at the supplied ration rate. This does not establish nutritional adequacy, available inventory, or delivery.",
       "ratification_id": "rs-ic-6166667b791e51e81718bbe9"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "RATES.complexes_per_city",
+      "model_version": "RATES V0.2",
+      "source_pointer": "/tables/metrics/517/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "facility/city",
+      "decimal_result": "1E+1",
+      "period": "national design inventory",
+      "formula_id": "F79",
+      "formula_pointer": "/tables/formula_registry/78",
+      "inputs": {
+        "complexes": "24000",
+        "private_cities": "1800",
+        "regional_public_cities": "540",
+        "central_public_cities": "60"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/505/value",
+        "/tables/cities_governance/0/nodes",
+        "/tables/cities_governance/1/nodes",
+        "/tables/cities_governance/2/nodes"
+      ],
+      "checks": [
+        "decimal-equality",
+        "distinct-city-governance-groups",
+        "facility-per-city",
+        "owner-decision-ND5-B"
+      ],
+      "engineering_limit": "National design mean. The calculation does not establish site distribution or deployment feasibility.",
+      "ratification_id": "rs-ic-625042863872bb702932c700"
     }
   ]
 }
