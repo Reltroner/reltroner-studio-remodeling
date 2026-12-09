@@ -12,6 +12,8 @@ tags:
   - professional society
   - Fantasy Professional Worldbuilding
   - Dynamic Creative Mental Model
+  - Positive-Sum Civilization
+  - Lifelong Learning
   - systemic interdependence
   - Distributed Systems
   - Planetary civilization
@@ -73,7 +75,7 @@ UNITY WITHOUT HOMOGENEITY
 
 ## Binding Canon Scope and Method
 
-This is a **specialized civilizational-systems framework**, subordinate to the binding [Reltroner Studio Master Source of Truth](./reltroner-studio-master-source-of-truth.md), **version 2.5 (2026-12-09)**. It develops Asthortera's relationships, institutions, and operating systems; it does **not** replace the master constitution, country-specific canon, or the narratives themselves.
+This is a **specialized civilizational-systems framework**, subordinate to the binding [Reltroner Studio Master Source of Truth](./reltroner-studio-master-source-of-truth.md), **version 2.6 (2026-12-09)**. It develops Asthortera's relationships, institutions, and operating systems; it does **not** replace the master constitution, country-specific canon, or the narratives themselves.
 
 The governing creative logic is **systemic thinking → world model → causal interactions → consequences → new narrative states → new questions**. The framework is a *creative compound machine*: earlier decisions should remain available as inputs to later events rather than becoming disposable lore.
 
@@ -112,6 +114,8 @@ Modes are flexible, not sequential gates for every conversation. The creator may
 For example, imagining a morning commute in Reltronland, a professional conference in Aurastelia or a coastal visit in Pasgerflit does not require a demographic calculation, infrastructure audit or mandatory lore output. Such explorations may inspire later designs, but they are not canon assertions merely because they were described. If the creator elects to develop a specific design, its relevant nation-specific and planetary dependencies can be examined in the appropriate mode.
 
 The creator is Asthortera's first audience. Enjoyment and self-discovery have intrinsic value as well as the possibility of renewing creative curiosity. Sustainable creative compounding is a goal, not a guaranteed burnout remedy. There is no mandatory session quota, time limit, or obligation to turn every imagined scene into a franchise asset.
+
+**Recorded DCMM application (2026-12-09):** the creator explored the Positive-Sum Civilization premise in Imaginative Exploration without unsolicited critique, then explicitly ratified it and requested integration. It is now an authorized qualitative canon principle (see Planetary Economic System and Master §18.8). This example does not require every imaginative session to end in ratification or imply that unratified examples become canon automatically. The creative operating framework remains distinct from in-world education and economic law.
 
 ## Current Civilizational Specialization
 
@@ -393,6 +397,29 @@ This is a useful interpretation of **post-scarcity epistemic capitalism**:
 
 **Scope rule:** the Reltronland daily-spending demographics documented in the Master Source of Truth apply **only to Reltronland**. This framework describes the shared planetary *mechanism*, not a planet-wide distribution of income or expenditure.
 
+### Positive-Sum Civilization — Education, Consumption and Ecosystem Prosperity (Creator-Ratified, 2026-12-09)
+
+Under [Master Source of Truth](./reltroner-studio-master-source-of-truth.md) §18.8, Asthortera's planetary stability and high SDI coexist with immense and increasing consumption because the civilization is oriented toward expanding productive and institutional capacity, not suppressing aspirations or making others poorer. Approximately 4.412 trillion sentients represent both substantial demand and potential knowledge, creativity, professional competence and value creation. This is a qualitative mechanism, not a newly calculated carrying-capacity ratio.
+
+| Pillar | Systemic function |
+|---|---|
+| Positive-Sum Education | Develop competence, cooperation and value-creation paradigms that expand opportunities rather than normalize exploitation. |
+| Zero-Sum Educational Intolerance | Non-negotiable educational standard: systematic inculcation of exploitative zero-sum conduct is subject to formal legal process under applicable jurisdiction. Study and analysis of zero-sum games, lawful competition and critical inquiry remain distinct from inculcation. |
+| Lifelong Learning | Support learning across long lives, multiple professions and evolving disciplines; share and compound knowledge without making constant productivity compulsory. |
+| Ecosystem Prosperity Capitalism | Connect private wealth, enterprise and investment with the surrounding ecosystem's broad prosperity, purchasing power, talent, infrastructure and trust. |
+| Professional Culture and Institutional Integrity | Enable accountability, role competence, collaboration and lawful, trustworthy value creation across diverse civilizations. |
+| Civilizational Compounding | Reinforce education, human capital, innovation, productive capability, broad prosperity, consumption, demand and reinvestment. |
+
+The prevailing philosophy is that great personal wealth loses much of its value in a surrounding ecosystem of preventable material poverty. An entrepreneur can create substantial private wealth by expanding the capabilities of others; their customers and collaborators may in turn create new markets and opportunities. This is compatible with post-scarcity epistemic capitalism and competition for scarce trust, roles, attention and strategic resources. National legal implementations, sanctions, educational curricula, consumption paths, capacity coefficients and other quantitative specifications require their own canon evidence; do not invent them from the planetary principle.
+
+The causal flywheel is:
+
+    LIFELONG LEARNING → COMPETENCE → INNOVATION
+         ↑                               ↓
+    REINVESTMENT ← DEMAND / CONSUMPTION ← PROSPERITY / CAPACITY
+
+These relationships connect specialized civilizations through knowledge, investment, professional mobility and production. The framework preserves local cultures, sovereign jurisdictions, material dignity, ecological responsibility, lawful competition, rest and individual agency. It does not require a uniform economic system, zero scarcity of all resources, guaranteed returns, or a recalculation of existing NCCM values.
+
 ## Knowledge, Mobility, Law, and Infrastructure
 
 The planetary system is reinforced through:
@@ -447,6 +474,7 @@ of conscious civilizations refusing to surrender awareness.
 9. Keep professional society visible.
 10. Make systemic consequences cross borders.
 11. Make the predominant formal professional culture legible where relevant without treating aesthetic formality, corporate uniformity or universal institutional perfection as canon.
+12. Preserve Positive-Sum Civilization as the dominant developmental orientation: education, professional cooperation, capacity expansion and ecosystem prosperity should reinforce one another without erasing lawful competition or national agency.
 
 ## Master Formula
 
@@ -496,7 +524,7 @@ CIVILIZATIONAL SYSTEMS WORLDBUILDING
 
 ## Canonical Source Basis
 
-This framework originally consolidated Asthortera material as of 2026-08-12 and was revised on 2026-10-08 under the binding Master Source of Truth v2.2. The branding-alignment revision of 2026-12-09 adds Fantasy Professional Worldbuilding under Master Source of Truth v2.5 while preserving the original specialized architecture and historical source basis. The same revision incorporates the Dynamic Creative Mental Model as creator-side worldbuilding practice under Master §§47.6–47.8, without changing the planet's in-world laws or numerical baselines. Its original specialized sources remain relevant, subject to that higher-level constitutional precedence. The original source basis includes:
+This framework originally consolidated Asthortera material as of 2026-08-12 and was revised on 2026-10-08 under the binding Master Source of Truth v2.2. The branding-alignment revision of 2026-12-09 adds Fantasy Professional Worldbuilding under Master Source of Truth v2.5 while preserving the original specialized architecture and historical source basis. The same revision incorporates the Dynamic Creative Mental Model as creator-side worldbuilding practice under Master §§47.6–47.8, without changing the planet's in-world laws or numerical baselines. A subsequent creator-ratified revision on 2026-12-09 (Master v2.6) incorporates Positive-Sum Civilization and its education/economic architecture and records its DCMM discovery-to-integration context. Its original specialized sources remain relevant, subject to that higher-level constitutional precedence. The original source basis includes:
 
 1. **Queen Valethra Seraphine Lunara** --- source-of-truth character, civilizational, governance, philosophy, Aurora Sancta, Aurora Covenant, Aurora Shield, and Apex relationship framework.
 
@@ -1899,6 +1927,7 @@ Apply this test when a candidate is deliberately advanced toward canon acceptanc
 9. **Sovereignty and local agency:** Can participating states disagree and correct themselves without a universal savior?
 10. **Creative compounding:** Does the outcome create reusable consequences, unresolved questions, or meaningful future state?
 11. **Fantasy Professional Worldbuilding:** Where relevant, does the design preserve the dominant professional cultural baseline while retaining genre pluralism, local agency, contextual formality and evidence-based fantasy mechanisms?
+12. **Positive-Sum Civilization:** Where relevant, does the design respect positive-sum education, legal accountability for exploitative inculcation, lifelong learning and capacity-expanding prosperity while preserving lawful competition, jurisdictional specificity and ledger authority?
 
 This is a **compliance test**, not a requirement to copy every master-constitution section into each worldbuilding article.
 
@@ -2576,6 +2605,8 @@ ASTHORTERA
 
 **Brand identity:** Fantasy Professional Worldbuilding names the predominant formal professional culture of this one diverse fantasy civilization; Civilizational Systems Worldbuilding explains the architecture that enables its interdependence. Neither requires uniformity or eliminates fantasy.
 
+**Developmental orientation:** Positive-Sum Civilization names the ratified in-world education, prosperity and capacity-expansion paradigm; the Dynamic Creative Mental Model remains the creator-side framework for discovering and developing such canon.
+
 # CANONICAL END
 
 Civilizational Systems Worldbuilding
@@ -2584,4 +2615,4 @@ Civilizational Systems Worldbuilding
 
 **Reltroner Studio**
 
-**Original synthesis: 2026-08-12 · Master-aligned revision: 2026-10-08 (Master Source of Truth v2.2) · Branding and creative-practice alignment revision: 2026-12-09 (Master Source of Truth v2.5)**
+**Original synthesis: 2026-08-12 · Master-aligned revision: 2026-10-08 (Master Source of Truth v2.2) · Branding and creative-practice alignment revision: 2026-12-09 (Master Source of Truth v2.5) · Positive-Sum Civilization ratification: 2026-12-09 (Master Source of Truth v2.6)**

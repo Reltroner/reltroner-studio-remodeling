@@ -2,7 +2,7 @@
 title: "Reltroner Studio — Master Apex Architecture, Operating, Narrative, Branding, and Worldbuilding Constitution"
 description: "Binding Apex Source of Truth for Creative Compound Systems, Civilizational Simulation, Canon Architecture, Narrative Modes, Brand Positioning, Distribution, Studio Operations, and Long-Term Worldbuilding"
 author: "Rei Reltroner"
-version: "2.5"
+version: "2.6"
 status: "Binding Apex Source of Truth"
 date: "2026-10-07"
 lastUpdated: "2026-12-09"
@@ -35,6 +35,8 @@ tags:
   - Strategic Focus Governance
   - Fantasy Professional Worldbuilding
   - Dynamic Creative Mental Model
+  - Positive-Sum Civilization
+  - Lifelong Learning
 ---
 
 
@@ -120,6 +122,8 @@ Changes should be explicit, documented, and versioned.
 The revision of 1 December 2026 integrates creator decisions R-01 through R-14. The physical, narrative, institutional and communication clauses below supersede conflicting earlier descriptions within that scope. The [Communication Framework](/principles/reltroner-studio-communication-framework) governs reader-facing implementation under this constitution. Ratified numerical accounts remain in the [active NCCM ledger](https://github.com/Reltroner/reltroner-studio/blob/main/data/asthortera/nccm-v6-active-cross-domain.json).
 
 The revision of 9 December 2026 (v2.5) records the creator-directed identification of **Fantasy Professional Worldbuilding** as Asthortera’s worldbuilding brand and predominant formal professional culture. This is an explicit identity clarification, not a historical in-world reform, numerical canon change, or replacement of the studio’s apex product identity. See §§5.9, 15.8 and 56. The same v2.5 revision incorporates the creator-directed **Dynamic Creative Mental Model (DCMM)** discovered on 9 December 2026: a flexible creative operating framework for protecting imaginative freedom, creator agency, and sustainable creative compounding without weakening release integrity (§§47.6–47.8, 50.1 and 56). This is an out-of-world operating principle, not a new historical or numerical canon fact.
+
+The subsequent revision of 9 December 2026 (v2.6) records the creator's explicit ratification of **Positive-Sum Civilization**, positive-sum education, lifelong learning, ecosystem prosperity capitalism, and civilizational compounding as Asthorteran canon (§18.8 and constitutional principle 56). It also records this discovery as an example of the Dynamic Creative Mental Model (§47.7). Qualitative ratification is distinct from quantitative model acceptance and public release. No new numerical account or historical enactment date is assigned.
 
 ## 0.4 Source Authority and Evidence Semantics
 
@@ -1891,6 +1895,36 @@ Ordinary work, family, love, grief, friendship and rest remain legitimate subjec
 
 ---
 
+## 18.8 Positive-Sum Civilization and Lifelong Learning (Creator-Ratified, 2026-12-09)
+
+**Asthortera is a Positive-Sum Civilization:** its dominant developmental orientation is to expand collective productive, intellectual, institutional and infrastructural capacity rather than make prosperity depend on depriving others. With approximately 4.412 trillion sentients and planetary SDI 0.947, its immense consumption burden coexists with a comparatively stable, highly developed planetary order. Its prosperity is not premised on reducing individual consumption: rising consumption and aspirations are supported through expanding capacity, innovation, productive efficiency, and value creation. This is a ratified qualitative civilizational mechanism, not a calculated planetary carrying-capacity or Earth-to-Asthortera consumption ratio.
+
+**Positive-Sum Education and Zero-Sum Educational Intolerance.** Asthortera maintains a non-negotiable educational standard against educational practices that systematically instill exploitative zero-sum conduct: treating others' deprivation, powerlessness, or destruction of opportunity as the necessary foundation of personal success. Such violations are subject to formal legal process under applicable jurisdiction, not merely voluntary pedagogical criticism. Teaching zero-sum game theory, history, strategy or defensive analysis as knowledge is distinct from inculcating exploitation; bounded competitive games, scarce opportunities, lawful rivalry and critical inquiry remain possible. The exact statutory elements, enforcement bodies, procedures and penalties remain for jurisdiction-specific canon; the ratified rule is the strict standard and legal accountability, not an invented uniform penal code.
+
+**Lifelong Learning** is a dominant planetary educational and professional culture. Education extends beyond graduation or initial employment: sentients can develop new disciplines, change professions, share knowledge, collaborate and accumulate competence across long lives. Learning is not a compulsory productivity quota or a condition of material dignity; rest, ordinary life and voluntary participation remain legitimate.
+
+**Ecosystem Prosperity Capitalism** connects private wealth creation with the prosperity of the surrounding social and economic ecosystem. Wealth, enterprise, ownership, discretionary consumption, investment and competition remain legitimate. The prevailing principle is that great private wealth loses much of its lived and civilizational value when preventable material deprivation persists around it. Broad prosperity supports demand, talent, infrastructure, trust, collaboration, innovation and further opportunities for private and public value creation. This complements post-scarcity epistemic capitalism (§18.4), not an abolition of markets or a claim of identical incomes, mandatory redistribution mechanisms, guaranteed institutional acceptance, or an absence of competition.
+
+**Civilizational Compounding** is the reinforcing relationship among lifelong education, human capital, innovation, expanded productive capacity, broad prosperity, increasing consumption, and reinvestment in new capabilities. Professional culture and institutional integrity support that relationship. Population is both a consumption demand and a potential source of knowledge, creativity, experience, demand and value creation.
+
+    POSITIVE-SUM EDUCATION / LIFELONG LEARNING
+                    ↓
+    COMPETENCE / KNOWLEDGE / PROFESSIONAL COOPERATION
+                    ↓
+    INNOVATION / PRODUCTIVE AND INSTITUTIONAL CAPACITY
+                    ↓
+    BROAD PROSPERITY / PURCHASING POWER
+                    ↓
+    CONSUMPTION / DEMAND / INVESTMENT
+                    ↓
+    FURTHER EDUCATION AND CAPABILITY CREATION
+
+The flywheel is a causal design principle, not a guarantee of automatic growth at every moment, a perpetual-motion claim, or a quantified elasticity. Material dignity, ecological and legal responsibilities, sovereign agency, epistemic competition, scarce attention and exceptional failures remain governed by the existing canon. The active NCCM ledger retains authority over quantitative accounts; no new GDP, consumption, efficiency, SDI, population, or planetary-capacity values follow automatically from this ratification.
+
+> **The prevailing ideal is to enlarge the capacity of civilization to support expanding lives, rather than require others to become poorer for one person to prosper.**
+
+---
+
 # 19. Earth-to-Asthortera Translation Framework
 
 ## 19.1 Do Not Copy Earth 1:1
@@ -3230,7 +3264,7 @@ The creator owns the active creative mode and may change it using ordinary langu
 
 - When Imaginative Exploration is active, join the imaginative premise; elaborate sensory experiences, ordinary life, aesthetics, emotions and possibilities. Do not introduce unsolicited constructive critique, feasibility audits, canon contradiction hunts, Earth-realism objections, scoring, validation demands or pressure to formalize the idea. Do not require a useful output.
 - In Creative Discovery and Systemic Brainstorming, develop the requested possibilities and relationships. Do not automatically switch to criticism or validation merely because an idea is ambitious, incomplete or unusual.
-- When the creator requests critique, testing, implementation, or canon acceptance, adopt the corresponding mode for that task. Keep its scope explicit; do not retrospectively treat all prior exploration as approved canon. Return to the creator's chosen mode when requested.
+- When the creator requests critique, testing, implementation, or canon acceptance, adopt the corresponding mode for that task. Keep its scope explicit; do not retrospectively treat all prior exploration as approved canon. Return to the creator's chosen mode when requested. Explicit ratification changes the authority of the specified idea, not the mode or status of every earlier speculative statement; when the creator requests a repository patch, perform bounded Canon Integration and preserve release controls. The 9 December 2026 Positive-Sum Civilization ratification (§18.8) is a recorded example of imaginative exploration followed by explicit creator acceptance and documentation, not a mandatory sequence for future sessions.
 - If intent is unclear, follow the immediate conversational purpose and the last applicable explicit mode instruction where available. Ask a brief clarification only when a material ambiguity prevents useful work; otherwise proceed with a reversible interpretation. A new assistant/session should not claim persistent context it cannot access.
 - Do not confuse imaginative engagement with factual agreement, proof, official endorsement, or commercial validation. Keep fictional possibilities distinct from real-world factual claims and observe applicable safety, consent, security and authorization boundaries.
 - Preserve the existing canon lifecycle and authority. Mode selection does not authorize publication, commits, deployment, irreversible changes, or unratified qualitative canon. Apply existing delegated deterministic correction rules only within their authorized scope; the assistant must not expand its own authority.
@@ -4874,6 +4908,7 @@ Reltroner Studio must preserve the following truths:
 53. **Public institutional wording describes functions. Preserve spiritual and necessary historical references in context, and use the minimum lore the reader needs for the current choice.**
 54. **Fantasy Professional Worldbuilding is Asthortera’s worldbuilding brand identity. Formal professional culture predominates in its contemporary planetary civilization without requiring cultural homogenization, universal formality, moral perfection or the elimination of fantasy. Civilizational Systems Worldbuilding remains its specialized systemic architecture.**
 55. **The Dynamic Creative Mental Model protects creator-directed, non-linear switching between imagination, discovery, systemic brainstorming, constructive evaluation, deterministic validation and authorized canon integration. Imaginative exploration is legitimate without unsolicited criticism or deliverables; acceptance and publication still require the applicable canon gates. Sustainable creative compounding and self-knowledge are operating objectives, not guaranteed outcomes.**
+56. **Asthortera's Positive-Sum Civilization is grounded in legally enforced educational intolerance of exploitative zero-sum inculcation, lifelong learning, ecosystem prosperity capitalism, professional culture, institutional integrity and civilizational compounding. Its broad prosperity supports expanding consumption through expanding capability, not through required consumption reduction or deprivation of others. Lawful competition, sovereign agency, material dignity, critical inquiry and the authority of quantitative canon remain intact (§18.8).**
 
 ---
 
