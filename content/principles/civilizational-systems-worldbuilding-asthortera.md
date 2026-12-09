@@ -4,12 +4,14 @@ description: "A world where civilizations are intentionally different in identit
 image: "/images/civilizational-systems-worldbuilding-asthortera.webp"
 author: "Rei Reltroner"
 date: "2026-08-12"
-lastUpdated: "2026-10-08"
+lastUpdated: "2026-12-09"
 published: true
 category: "Worldbuilding · Civilizational Systems · Asthortera"
 tags:
   - Asthortera
   - professional society
+  - Fantasy Professional Worldbuilding
+  - Dynamic Creative Mental Model
   - systemic interdependence
   - Distributed Systems
   - Planetary civilization
@@ -71,7 +73,7 @@ UNITY WITHOUT HOMOGENEITY
 
 ## Binding Canon Scope and Method
 
-This is a **specialized civilizational-systems framework**, subordinate to the binding [Reltroner Studio Master Source of Truth](./reltroner-studio-master-source-of-truth.md), **version 2.2 (2026-10-08)**. It develops Asthortera's relationships, institutions, and operating systems; it does **not** replace the master constitution, country-specific canon, or the narratives themselves.
+This is a **specialized civilizational-systems framework**, subordinate to the binding [Reltroner Studio Master Source of Truth](./reltroner-studio-master-source-of-truth.md), **version 2.5 (2026-12-09)**. It develops Asthortera's relationships, institutions, and operating systems; it does **not** replace the master constitution, country-specific canon, or the narratives themselves.
 
 The governing creative logic is **systemic thinking → world model → causal interactions → consequences → new narrative states → new questions**. The framework is a *creative compound machine*: earlier decisions should remain available as inputs to later events rather than becoming disposable lore.
 
@@ -91,6 +93,25 @@ The governing creative logic is **systemic thinking → world model → causal i
 These numbers define the **planetary scale**, not Reltronland's national demographic distribution. Nation-specific financial classes, including Reltronland's daily $REL spending tiers, must remain nation-specific.
 
 A civilization's symbolic aesthetic, technical specialization, government, and institutional development are connected, but **none is a substitute for the others**. Aesthetic difference is meaningful because it has institutional and lived consequences.
+
+## Dynamic Creative Mental Model — Worldbuilding Practice
+
+Asthortera's **Fantasy Professional Worldbuilding** is its worldbuilding identity; **Civilizational Systems Worldbuilding** explains the world's architecture; the **Dynamic Creative Mental Model (DCMM)** governs how the creator and AI collaborators may develop and enjoy that world. These are distinct layers. The binding operating contract is in [Master Source of Truth](./reltroner-studio-master-source-of-truth.md), §§47.6–47.8 and 50.1.
+
+| Mode | Application to Asthortera |
+|---|---|
+| Imaginative Exploration | Enjoy a world map, imagine daily professional life, city atmospheres, travel, cultures, fantasy, ordinary relationships and experiences. AI joins the imagination without unsolicited critique, audit, or deliverable pressure. |
+| Creative Discovery | Notice emerging cultural identities, narrative possibilities and connections between civilizations. |
+| Systemic Brainstorming | Deepen institutions, economies, governance, technology, metaphysics and lived consequences. |
+| Constructive Evaluation | Deliberately examine trade-offs, coherence, blind spots and weaknesses of selected designs. |
+| Deterministic Validation | Verify applicable numerical models, dependencies, logic, sources and reproducible consistency; keep interpretive judgments separate. |
+| Canon Integration | Incorporate authorized and validated changes through existing canon and release governance. |
+
+Modes are flexible, not sequential gates for every conversation. The creator may revisit or remain in imagination, explore a country purely for enjoyment, or change modes using ordinary language. An AI collaborator should follow the requested mode, not automatically turn imagination into constructive evaluation or a task to produce a document.
+
+For example, imagining a morning commute in Reltronland, a professional conference in Aurastelia or a coastal visit in Pasgerflit does not require a demographic calculation, infrastructure audit or mandatory lore output. Such explorations may inspire later designs, but they are not canon assertions merely because they were described. If the creator elects to develop a specific design, its relevant nation-specific and planetary dependencies can be examined in the appropriate mode.
+
+The creator is Asthortera's first audience. Enjoyment and self-discovery have intrinsic value as well as the possibility of renewing creative curiosity. Sustainable creative compounding is a goal, not a guaranteed burnout remedy. There is no mandatory session quota, time limit, or obligation to turn every imagined scene into a franchise asset.
 
 ## Current Civilizational Specialization
 
@@ -153,6 +174,16 @@ cross-civilizational systems.
 A person's civilizational identity therefore does not prevent planetary
 
 professional participation.
+
+## Fantasy Professional Worldbuilding
+
+**Fantasy Professional Worldbuilding** is the worldbuilding brand identity of Asthortera: a fantasy second world where formal professional culture predominates in the contemporary planetary civilization. **Civilizational Systems Worldbuilding** is the specialized architecture that explains how this lived culture connects differentiated civilizations without homogenizing them. The brand is not a replacement for the architecture, the studio’s apex identity, or any nation-specific canon. The binding definition and boundaries are in [Master Source of Truth](./reltroner-studio-master-source-of-truth.md), §§5.9 and 15.8.
+
+Professional society is more than a visual convention. Its expressions include contextual formal communication, role responsibility, competence, institutional participation, accountability, and collaboration across specialized communities. Professional life can be scientific, artistic, administrative, commercial, technical, diplomatic or otherwise locally grounded. Fantasy, advanced technology and metaphysical realities may participate in such systems where their own canon supports it; not every mystery is understood or institutionally controllable.
+
+Predominance does not mean universality. Local aesthetics, spiritual practices, traditions, governance models, historical conditions, informal life, leisure, family relationships and individual agency remain distinct. Professional competence is not moral perfection; institutional trust can coexist with criticism, uncertainty, abuse, or failure. Formality is contextual rather than a mandatory dress or speech code. A nation does not need to resemble Reltronland, or a corporate workplace, to express professional culture.
+
+For worldbuilding, show the culture through ordinary lived work and cooperation, decisions, constraints, relationships and consequences. Do not infer unratified regulatory systems, professions, supernatural mechanisms or uniform national institutions solely from the brand label.
 
 ## Genre Pluralism
 
@@ -415,6 +446,7 @@ of conscious civilizations refusing to surrender awareness.
 8. Do not equate futuristic aesthetics with cultural homogenization.
 9. Keep professional society visible.
 10. Make systemic consequences cross borders.
+11. Make the predominant formal professional culture legible where relevant without treating aesthetic formality, corporate uniformity or universal institutional perfection as canon.
 
 ## Master Formula
 
@@ -464,7 +496,7 @@ CIVILIZATIONAL SYSTEMS WORLDBUILDING
 
 ## Canonical Source Basis
 
-This framework originally consolidated Asthortera material as of 2026-08-12 and was revised on 2026-10-08 under the binding Master Source of Truth v2.2. Its original specialized sources remain relevant, subject to that higher-level constitutional precedence. The original source basis includes:
+This framework originally consolidated Asthortera material as of 2026-08-12 and was revised on 2026-10-08 under the binding Master Source of Truth v2.2. The branding-alignment revision of 2026-12-09 adds Fantasy Professional Worldbuilding under Master Source of Truth v2.5 while preserving the original specialized architecture and historical source basis. The same revision incorporates the Dynamic Creative Mental Model as creator-side worldbuilding practice under Master §§47.6–47.8, without changing the planet's in-world laws or numerical baselines. Its original specialized sources remain relevant, subject to that higher-level constitutional precedence. The original source basis includes:
 
 1. **Queen Valethra Seraphine Lunara** --- source-of-truth character, civilizational, governance, philosophy, Aurora Sancta, Aurora Covenant, Aurora Shield, and Apex relationship framework.
 
@@ -1575,6 +1607,7 @@ Any future civilization added to Asthortera should answer:
 ### Professional society
 
 -   Which professions are especially developed?
+- How is the predominant professional culture expressed in local daily life, institutions and external cooperation, without erasing distinct culture or informal life?
 
 ### Specialization
 
@@ -1853,7 +1886,7 @@ A system can be **fully operational** yet expose an epistemic weakness. Converse
 
 ## 34.2 Canon Integrity Test for New Civilizational Designs
 
-Before finalizing a civilization, urban node, international institution, economic dispute, or scene, verify:
+Apply this test when a candidate is deliberately advanced toward canon acceptance or release, not as an unsolicited interruption of Imaginative Exploration. Under the Dynamic Creative Mental Model, private imagination is not automatically a candidate and may end without an artifact. Before finalizing a civilization, urban node, international institution, economic dispute, or scene, verify:
 
 1. **Authority:** Does it comply with the current Master Source of Truth and the relevant nation-specific canon?
 2. **Scale:** Are planet-level figures distinguished from nation-, city-, and building-level statistics?
@@ -1865,6 +1898,7 @@ Before finalizing a civilization, urban node, international institution, economi
 8. **Narrative sampling:** Does an exceptional conflict remain exceptional without erasing the planetary baseline?
 9. **Sovereignty and local agency:** Can participating states disagree and correct themselves without a universal savior?
 10. **Creative compounding:** Does the outcome create reusable consequences, unresolved questions, or meaningful future state?
+11. **Fantasy Professional Worldbuilding:** Where relevant, does the design preserve the dominant professional cultural baseline while retaining genre pluralism, local agency, contextual formality and evidence-based fantasy mechanisms?
 
 This is a **compliance test**, not a requirement to copy every master-constitution section into each worldbuilding article.
 
@@ -2540,6 +2574,8 @@ ASTHORTERA
 
 ---
 
+**Brand identity:** Fantasy Professional Worldbuilding names the predominant formal professional culture of this one diverse fantasy civilization; Civilizational Systems Worldbuilding explains the architecture that enables its interdependence. Neither requires uniformity or eliminates fantasy.
+
 # CANONICAL END
 
 Civilizational Systems Worldbuilding
@@ -2548,4 +2584,4 @@ Civilizational Systems Worldbuilding
 
 **Reltroner Studio**
 
-**Original synthesis: 2026-08-12 · Master-aligned revision: 2026-10-08 (Master Source of Truth v2.2)**
+**Original synthesis: 2026-08-12 · Master-aligned revision: 2026-10-08 (Master Source of Truth v2.2) · Branding and creative-practice alignment revision: 2026-12-09 (Master Source of Truth v2.5)**
