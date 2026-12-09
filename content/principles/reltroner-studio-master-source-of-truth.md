@@ -2,7 +2,7 @@
 title: "Reltroner Studio — Master Apex Architecture, Operating, Narrative, Branding, and Worldbuilding Constitution"
 description: "Binding Apex Source of Truth for Creative Compound Systems, Civilizational Simulation, Canon Architecture, Narrative Modes, Brand Positioning, Distribution, Studio Operations, and Long-Term Worldbuilding"
 author: "Rei Reltroner"
-version: "2.6"
+version: "2.7"
 status: "Binding Apex Source of Truth"
 date: "2026-10-07"
 lastUpdated: "2026-12-09"
@@ -37,6 +37,7 @@ tags:
   - Dynamic Creative Mental Model
   - Positive-Sum Civilization
   - Lifelong Learning
+  - Asthorteran Fashion Culture
 ---
 
 
@@ -124,6 +125,8 @@ The revision of 1 December 2026 integrates creator decisions R-01 through R-14. 
 The revision of 9 December 2026 (v2.5) records the creator-directed identification of **Fantasy Professional Worldbuilding** as Asthortera’s worldbuilding brand and predominant formal professional culture. This is an explicit identity clarification, not a historical in-world reform, numerical canon change, or replacement of the studio’s apex product identity. See §§5.9, 15.8 and 56. The same v2.5 revision incorporates the creator-directed **Dynamic Creative Mental Model (DCMM)** discovered on 9 December 2026: a flexible creative operating framework for protecting imaginative freedom, creator agency, and sustainable creative compounding without weakening release integrity (§§47.6–47.8, 50.1 and 56). This is an out-of-world operating principle, not a new historical or numerical canon fact.
 
 The subsequent revision of 9 December 2026 (v2.6) records the creator's explicit ratification of **Positive-Sum Civilization**, positive-sum education, lifelong learning, ecosystem prosperity capitalism, and civilizational compounding as Asthorteran canon (§18.8 and constitutional principle 56). It also records this discovery as an example of the Dynamic Creative Mental Model (§47.7). Qualitative ratification is distinct from quantitative model acceptance and public release. No new numerical account or historical enactment date is assigned.
+
+The subsequent v2.7 revision of 9 December 2026 records the creator-ratified and refined Asthorteran Fashion Culture (§15.9 and constitutional principle 57), with a national fashion register in [Civilizational Systems Worldbuilding](./civilizational-systems-worldbuilding-asthortera.md). This is a qualitative cultural and visual-continuity decision, not a new fashion census, universal dress law, occupational licensing rule, or historical reform event. The Dynamic Creative Mental Model remains the creator-side operating contract.
 
 ## 0.4 Source Authority and Evidence Semantics
 
@@ -1590,6 +1593,25 @@ In contemporary Asthortera, formal professional culture is a predominant planeta
 Show this baseline through lived interactions, institutions, competent ordinary work and meaningful consequences, not only through costumes, titles or spectacular elite settings. Informal speech, leisure, family life, humor, artistic experimentation, rest, dissent and non-professional communities remain legitimate. Formality is contextual; professionalism is not proof of moral virtue, universal meritocracy, perfect institutions or freedom from Nytherion. Material dignity and local agency remain protected by the existing canon.
 
 Fantasy phenomena may participate in professional or institutional systems where supported by their specific canon. Do not infer that every supernatural phenomenon is understood, regulated, controllable or commercially usable. Historical cultures and exceptional local conditions retain their own evidence-based development.
+
+---
+
+## 15.9 Asthorteran Fashion Culture (Creator-Ratified, 2026-12-09)
+
+**Global and national fashion coexist.** Asthortera has a shared planetary visual signature expressed through everyday professional culture, together with prominent national fashion identities reflecting each civilization's passions, professions, institutions and aesthetics. Both can be common in the same population and even in the same outfit. Where specified by the creator, the prevalence of national and global styles is qualitatively comparable; no exact percentages, mutually exclusive categories, or uniform country-by-country distribution are assigned.
+
+- **First-ranked general fashion:** formal professional wear, including full-length trousers whose hems cover the ankles or reach toward the heels. Male and female residents commonly wear long trousers; female residents more often choose unisex long trousers than skirts. Photo-bearing employee/work ID cards worn on the front of the body are a familiar feature of everyday professional dress.
+- **Second-ranked general fashion:** checkered shirts originating in Pencilfania and adopted across Asthortera, commonly paired with full-length trousers or jeans by both male and female residents.
+- **Less common styles:** hoodies, shorts and sleeveless shirts are associated with influences from outside Asthortera and are relatively uncommon, but exist. Short-sleeved clothing and short skirts also exist; the origin claim is not extended to those categories without evidence.
+- **Athletic wear:** full-length training trousers and leggings are common for both male and female residents, with silhouettes similar to full-length swimwear. Short-sleeved tops, shorts and short skirts remain available and less prevalent than long athletic bottoms in the stated context.
+- **Aquatic wear:** wetsuits or long-sleeved swim tops paired with full-length swim bottoms are common for both male and female residents at pools, waterparks, beaches, rivers and other aquatic recreation sites. Short swimwear, bikinis and other more revealing swim styles are relatively uncommon, not forbidden.
+- **Setting-specific gender premise:** the creator assigns two gender categories, male and female, in Asthortera. This is a fictional setting premise; it does not establish species-specific reproductive biology, medical rules, citizenship restrictions or an assertion about real-world gender.
+
+These are cultural preferences and relative prevalence, not compulsory dress codes. National attire may be a civilian aesthetic rather than proof of occupation, rank, authorization or professional credentials. Authentic employee identification and specialized protective equipment retain their applicable functions and rules. Private preferences, leisure, national traditions, and context-specific clothing remain legitimate.
+
+**Reltronland's fashion anomaly:** premium corporate professional fashion is itself its national identity, closely overlapping the dominant global formal professional style rather than forming a separate thematic counterpart. The distinction is its premium corporate expression and structural civilizational identity, not a claim of exclusive ownership of global fashion or universal superiority.
+
+The [national fashion register](./civilizational-systems-worldbuilding-asthortera.md) distinguishes creator-ratified national identities, source-supported context, development candidates and unassigned states. Its country-specific refinements are subordinate to this principle and nation-specific canon. External visual analogies are translation references, not imported Earth history or third-party fictional continuity. Do not treat an illustration, costume, or unassigned percentage as demographic evidence.
 
 ---
 
@@ -4909,6 +4931,7 @@ Reltroner Studio must preserve the following truths:
 54. **Fantasy Professional Worldbuilding is Asthortera’s worldbuilding brand identity. Formal professional culture predominates in its contemporary planetary civilization without requiring cultural homogenization, universal formality, moral perfection or the elimination of fantasy. Civilizational Systems Worldbuilding remains its specialized systemic architecture.**
 55. **The Dynamic Creative Mental Model protects creator-directed, non-linear switching between imagination, discovery, systemic brainstorming, constructive evaluation, deterministic validation and authorized canon integration. Imaginative exploration is legitimate without unsolicited criticism or deliverables; acceptance and publication still require the applicable canon gates. Sustainable creative compounding and self-knowledge are operating objectives, not guaranteed outcomes.**
 56. **Asthortera's Positive-Sum Civilization is grounded in legally enforced educational intolerance of exploitative zero-sum inculcation, lifelong learning, ecosystem prosperity capitalism, professional culture, institutional integrity and civilizational compounding. Its broad prosperity supports expanding consumption through expanding capability, not through required consumption reduction or deprivation of others. Lawful competition, sovereign agency, material dignity, critical inquiry and the authority of quantitative canon remain intact (§18.8).**
+57. **Asthorteran Fashion Culture preserves a dominant global professional full-length style, Pencilfania-origin checkered fashion, common full-length athletic and aquatic clothing, and distinct national identities. Reltronland's premium corporate professional aesthetic is an overlapping structural anomaly. Cultural prevalence is not mandatory dress, proof of occupational credentials, or a quantified census (§15.9).**
 
 ---
 
