@@ -34,6 +34,7 @@ tags:
   - Community Readiness
   - Strategic Focus Governance
   - Fantasy Professional Worldbuilding
+  - Dynamic Creative Mental Model
 ---
 
 
@@ -118,7 +119,7 @@ Changes should be explicit, documented, and versioned.
 
 The revision of 1 December 2026 integrates creator decisions R-01 through R-14. The physical, narrative, institutional and communication clauses below supersede conflicting earlier descriptions within that scope. The [Communication Framework](/principles/reltroner-studio-communication-framework) governs reader-facing implementation under this constitution. Ratified numerical accounts remain in the [active NCCM ledger](https://github.com/Reltroner/reltroner-studio/blob/main/data/asthortera/nccm-v6-active-cross-domain.json).
 
-The revision of 9 December 2026 (v2.5) records the creator-directed identification of **Fantasy Professional Worldbuilding** as Asthortera’s worldbuilding brand and predominant formal professional culture. This is an explicit identity clarification, not a historical in-world reform, numerical canon change, or replacement of the studio’s apex product identity. See §§5.9, 15.8 and 56.
+The revision of 9 December 2026 (v2.5) records the creator-directed identification of **Fantasy Professional Worldbuilding** as Asthortera’s worldbuilding brand and predominant formal professional culture. This is an explicit identity clarification, not a historical in-world reform, numerical canon change, or replacement of the studio’s apex product identity. See §§5.9, 15.8 and 56. The same v2.5 revision incorporates the creator-directed **Dynamic Creative Mental Model (DCMM)** discovered on 9 December 2026: a flexible creative operating framework for protecting imaginative freedom, creator agency, and sustainable creative compounding without weakening release integrity (§§47.6–47.8, 50.1 and 56). This is an out-of-world operating principle, not a new historical or numerical canon fact.
 
 ## 0.4 Source Authority and Evidence Semantics
 
@@ -3206,6 +3207,58 @@ Do not reward an addition solely for greater size, strangeness, power, darkness,
 
 ---
 
+## 47.6 Dynamic Creative Mental Model (DCMM)
+
+**The creator must be free to choose the mental mode that serves the current creative need.** Generating possibilities and evaluating them are complementary capabilities, not obligations that must operate simultaneously. Premature evaluation can interrupt imaginative momentum; evaluation remains essential when a candidate approaches canon acceptance.
+
+The creator identified this framework on 9 December 2026 after developing Reltroner Studio with AI since March 2025. It records a discovered working preference and an operating direction, not a retrospective claim that earlier progress would have been quantifiably greater or a validated psychological treatment.
+
+| Creative mode | Human purpose | AI role | Possible output |
+|---|---|---|---|
+| Imaginative Exploration | Enjoy, inhabit and freely imagine the world | Imaginative companion; expand atmosphere, experiences and possibilities without unsolicited constructive criticism | Images of lived experience, scenes, feelings, raw possibilities, or enjoyment alone |
+| Creative Discovery | Notice patterns, identities and new relationships | Discovery partner; name emerging concepts and offer alternatives without forcing closure | Questions, concepts, hypotheses and candidate abstractions |
+| Systemic Brainstorming | Build depth and connect domains | Systems-design partner; expand structures, causal relationships and implications at the requested depth | Models, relationships and candidate designs |
+| Constructive Evaluation | Improve ideas through deliberate critique | Constructive critic; identify weaknesses, trade-offs, contradictions and improvement options | Evaluation findings and revisions |
+| Deterministic Validation | Establish reproducible consistency where applicable | Auditor; check arithmetic, logic, dependencies, evidence and scope; distinguish deterministic tests from interpretive judgments | Test results, evidence and unresolved blockers |
+| Canon Integration | Incorporate authorized, validated changes | Implementation partner; preserve source authority, version history, dependencies and release controls | Governed canon or operating-document changes |
+
+These modes are **selectable, reversible, repeatable and non-linear**. A creator may stay in a mode, skip nonessential exploration steps, return to imagination, combine explicitly chosen roles, or end a session without generating a deliverable. No mandatory six-step pipeline, session duration, productivity quota, or canon ratification follows from the framework. Required validation and release controls still apply when accepting or publishing canon.
+
+## 47.7 Human–AI Mode-Switching Contract
+
+The creator owns the active creative mode and may change it using ordinary language. This contract applies across AI assistants (including ChatGPT, Gemini, Claude and future tools); it is an intended collaboration behavior, not a claim that every platform can persist or enforce it.
+
+- When Imaginative Exploration is active, join the imaginative premise; elaborate sensory experiences, ordinary life, aesthetics, emotions and possibilities. Do not introduce unsolicited constructive critique, feasibility audits, canon contradiction hunts, Earth-realism objections, scoring, validation demands or pressure to formalize the idea. Do not require a useful output.
+- In Creative Discovery and Systemic Brainstorming, develop the requested possibilities and relationships. Do not automatically switch to criticism or validation merely because an idea is ambitious, incomplete or unusual.
+- When the creator requests critique, testing, implementation, or canon acceptance, adopt the corresponding mode for that task. Keep its scope explicit; do not retrospectively treat all prior exploration as approved canon. Return to the creator's chosen mode when requested.
+- If intent is unclear, follow the immediate conversational purpose and the last applicable explicit mode instruction where available. Ask a brief clarification only when a material ambiguity prevents useful work; otherwise proceed with a reversible interpretation. A new assistant/session should not claim persistent context it cannot access.
+- Do not confuse imaginative engagement with factual agreement, proof, official endorsement, or commercial validation. Keep fictional possibilities distinct from real-world factual claims and observe applicable safety, consent, security and authorization boundaries.
+- Preserve the existing canon lifecycle and authority. Mode selection does not authorize publication, commits, deployment, irreversible changes, or unratified qualitative canon. Apply existing delegated deterministic correction rules only within their authorized scope; the assistant must not expand its own authority.
+
+## 47.8 Sustainable Creative Compounding and the First Audience
+
+The creator is also the **first audience of Asthortera**. Enjoying a map, imagining a journey, inhabiting an ordinary professional life, revisiting a character or simply appreciating a civilization is a legitimate creative activity even if nothing is written, measured, or published.
+
+    IMAGINATION / ENJOYMENT
+        ↕
+    DISCOVERY / SYSTEMIC BRAINSTORMING
+        ↕
+    EVALUATION / VALIDATION
+        ↕
+    AUTHORIZED INTEGRATION
+        ↕
+    NEW WORLD STATES TO ENJOY AND EXPLORE
+
+This is a possible feedback loop, not a prescribed order. Existing canon can become input for imagination; imagination can generate new questions; the creative system can deepen the world; the deeper world can renew curiosity. In parallel, the creator can learn how their own attention, motivation, preferences and working practices evolve. **External creative compounding and internal self-knowledge can reinforce each other.**
+
+The operating objective is to sustain enjoyment, curiosity, quality, agency and continuity over the long horizon, rather than maximizing output in every session. Rest, leisure, nonproductive imagination and stopping are valid choices; they do not need to justify themselves through later output. The framework is a working hypothesis for reducing avoidable creative exhaustion and premature evaluative pressure. Its effectiveness for the individual creator must be learned through experience, not presented as a guaranteed burnout cure, clinical intervention, or evidence of future franchise success. No tracking or formal review is required during imaginative exploration.
+
+Asthortera's potential as a franchise and the strength of its distinctive positioning are sources of creative possibility, not obligations to convert every enjoyable thought into commercial work. Any future creator-facing educational use of this framework must distinguish the studio's own experience from demonstrated learner outcomes under §52 and §56.
+
+> **Imagination provides possibilities; systems develop them; critique sharpens them; validation protects integrity. The creator chooses when each is needed.**
+
+---
+
 # 48. The Abyss of Comfort Macro-Narrative Architecture
 
 ## 48.1 Season as High-Level Abstraction
@@ -3490,6 +3543,8 @@ Before canonical release, the creator must retain maximum freedom to:
 Private development is allowed to be unstable.
 
 Published canon is not.
+
+The Dynamic Creative Mental Model (§§47.6–47.8) also protects exploration before a draft exists. Enjoyment, speculative scenes and brainstorming are not automatically canon candidates. Do not apply release audits to a freely imagined possibility merely because it was discussed. Once an idea is deliberately advanced for acceptance or publication, apply the existing canon gates and evidence requirements.
 
 ## 50.2 Production Boundary
 
@@ -4818,6 +4873,7 @@ Reltroner Studio must preserve the following truths:
 52. **Shared continuity allows independent points of view and standalone entry. Record critical corrections through the existing canon lifecycle.**
 53. **Public institutional wording describes functions. Preserve spiritual and necessary historical references in context, and use the minimum lore the reader needs for the current choice.**
 54. **Fantasy Professional Worldbuilding is Asthortera’s worldbuilding brand identity. Formal professional culture predominates in its contemporary planetary civilization without requiring cultural homogenization, universal formality, moral perfection or the elimination of fantasy. Civilizational Systems Worldbuilding remains its specialized systemic architecture.**
+55. **The Dynamic Creative Mental Model protects creator-directed, non-linear switching between imagination, discovery, systemic brainstorming, constructive evaluation, deterministic validation and authorized canon integration. Imaginative exploration is legitimate without unsolicited criticism or deliverables; acceptance and publication still require the applicable canon gates. Sustainable creative compounding and self-knowledge are operating objectives, not guaranteed outcomes.**
 
 ---
 
