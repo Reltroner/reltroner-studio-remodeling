@@ -2,10 +2,10 @@
 title: "Reltroner Studio — Master Apex Architecture, Operating, Narrative, Branding, and Worldbuilding Constitution"
 description: "Binding Apex Source of Truth for Creative Compound Systems, Civilizational Simulation, Canon Architecture, Narrative Modes, Brand Positioning, Distribution, Studio Operations, and Long-Term Worldbuilding"
 author: "Rei Reltroner"
-version: "2.4"
+version: "2.5"
 status: "Binding Apex Source of Truth"
 date: "2026-10-07"
-lastUpdated: "2026-12-01"
+lastUpdated: "2026-12-09"
 published: true
 image: "/images/reltroner-studio-master-source-of-truth.webp"
 tags:
@@ -33,6 +33,7 @@ tags:
   - Two-Phase Transition Contract
   - Community Readiness
   - Strategic Focus Governance
+  - Fantasy Professional Worldbuilding
 ---
 
 
@@ -116,6 +117,8 @@ Changes to this master document should happen only when:
 Changes should be explicit, documented, and versioned.
 
 The revision of 1 December 2026 integrates creator decisions R-01 through R-14. The physical, narrative, institutional and communication clauses below supersede conflicting earlier descriptions within that scope. The [Communication Framework](/principles/reltroner-studio-communication-framework) governs reader-facing implementation under this constitution. Ratified numerical accounts remain in the [active NCCM ledger](https://github.com/Reltroner/reltroner-studio/blob/main/data/asthortera/nccm-v6-active-cross-domain.json).
+
+The revision of 9 December 2026 (v2.5) records the creator-directed identification of **Fantasy Professional Worldbuilding** as Asthortera’s worldbuilding brand and predominant formal professional culture. This is an explicit identity clarification, not a historical in-world reform, numerical canon change, or replacement of the studio’s apex product identity. See §§5.9, 15.8 and 56.
 
 ## 0.4 Source Authority and Evidence Semantics
 
@@ -783,6 +786,24 @@ A binding constraint can be **generative**, not merely prohibitive. Material pos
 The studio's USP lies in **the repeatable method of generating, relating, testing, and narratively translating worlds**, rather than only in a large map, unusual aesthetics, spectacular technology, or the number of lore pages. This is a differentiation claim about the studio's own method, **not** an unverified claim that other creators have never practiced causal worldbuilding.
 
 > **Freedom of thought creates possibility; canon integrity makes that possibility coherent; creative compounding makes it generative.**
+
+---
+
+## 5.9 Asthortera — Fantasy Professional Worldbuilding
+
+**Fantasy Professional Worldbuilding** is Asthortera’s worldbuilding brand identity: a science-fantasy second world in which formal professional culture predominates across the mature planetary civilization. Fantasy, advanced technology, metaphysical realities, local traditions and differentiated institutions coexist within ordinary professional life rather than belonging to mutually exclusive genre worlds.
+
+The distinction between identity and method is binding:
+
+- **Reltroner Studio:** creative systems studio; the apex creator- and audience-facing value remains defined in §§1.3 and 5.
+- **Creative Compound Machine:** generative creative methodology.
+- **Asthortera — Fantasy Professional Worldbuilding:** audience-facing worldbuilding identity and predominant lived cultural orientation.
+- **[Civilizational Systems Worldbuilding](./civilizational-systems-worldbuilding-asthortera.md):** the specialized systemic architecture explaining how differentiated civilizations interoperate.
+- **The Abyss of Comfort:** narrative implementation and proof of creative compounding at scale.
+
+Professional culture is not simply business attire, corporate aesthetics, bureaucracy, or the absence of magic. It is expressed through competence, role responsibility, formal communication where context calls for it, institutional participation, accountability, collaboration and cross-civilizational professional exchange. Its dominant status does not mean every individual, nation, historical period, institution or private interaction is uniform.
+
+This is a self-defined brand positioning, not an asserted exclusive genre invention, trademark, market leadership claim or guarantee of audience recognition. Preserve epistemic honesty under §§52 and 54. For an unfamiliar reader, a concise translation is: **a fantasy world where formal professional culture is the dominant social norm.** This is an explanation, not a mandated marketing tagline.
 
 ---
 
@@ -1554,6 +1575,16 @@ A metropolitan node of ~20 million residents may be almost an entire experienced
 Each level inherits applicable planetary laws, infrastructure capabilities, historical continuity, national identity, and jurisdiction. **Scale makes diversity possible; scale alone does not prove any particular event or mechanism is realistic.**
 
 > **One planet can contain innumerable lived worlds without splitting into disconnected canons.**
+
+---
+
+## 15.8 Predominant Formal Professional Culture
+
+In contemporary Asthortera, formal professional culture is a predominant planetary social orientation, particularly visible in work, education, institutional life and intercivilizational exchange. It operates alongside distinct national cultures, languages, traditions, governance models, aesthetics and spiritual or metaphysical practices. Professional participation can extend across public, private, creative, scientific and other lawful domains without reducing society to employment or corporate identity.
+
+Show this baseline through lived interactions, institutions, competent ordinary work and meaningful consequences, not only through costumes, titles or spectacular elite settings. Informal speech, leisure, family life, humor, artistic experimentation, rest, dissent and non-professional communities remain legitimate. Formality is contextual; professionalism is not proof of moral virtue, universal meritocracy, perfect institutions or freedom from Nytherion. Material dignity and local agency remain protected by the existing canon.
+
+Fantasy phenomena may participate in professional or institutional systems where supported by their specific canon. Do not infer that every supernatural phenomenon is understood, regulated, controllable or commercially usable. Historical cultures and exceptional local conditions retain their own evidence-based development.
 
 ---
 
@@ -2830,6 +2861,7 @@ Before publishing a major Reltroner piece, ask:
 - If an experience resembles Earth, is its mechanism translated into Asthortera rather than labeled an anomaly merely for being familiar?
 - Does the scene distinguish planetary invariants from national, node-level, and exceptional cases?
 - Would its familiar trope still make causal sense if its visual genre conventions were removed?
+- Where relevant, does the portrayal make Asthortera’s predominant formal professional culture legible without erasing local identity, private life, fantasy, uncertainty or institutional fallibility (§15.8)?
 
 ---
 
@@ -2873,6 +2905,12 @@ Avoid reducing Reltroner Studio into:
 # 41. Brand Memory Rules
 
 The desired audience association should become:
+
+### Asthortera
+
+> **Fantasy Professional Worldbuilding — a fantasy world where formal professional culture predominates.**
+
+This is the worldbuilding identity, not a replacement for the studio-level value proposition or the distinct national brand identities below.
 
 ### Reltronland
 
@@ -4779,6 +4817,7 @@ Reltroner Studio must preserve the following truths:
 51. **The 365-day civil year and approximately 668-day astronomical revolution serve different purposes. Assigned anchors, external physical models and open canon remain distinguishable.**
 52. **Shared continuity allows independent points of view and standalone entry. Record critical corrections through the existing canon lifecycle.**
 53. **Public institutional wording describes functions. Preserve spiritual and necessary historical references in context, and use the minimum lore the reader needs for the current choice.**
+54. **Fantasy Professional Worldbuilding is Asthortera’s worldbuilding brand identity. Formal professional culture predominates in its contemporary planetary civilization without requiring cultural homogenization, universal formality, moral perfection or the elimination of fantasy. Civilizational Systems Worldbuilding remains its specialized systemic architecture.**
 
 ---
 
