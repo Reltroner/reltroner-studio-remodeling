@@ -2,7 +2,7 @@
 title: "Reltroner Studio — Master Apex Architecture, Operating, Narrative, Branding, and Worldbuilding Constitution"
 description: "Binding Apex Source of Truth for Creative Compound Systems, Civilizational Simulation, Canon Architecture, Narrative Modes, Brand Positioning, Distribution, Studio Operations, and Long-Term Worldbuilding"
 author: "Rei Reltroner"
-version: "2.7"
+version: "2.7.1"
 status: "Binding Apex Source of Truth"
 date: "2026-10-07"
 lastUpdated: "2026-12-09"
@@ -127,6 +127,8 @@ The revision of 9 December 2026 (v2.5) records the creator-directed identificati
 The subsequent revision of 9 December 2026 (v2.6) records the creator's explicit ratification of **Positive-Sum Civilization**, positive-sum education, lifelong learning, ecosystem prosperity capitalism, and civilizational compounding as Asthorteran canon (§18.8 and constitutional principle 56). It also records this discovery as an example of the Dynamic Creative Mental Model (§47.7). Qualitative ratification is distinct from quantitative model acceptance and public release. No new numerical account or historical enactment date is assigned.
 
 The subsequent v2.7 revision of 9 December 2026 records the creator-ratified and refined Asthorteran Fashion Culture (§15.9 and constitutional principle 57), with a national fashion register in [Civilizational Systems Worldbuilding](./civilizational-systems-worldbuilding-asthortera.md). This is a qualitative cultural and visual-continuity decision, not a new fashion census, universal dress law, occupational licensing rule, or historical reform event. The Dynamic Creative Mental Model remains the creator-side operating contract.
+
+The subsequent v2.7.1 refinement of 9 December 2026 records explicit creator ratification of the five previously proposed national fashion identities (Mapether, Scenrepolia, Krisberia, Ethaptoria and Calespia), including restaurant waitstaff-inspired clothing in Calespia. All 19 individually documented national fashion identities are now creator-ratified in the specialized register; the 18 residual states remain individually unassigned. No prevalence figures or new dress requirements are assigned.
 
 ## 0.4 Source Authority and Evidence Semantics
 
@@ -1611,7 +1613,7 @@ These are cultural preferences and relative prevalence, not compulsory dress cod
 
 **Reltronland's fashion anomaly:** premium corporate professional fashion is itself its national identity, closely overlapping the dominant global formal professional style rather than forming a separate thematic counterpart. The distinction is its premium corporate expression and structural civilizational identity, not a claim of exclusive ownership of global fashion or universal superiority.
 
-The [national fashion register](./civilizational-systems-worldbuilding-asthortera.md) distinguishes creator-ratified national identities, source-supported context, development candidates and unassigned states. Its country-specific refinements are subordinate to this principle and nation-specific canon. External visual analogies are translation references, not imported Earth history or third-party fictional continuity. Do not treat an illustration, costume, or unassigned percentage as demographic evidence.
+The [national fashion register](./civilizational-systems-worldbuilding-asthortera.md) distinguishes creator-ratified national identities, source-supported context, development candidates and unassigned states. The v2.7.1 refinement ratifies all 19 documented national entries, including Mapether's textile and jazz professional fashion, Scenrepolia's electromagnetic engineering and research fashion, Krisberia's crystalline artisan-designer fashion, Ethaptoria's puzzle and academic research fashion, and Calespia's culinary, agricultural, food-science and restaurant waitstaff-inspired fashion. Their individual prevalence remains unassigned; the 18 residual states retain the global baseline without newly assigned national fashion identities. Its country-specific refinements are subordinate to this principle and nation-specific canon. External visual analogies are translation references, not imported Earth history or third-party fictional continuity. Do not treat an illustration, costume, or unassigned percentage as demographic evidence.
 
 ---
 
