@@ -106,15 +106,15 @@ region: "Eastern and southeastern scientific-industrial belt of the eastern cont
 - [1. Deterministic Canon Logic](#1-deterministic-canon-logic)
 - [4. National Identity](#4-national-identity)
 - [7. State Apparatus](#7-state-apparatus)
-- [9. Urban Centers](#9-urban-centers)
-- [12. Education System](#12-education-system)
-- [15. Economic Sectors](#15-economic-sectors)
+- [10. National Science Pipeline](#10-national-science-pipeline)
+- [13. Healthcare System](#13-healthcare-system)
+- [16. Trade](#16-trade)
 - [18. By Daily Expenditure](#18-by-daily-expenditure)
 - [21. Language — Tarisian](#21-language--tarisian)
 - [24. Security and Risk System](#24-security-and-risk-system)
-- [26. Foreign Relations](#26-foreign-relations)
-- [29. Final Canon Summary](#29-final-canon-summary)
-- [ARCHIVED — NCCM V3 — Cross-Domain Benchmark (2026-10-30; development material)](#archived--nccm-v3--cross-domain-benchmark-2026-10-30-development-material)
+- [27. National Character](#27-national-character)
+- [Professional and Psychosocial Pressure — Cross-National Clarification (2026-11-13)](#professional-and-psychosocial-pressure--cross-national-clarification-2026-11-13)
+- [National Fashion Identity — Creator-Ratified Cultural Baseline](#national-fashion-identity--creator-ratified-cultural-baseline)
 
 **Canonical reference:** The generated Year 0 tables above retain precedence over historical illustrations and narrative proposals.
 <!-- END ASTHORTERA_EDITORIAL_READING_GUIDE_V1 -->
@@ -555,6 +555,8 @@ An evening family ritual for bonding and longevity. Families share a symbolic se
 The Serum Toast represents gratitude for health, family continuity, and the shared duty to preserve life.
 
 ### 11.3 Fashion
+
+**Current cultural baseline:** see [National Fashion Identity](#national-fashion-identity--creator-ratified-cultural-baseline) below. The existing garments and material traditions in this section remain valid within their respective contexts.
 
 Taramistrian fashion reflects the fusion of science and personal expression.
 
@@ -1212,3 +1214,18 @@ Taramistry's conflicts are high-development conflicts: merit pressure, citation 
 
 **Scope and editorial precedence:** These filled-in values support **comparison and decision-making**, not a claim that every country's local nominal GDP, GNI, real exchange rate, cohort life table or SDI microdata has been historically measured. Existing local-currency GDP/GNI, national sovereignty, aesthetic identity and the official SDI headline take precedence over any candidate field. Cross-domain reporting uses the single [14-country matrix](../statistics/asthortera-14-country-cross-domain-v3.md), the [machine-readable V3 model](../../data/asthortera/nccm-v3-14-country-comparative-model.json), and the [SDI methodology](../statistics/asthortera-sdi-methodology-v3.md). Never silently promote a modeled candidate to published canon.
 
+---
+
+## National Fashion Identity — Creator-Ratified Cultural Baseline
+
+**Authority:** creator-ratified fashion register (2026-12-09), refined and synchronized 2026-12-10; [Master Source of Truth §15.9](../principles/reltroner-studio-master-source-of-truth.md) and [Civilizational Systems Worldbuilding §33.1](../principles/civilizational-systems-worldbuilding-asthortera.md). Current qualitative cultural canon, not an in-world enactment or numeric census.
+
+**National fashion: Scientific Medical Professional Fashion.** Laboratory coats, physician-style coats and research-professional clothing; existing adaptive fabrics, molecular motifs and ceremonial lab-capes remain valid.
+
+**Civilizational Identity Resonance.** This fashion expresses Taramistry's deepest national identity as a whole: Biotechnology, scientific inquiry, health and responsibility toward life. It is familiar in ordinary civilian life, not restricted to the associated profession or ceremonial events. National, planetary and personal identity coexist; attire alone does not prove citizenship, employment, rank, competence or credentials.
+
+**Global fashion.** Like other Asthorteran states, this country shares the G1 planetary default: a solid-color, unpatterned formal fabric shirt and black or dark navy formal fabric tailored-fit trousers of the same unisex design for males and females, full-length to the heel. Photo-bearing work ID cards worn on the front are common in professional life. G2 is the Pencilfania-origin checkered shirt with long trousers or jeans; G3 is long training trousers or leggings; G4 is wetsuits or long-sleeved swimwear with full-length bottoms. Hoodies, shorts and sleeveless tops are comparatively uncommon extra-planetary influences; short-sleeved tops and short skirts also exist. Global female fashion generally favors unisex long trousers over skirts.
+
+**Fashion identity consistency.** National and global styles coexist as coherent outfits, not an instruction to mix incompatible aesthetic elements. Their prevalence is qualitatively comparable within this country; no numerical split is assigned.
+
+**Shared civilizational architecture.** This national expression operates within Asthortera's ratified Fantasy Professional Worldbuilding, shared planetary interoperability, material post-scarcity and Positive-Sum Civilization, including lifelong learning, positive-sum education, ecosystem prosperity and capacity expansion (Master §§15.8–15.9 and 18.8). These planetary premises do not assign a new national law, statutory mechanism, capacity statistic or survey percentage. Context-specific protective equipment, authentic identification, local traditions, private choice and ordinary life remain legitimate. The Dynamic Creative Mental Model governs creator-side development, not an in-world dress rule.

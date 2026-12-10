@@ -124,13 +124,13 @@ tags:
 - [4. The Agricultural and Gastronomic civilization](#4-the-agricultural-and-gastronomic-civilization)
 - [5. National culture and everyday life](#5-national-culture-and-everyday-life)
 - [6. Government and agrarian rights](#6-government-and-agrarian-rights)
-- [7. NCCM V6 national quantitative baseline](#7-nccm-v6-national-quantitative-baseline)
+- [8. Trade diplomacy and the Calespian supply network](#8-trade-diplomacy-and-the-calespian-supply-network)
 - [9. Aesthetic identity, colors and symbolism](#9-aesthetic-identity-colors-and-symbolism)
-- [10. Institutional conflict and scientific ethics](#10-institutional-conflict-and-scientific-ethics)
 - [11. The Abyss of Comfort — potential arc](#11-the-abyss-of-comfort--potential-arc)
 - [12. Countryball portrayal versus citizens](#12-countryball-portrayal-versus-citizens)
-- [14. Canon, provisional facts and source-of-truth distinctions](#14-canon-provisional-facts-and-source-of-truth-distinctions)
+- [13. Next quantitative and cultural decisions](#13-next-quantitative-and-cultural-decisions)
 - [Professional and Psychosocial Pressure — Cross-National Clarification (2026-11-13)](#professional-and-psychosocial-pressure--cross-national-clarification-2026-11-13)
+- [National Fashion Identity — Creator-Ratified Cultural Baseline](#national-fashion-identity--creator-ratified-cultural-baseline)
 
 **Canonical reference:** The generated Year 0 tables above retain precedence over historical illustrations and narrative proposals.
 <!-- END ASTHORTERA_EDITORIAL_READING_GUIDE_V1 -->
@@ -465,3 +465,19 @@ The six-category planetary ancestry distribution is temporarily **represented by
 **Evidence and canon boundary:** These are **qualitative, occupation-specific interpretations** grounded in this national profile, not new national clinical statistics, mandatory work-hour figures, uniform experiences for all residents or evidence of overt aggression. Professional pressure, inner distress, external emotional regulation, and physical/intimidating conflict must be distinguished. Aurastelia's **97% outward Emotional Stability Rate** and **Near Zero overt aggressive Conflict Rate** apply **only to Aurastelia** and do not transfer to this country.
 
 **Comparison:** [Professional and Psychosocial Pressure Across Asthortera](./asthortera-professional-and-psychosocial-pressure.md) records the nineteen-country distinction and its evidentiary limits.
+
+---
+
+## National Fashion Identity — Creator-Ratified Cultural Baseline
+
+**Authority:** creator-ratified fashion register (2026-12-09), refined and synchronized 2026-12-10; [Master Source of Truth §15.9](../principles/reltroner-studio-master-source-of-truth.md) and [Civilizational Systems Worldbuilding §33.1](../principles/civilizational-systems-worldbuilding-asthortera.md). Current qualitative cultural canon, not an in-world enactment or numeric census.
+
+**National fashion: Culinary, Agricultural and Restaurant Hospitality Fashion.** Chef, food-science and agricultural professional garments, together with restaurant waiter and waitress-inspired attire.
+
+**Civilizational Identity Resonance.** This fashion expresses Calespia's deepest national identity as a whole: Agriculture, food knowledge, gastronomy and hospitality. It is familiar in ordinary civilian life, not restricted to the associated profession or ceremonial events. National, planetary and personal identity coexist; attire alone does not prove citizenship, employment, rank, competence or credentials.
+
+**Global fashion.** Like other Asthorteran states, this country shares the G1 planetary default: a solid-color, unpatterned formal fabric shirt and black or dark navy formal fabric tailored-fit trousers of the same unisex design for males and females, full-length to the heel. Photo-bearing work ID cards worn on the front are common in professional life. G2 is the Pencilfania-origin checkered shirt with long trousers or jeans; G3 is long training trousers or leggings; G4 is wetsuits or long-sleeved swimwear with full-length bottoms. Hoodies, shorts and sleeveless tops are comparatively uncommon extra-planetary influences; short-sleeved tops and short skirts also exist. Global female fashion generally favors unisex long trousers over skirts.
+
+**Fashion identity consistency.** National and global styles coexist as coherent outfits, not an instruction to mix incompatible aesthetic elements. Their relative prevalence remains unassigned.
+
+**Shared civilizational architecture.** This national expression operates within Asthortera's ratified Fantasy Professional Worldbuilding, shared planetary interoperability, material post-scarcity and Positive-Sum Civilization, including lifelong learning, positive-sum education, ecosystem prosperity and capacity expansion (Master §§15.8–15.9 and 18.8). These planetary premises do not assign a new national law, statutory mechanism, capacity statistic or survey percentage. Context-specific protective equipment, authentic identification, local traditions, private choice and ordinary life remain legitimate. The Dynamic Creative Mental Model governs creator-side development, not an in-world dress rule.

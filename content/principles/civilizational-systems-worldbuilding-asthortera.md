@@ -4,7 +4,7 @@ description: "A world where civilizations are intentionally different in identit
 image: "/images/civilizational-systems-worldbuilding-asthortera.webp"
 author: "Rei Reltroner"
 date: "2026-08-12"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-10"
 published: true
 category: "Worldbuilding · Civilizational Systems · Asthortera"
 tags:
@@ -76,7 +76,7 @@ UNITY WITHOUT HOMOGENEITY
 
 ## Binding Canon Scope and Method
 
-This is a **specialized civilizational-systems framework**, subordinate to the binding [Reltroner Studio Master Source of Truth](./reltroner-studio-master-source-of-truth.md), **version 2.7.1 (2026-12-09)**. It develops Asthortera's relationships, institutions, and operating systems; it does **not** replace the master constitution, country-specific canon, or the narratives themselves.
+This is a **specialized civilizational-systems framework**, subordinate to the binding [Reltroner Studio Master Source of Truth](./reltroner-studio-master-source-of-truth.md), **version 2.8 (2026-12-10)**. It develops Asthortera's relationships, institutions, and operating systems; it does **not** replace the master constitution, country-specific canon, or the narratives themselves.
 
 The governing creative logic is **systemic thinking → world model → causal interactions → consequences → new narrative states → new questions**. The framework is a *creative compound machine*: earlier decisions should remain available as inputs to later events rather than becoming disposable lore.
 
@@ -525,7 +525,7 @@ CIVILIZATIONAL SYSTEMS WORLDBUILDING
 
 ## Canonical Source Basis
 
-This framework originally consolidated Asthortera material as of 2026-08-12 and was revised on 2026-10-08 under the binding Master Source of Truth v2.2. The branding-alignment revision of 2026-12-09 adds Fantasy Professional Worldbuilding under Master Source of Truth v2.5 while preserving the original specialized architecture and historical source basis. The same revision incorporates the Dynamic Creative Mental Model as creator-side worldbuilding practice under Master §§47.6–47.8, without changing the planet's in-world laws or numerical baselines. A subsequent creator-ratified revision on 2026-12-09 (Master v2.6) incorporates Positive-Sum Civilization and its education/economic architecture and records its DCMM discovery-to-integration context. The subsequent v2.7 revision on 2026-12-09 records creator-ratified Asthorteran Fashion Culture and the national fashion register (§33.1), keeping new design candidates explicitly separate. The v2.7.1 refinement ratifies the five previously proposed fashion identities and adds restaurant waitstaff-inspired fashion to Calespia. Its original specialized sources remain relevant, subject to that higher-level constitutional precedence. The original source basis includes:
+This framework originally consolidated Asthortera material as of 2026-08-12 and was revised on 2026-10-08 under the binding Master Source of Truth v2.2. The branding-alignment revision of 2026-12-09 adds Fantasy Professional Worldbuilding under Master Source of Truth v2.5 while preserving the original specialized architecture and historical source basis. The same revision incorporates the Dynamic Creative Mental Model as creator-side worldbuilding practice under Master §§47.6–47.8, without changing the planet's in-world laws or numerical baselines. A subsequent creator-ratified revision on 2026-12-09 (Master v2.6) incorporates Positive-Sum Civilization and its education/economic architecture and records its DCMM discovery-to-integration context. The subsequent v2.7 revision on 2026-12-09 records creator-ratified Asthorteran Fashion Culture and the national fashion register (§33.1), keeping new design candidates explicitly separate. The v2.7.1 refinement ratifies the five previously proposed fashion identities and adds restaurant waitstaff-inspired fashion to Calespia. The v2.8 revision of 2026-12-10 refines G1, defines coherent global/national outfit separation and contextual female fantasy preferences, and synchronizes the 19 national profiles. Its original specialized sources remain relevant, subject to that higher-level constitutional precedence. The original source basis includes:
 
 1. **Queen Valethra Seraphine Lunara** --- source-of-truth character, civilizational, governance, philosophy, Aurora Sancta, Aurora Covenant, Aurora Shield, and Apex relationship framework.
 
@@ -1871,20 +1871,26 @@ The principle is simply:
 
 ## 33.1 Asthorteran Fashion Culture — Global and National Fashion Register
 
-**Authority:** Creator-ratified and refined on 2026-12-09 under Master Source of Truth §15.9. This register applies the planetary culture to character design, crowds, ordinary daily life and visual continuity. It does not assign fashion survey values or replace national occupational or legal rules.
+**Authority:** Creator-ratified on 2026-12-09 and refined on 2026-12-10 under Master Source of Truth §15.9 (v2.8). This register applies the planetary culture to character design, crowds, ordinary daily life and visual continuity. It does not assign fashion survey values or replace national occupational or legal rules.
 
 ### Global fashion classification
 
 | Class | Qualitative prevalence and design direction |
 |---|---|
-| G1 — Formal professional | First-ranked general style; formal professional clothing and full-length trousers covering ankles or reaching toward heels; female residents favor unisex long trousers over skirts; photo-bearing work ID cards commonly worn in front. |
+| G1 — Global Default Fashion | First-ranked general style: solid-color unpatterned formal fabric shirt; black or dark navy formal fabric tailored-fit trousers of the same unisex design for male and female residents, hem reaching the heel. Female residents favor trousers over skirts in global fashion; photo-bearing work ID cards commonly worn in front. Global identity, not national costume. |
 | G2 — Checkered shirt | Second-ranked general style; Pencilfania-origin checkered shirts paired with long trousers or jeans, shared by male and female residents across the planet. |
 | G3 — Athletic | Full-length training trousers or leggings commonly worn by both genders; short sleeves, shorts and short skirts exist, but long athletic bottoms are more common. |
 | G4 — Aquatic | Wetsuits or long-sleeved swim tops and full-length swim bottoms commonly worn by both genders at pools, beaches, rivers and other recreational waters; short swimwear and bikinis relatively uncommon. |
 | G5 — Less common variants | Hoodies, shorts and sleeveless shirts are relatively uncommon and associated with extra-planetary cultural influences; other short styles remain available. |
-| N — National expression | Country-specific civilian and professional-inspired fashion, which can overlap G1–G5; not proof of an actual job, credential, or official rank. |
+| N — National expression | Coherent country-specific fashion expressing the deepest national identity; natural overlap with a global class is possible, not a direction to mix incompatible styles. Not proof of an actual job, credential or official rank. |
 
 G1 and G2 are ordinal general fashion rankings, not percentages. G3 and G4 are activity-specific classes, not third- and fourth-ranked population-wide styles. G5 is a qualitative minority category. Male and female are the creator-assigned gender categories for this fictional setting; no biological or legal extrapolation follows. Fashion preferences do not establish dress prohibitions.
+
+**Civilizational Identity Resonance.** National fashion expresses the deepest national identity of a civilization as a whole, not just its leading occupation. It reflects national history, philosophy, collective passions, professional specialization, institutions, economy, education, technology, built environment and aspirations. As a portable civilizational identity, it expresses belonging without determining citizenship, credentials, individual worth or personal preference.
+
+**Fashion Identity Separation and Aesthetic Identity Consistency.** Global Default Fashion and National Civilizational Fashion coexist as distinct, coherent outfit systems. The G1 default is plain, neat and consistent, not a national costume and not mixed with incompatible national garments, especially the royal, wizard/witch and medieval/knight fantasy attire of Aurastelia, Beluftner and Cenrestier. A resident may wear either complete style in context. Natural category overlap is not hybridization: Reltronland's premium corporate national identity already aligns with G1, and Pencilfania's native checkered style is also global G2. This is a cultural and visual design principle, not a universal legal dress prohibition.
+
+**Contextual female fantasy fashion.** In the national fashion of Aurastelia, Beluftner and Cenrestier, female residents more often wear skirts and gowns than trousers because aesthetic beauty is a strong national cultural value. This does not reverse the global female preference for unisex full-length trousers or change athletic and aquatic conventions.
 
 ### National register — 19 documented sovereign states
 
@@ -1895,7 +1901,7 @@ All rows inherit the global G1–G5 baseline. **R** means creator-ratified fashi
 | [Reltronland](../factions/reltronland.md) | Premium corporate professional; refined formal tailoring, premium business aesthetics | **Structural anomaly:** national and G1 global identity substantially overlap; no separate ratio | R |
 | [Depcutland](../factions/depcutland.md) | Historical classic fashion; suits, waistcoats, long coats, formal hats, ties; external late-19th/early-20th-century menswear analogy, including 1899–1930s reference | Comparable prevalence, overlapping G1 | R |
 | [Kalgered](../factions/kalgered.md) | Lawyer / attorney-inspired legal professional fashion | Comparable prevalence, overlapping G1 | R |
-| [Aurastelia](../factions/aurastelia.md) | Royal fantasy, celestial and regal aesthetics; external fantasy-kingdom / celestial-princess visual analogies | Comparable prevalence; distinctive fantasy expression | R |
+| [Aurastelia](../factions/aurastelia.md) | Royal fantasy, celestial and regal aesthetics; external fantasy-kingdom / celestial-princess visual analogies | Comparable prevalence; coherent distinct fantasy outfit, not mixed with G1; female national fashion favors skirts and gowns | R |
 | [Astrostelia](../factions/astrostelia.md) | Astronaut and aerospace professional fashion (creator refinement) | Coexisting national expression; prevalence unassigned | R |
 | [Lenternow](../factions/lenternow.md) | Luminous professional fashion; restrained radiance, warm light and visual serenity | Overlapping G1, national luminous expression; prevalence unassigned | R |
 | [Taramistry](../factions/taramistry.md) | Scientific and medical professional fashion; laboratory coats and physician-style coats | Comparable prevalence, overlapping G1 | R |
@@ -1904,8 +1910,8 @@ All rows inherit the global G1–G5 baseline. **R** means creator-ratified fashi
 | [Stelpadland](../factions/stelpadland.md) | Scout-inspired shirts and full-length tailored fabric trousers, for male and female residents | Comparable prevalence; distinctive scout expression | R |
 | [Pasgerflit](../factions/pasgerflit.md) | Commercial aviation pilot and cabin-crew-inspired professional clothing with full-length silhouettes | Comparable prevalence, overlapping G1 | R |
 | [Hargenbor](../factions/hargenbor.md) | Sailor / maritime-inspired clothing with full-length silhouettes | Comparable prevalence; maritime expression | R |
-| [Beluftner](../factions/beluftner.md) | Wizard fashion for males and witch fashion for females (creator refinement) | Distinctive fantasy expression; prevalence unassigned | R |
-| [Cenrestier](../factions/cenrestier.md) | Medieval fantasy and knight-inspired clothing (creator refinement) | Distinctive fantasy expression; prevalence unassigned | R |
+| [Beluftner](../factions/beluftner.md) | Wizard fashion for males and witch fashion for females (creator refinement) | Coherent distinct fantasy outfit, not mixed with G1; female national fashion favors skirts and gowns; prevalence unassigned | R |
+| [Cenrestier](../factions/cenrestier.md) | Medieval fantasy and knight-inspired clothing (creator refinement) | Coherent distinct fantasy outfit, not mixed with G1; female national fashion favors skirts and gowns; prevalence unassigned | R |
 | [Mapether](../factions/mapether.md) | Textile and jazz professional fashion; classic jazz-inspired suits, premium tailoring, fedora and experimental fashion; historical gangster-chic tailoring as an external visual analogy | Coexisting national expression, overlap with G1; prevalence unassigned | R |
 | [Scenrepolia](../factions/scenrepolia.md) | Electromagnetic research professional fashion; researcher, electromagnetic engineer and technical professional clothing | Coexisting national expression, overlap with G1; prevalence unassigned | R |
 | [Krisberia](../factions/krisberia.md) | Crystalline artisan professional fashion; crystal craftsmanship, precision craft and designer-inspired clothing | Coexisting national expression, overlap with G1; prevalence unassigned | R |
@@ -1916,11 +1922,11 @@ The [active NCCM ledger](../../data/asthortera/nccm-v6-active-cross-domain.json)
 
 ### Visual continuity and design use
 
-National fashion is a familiar everyday expression, not restricted to festivals or occupation-specific scenes. A global formal outfit may simultaneously be national fashion (especially Reltronland, and G2 in Pencilfania). A pilot-inspired civilian, a physician-inspired civilian, a knight-inspired civilian, or a person wearing astronaut-inspired garments is not thereby licensed to fly, practice medicine, hold military authority or operate aerospace equipment. Preserve context-specific safety gear and real credential distinctions within the setting.
+National fashion is a familiar everyday expression, not restricted to festivals or occupation-specific scenes. A global outfit may also fit a national identity through inherent overlap (G1 in Reltronland, G2 in Pencilfania), not by fusing incompatible garments. Keep the global default and each national outfit coherent. National fashion communicates the identity of the entire civilization, not only professional activity. A pilot-inspired civilian, a physician-inspired civilian, a knight-inspired civilian, or a person wearing astronaut-inspired garments is not thereby licensed to fly, practice medicine, hold military authority or operate aerospace equipment. Preserve context-specific safety gear and real credential distinctions within the setting.
 
 External references to royal-fantasy media, early-20th-century fashion, or other Earth styles translate visual cues for creators and audiences; they do not introduce those properties, people, places or histories into Asthortera. National variation, personal preference and leisure remain legitimate. No claim is made that every citizen dresses alike or that one national aesthetic owns the global baseline.
 
-The creator's DCMM process produced this register through imaginative exploration, refinement and explicit ratification of the specified fashion culture. New P or U entries are not ratified merely by appearing here. Numeric classification, distribution, additional national styles and individual character designs can be explored later without compulsory critique in Imaginative Exploration; the existing canon gates apply when a candidate advances toward release.
+The creator's DCMM process produced this register through imaginative exploration, refinement and explicit ratification of the specified fashion culture. The 10 December 2026 refinement ratifies the global default and fashion identity principles, and propagates all 19 ratified national entries into their profiles. New P or U entries are not ratified merely by appearing here. Numeric classification, distribution, additional national styles and individual character designs can be explored later without compulsory critique in Imaginative Exploration; the existing canon gates apply when a candidate advances toward release.
 
 # PART XVI --- SYSTEMIC REALISM
 
@@ -1983,7 +1989,7 @@ Apply this test when a candidate is deliberately advanced toward canon acceptanc
 11. **Fantasy Professional Worldbuilding:** Where relevant, does the design preserve the dominant professional cultural baseline while retaining genre pluralism, local agency, contextual formality and evidence-based fantasy mechanisms?
 12. **Positive-Sum Civilization:** Where relevant, does the design respect positive-sum education, legal accountability for exploitative inculcation, lifelong learning and capacity-expanding prosperity while preserving lawful competition, jurisdictional specificity and ledger authority?
 
-13. **Fashion continuity:** Where relevant, distinguish global fashion, national identity, personal preference, activity-specific clothing, authentic credentials and source status; do not assign unratified fashion prevalence or portray relative rarity as a legal ban.
+13. **Fashion continuity:** Distinguish the G1 default, coherent national fashion, natural category overlap, personal preference, activity-specific clothing, authentic credentials and source status. Preserve the three fantasy female preferences, Pencilfania's G2 origin and Reltronland's anomaly; do not assign unratified prevalence or portray relative rarity as a legal ban.
 
 This is a **compliance test**, not a requirement to copy every master-constitution section into each worldbuilding article.
 
@@ -2671,4 +2677,4 @@ Civilizational Systems Worldbuilding
 
 **Reltroner Studio**
 
-**Original synthesis: 2026-08-12 · Master-aligned revision: 2026-10-08 (Master Source of Truth v2.2) · Branding and creative-practice alignment revision: 2026-12-09 (Master Source of Truth v2.5) · Positive-Sum Civilization ratification: 2026-12-09 (Master Source of Truth v2.6) · Fashion culture ratification: 2026-12-09 (Master Source of Truth v2.7) · Five national fashion refinements: 2026-12-09 (Master Source of Truth v2.7.1)**
+**Original synthesis: 2026-08-12 · Master-aligned revision: 2026-10-08 (Master Source of Truth v2.2) · Branding and creative-practice alignment revision: 2026-12-09 (Master Source of Truth v2.5) · Positive-Sum Civilization ratification: 2026-12-09 (Master Source of Truth v2.6) · Fashion culture ratification: 2026-12-09 (Master Source of Truth v2.7) · Five national fashion refinements: 2026-12-09 (Master Source of Truth v2.7.1) · Global default and national profile synchronization: 2026-12-10 (Master Source of Truth v2.8)**

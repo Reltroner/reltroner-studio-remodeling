@@ -123,17 +123,17 @@ tags:
 **Sections in this document**
 
 - [1. National overview](#1-national-overview)
-- [2. Geography and the Eastern Continental position](#2-geography-and-the-eastern-continental-position)
+- [3. The U-shaped magnet: national emblem and symbolic meaning](#3-the-u-shaped-magnet-national-emblem-and-symbolic-meaning)
 - [4. Historical development and sovereign continuity](#4-historical-development-and-sovereign-continuity)
-- [5. Government, rights and institutional design](#5-government-rights-and-institutional-design)
+- [6. Physics and engineering boundaries](#6-physics-and-engineering-boundaries)
 - [7. Economic identity and NCCM V6 development baseline](#7-economic-identity-and-nccm-v6-development-baseline)
-- [8. SDI, civic quality and economic inequality](#8-sdi-civic-quality-and-economic-inequality)
+- [9. Urban life and national architecture](#9-urban-life-and-national-architecture)
 - [10. Education, language and non-theological civic culture](#10-education-language-and-non-theological-civic-culture)
-- [11. Trade, diplomacy and interdependence](#11-trade-diplomacy-and-interdependence)
+- [12. The Perfect Alignment Controversy — narrative development](#12-the-perfect-alignment-controversy--narrative-development)
 - [13. National character: three levels of truth](#13-national-character-three-levels-of-truth)
-- [14. Canon, model and proposal boundaries](#14-canon-model-and-proposal-boundaries)
+- [15. Connections to established Asthortera sources](#15-connections-to-established-asthortera-sources)
 - [Closing statement](#closing-statement)
-- [Professional and Psychosocial Pressure — Cross-National Clarification (2026-11-13)](#professional-and-psychosocial-pressure--cross-national-clarification-2026-11-13)
+- [National Fashion Identity — Creator-Ratified Cultural Baseline](#national-fashion-identity--creator-ratified-cultural-baseline)
 
 **Canonical reference:** The generated Year 0 tables above retain precedence over historical illustrations and narrative proposals.
 <!-- END ASTHORTERA_EDITORIAL_READING_GUIDE_V1 -->
@@ -644,3 +644,19 @@ Its central question is not how to make every sentient mind agree.
 **Evidence boundary:** This is domain-grounded qualitative analysis; it does not define a nationwide mental-health statistic, workplace-hour threshold, new clinical condition or a rank among countries. Work demands, subjective stress, outward composure and aggressive/violent incidents are separate subjects. Aurastelia's creator-clarified **97% external Emotional Stability Rate** and **Near Zero overt aggressive Conflict Rate** have no automatic numerical equivalent in scenrepolia.
 
 **Comparative framework:** [Professional and Psychosocial Pressure Across Asthortera](./asthortera-professional-and-psychosocial-pressure.md).
+
+---
+
+## National Fashion Identity — Creator-Ratified Cultural Baseline
+
+**Authority:** creator-ratified fashion register (2026-12-09), refined and synchronized 2026-12-10; [Master Source of Truth §15.9](../principles/reltroner-studio-master-source-of-truth.md) and [Civilizational Systems Worldbuilding §33.1](../principles/civilizational-systems-worldbuilding-asthortera.md). Current qualitative cultural canon, not an in-world enactment or numeric census.
+
+**National fashion: Electromagnetic Research Professional Fashion.** Electromagnetic engineer, researcher and technical professional clothing.
+
+**Civilizational Identity Resonance.** This fashion expresses Scenrepolia's deepest national identity as a whole: Electromagnetic engineering, scientific inquiry and intellectual independence. It is familiar in ordinary civilian life, not restricted to the associated profession or ceremonial events. National, planetary and personal identity coexist; attire alone does not prove citizenship, employment, rank, competence or credentials.
+
+**Global fashion.** Like other Asthorteran states, this country shares the G1 planetary default: a solid-color, unpatterned formal fabric shirt and black or dark navy formal fabric tailored-fit trousers of the same unisex design for males and females, full-length to the heel. Photo-bearing work ID cards worn on the front are common in professional life. G2 is the Pencilfania-origin checkered shirt with long trousers or jeans; G3 is long training trousers or leggings; G4 is wetsuits or long-sleeved swimwear with full-length bottoms. Hoodies, shorts and sleeveless tops are comparatively uncommon extra-planetary influences; short-sleeved tops and short skirts also exist. Global female fashion generally favors unisex long trousers over skirts.
+
+**Fashion identity consistency.** National and global styles coexist as coherent outfits, not an instruction to mix incompatible aesthetic elements. Their relative prevalence remains unassigned.
+
+**Shared civilizational architecture.** This national expression operates within Asthortera's ratified Fantasy Professional Worldbuilding, shared planetary interoperability, material post-scarcity and Positive-Sum Civilization, including lifelong learning, positive-sum education, ecosystem prosperity and capacity expansion (Master §§15.8–15.9 and 18.8). These planetary premises do not assign a new national law, statutory mechanism, capacity statistic or survey percentage. Context-specific protective equipment, authentic identification, local traditions, private choice and ordinary life remain legitimate. The Dynamic Creative Mental Model governs creator-side development, not an in-world dress rule.

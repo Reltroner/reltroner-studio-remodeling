@@ -124,13 +124,13 @@ tags:
 - [4. Textile engineering, fashion and the production economy](#4-textile-engineering-fashion-and-the-production-economy)
 - [5. Music, nightlife and national cultural life](#5-music-nightlife-and-national-cultural-life)
 - [6. Government, commercial neutrality and rights](#6-government-commercial-neutrality-and-rights)
-- [7. NCCM V6 integrated economy](#7-nccm-v6-integrated-economy)
+- [8. Diplomacy and trade network](#8-diplomacy-and-trade-network)
 - [9. National language and its historical layers](#9-national-language-and-its-historical-layers)
-- [10. Urban design, architecture and material culture](#10-urban-design-architecture-and-material-culture)
 - [11. Education and non-theological reflection](#11-education-and-non-theological-reflection)
 - [12. The Abyss of Comfort — proposed arc](#12-the-abyss-of-comfort--proposed-arc)
-- [14. Model boundaries and source precedence](#14-model-boundaries-and-source-precedence)
+- [13. National character, limits and outstanding decisions](#13-national-character-limits-and-outstanding-decisions)
 - [Professional and Psychosocial Pressure — Cross-National Clarification (2026-11-13)](#professional-and-psychosocial-pressure--cross-national-clarification-2026-11-13)
+- [National Fashion Identity — Creator-Ratified Cultural Baseline](#national-fashion-identity--creator-ratified-cultural-baseline)
 
 **Canonical reference:** The generated Year 0 tables above retain precedence over historical illustrations and narrative proposals.
 <!-- END ASTHORTERA_EDITORIAL_READING_GUIDE_V1 -->
@@ -486,3 +486,19 @@ Outstanding issues:
 **Continuity and evidence boundary:** Existing national specializations support these qualitative observations, but do **not** establish quantified burnout, psychiatric prevalence, nationwide uniform working hours, an aggressive-conflict statistic or a fixed ranking. Professional accountability can coexist with high quality of life; visible emotional control does not demonstrate internal psychological ease. Aurastelia's **97% external Emotional Stability Rate** and **Near Zero overt aggressive Conflict Rate** have **Aurastelia-specific definitions** and do not apply numerically to this country.
 
 **Comparative context:** [Professional and Psychosocial Pressure Across Asthortera](./asthortera-professional-and-psychosocial-pressure.md).
+
+---
+
+## National Fashion Identity — Creator-Ratified Cultural Baseline
+
+**Authority:** creator-ratified fashion register (2026-12-09), refined and synchronized 2026-12-10; [Master Source of Truth §15.9](../principles/reltroner-studio-master-source-of-truth.md) and [Civilizational Systems Worldbuilding §33.1](../principles/civilizational-systems-worldbuilding-asthortera.md). Current qualitative cultural canon, not an in-world enactment or numeric census.
+
+**National fashion: Textile and Jazz Professional Fashion.** Classic jazz-inspired suits, premium tailoring, fedora and experimental fashion; the historical gangster-chic aesthetic is an external visual analogy rather than a claim of criminal identity.
+
+**Civilizational Identity Resonance.** This fashion expresses Mapether's deepest national identity as a whole: Textile craftsmanship, improvisation, personal expression and creative identity. It is familiar in ordinary civilian life, not restricted to the associated profession or ceremonial events. National, planetary and personal identity coexist; attire alone does not prove citizenship, employment, rank, competence or credentials.
+
+**Global fashion.** Like other Asthorteran states, this country shares the G1 planetary default: a solid-color, unpatterned formal fabric shirt and black or dark navy formal fabric tailored-fit trousers of the same unisex design for males and females, full-length to the heel. Photo-bearing work ID cards worn on the front are common in professional life. G2 is the Pencilfania-origin checkered shirt with long trousers or jeans; G3 is long training trousers or leggings; G4 is wetsuits or long-sleeved swimwear with full-length bottoms. Hoodies, shorts and sleeveless tops are comparatively uncommon extra-planetary influences; short-sleeved tops and short skirts also exist. Global female fashion generally favors unisex long trousers over skirts.
+
+**Fashion identity consistency.** National and global styles coexist as coherent outfits, not an instruction to mix incompatible aesthetic elements. Their relative prevalence remains unassigned.
+
+**Shared civilizational architecture.** This national expression operates within Asthortera's ratified Fantasy Professional Worldbuilding, shared planetary interoperability, material post-scarcity and Positive-Sum Civilization, including lifelong learning, positive-sum education, ecosystem prosperity and capacity expansion (Master §§15.8–15.9 and 18.8). These planetary premises do not assign a new national law, statutory mechanism, capacity statistic or survey percentage. Context-specific protective equipment, authentic identification, local traditions, private choice and ordinary life remain legitimate. The Dynamic Creative Mental Model governs creator-side development, not an in-world dress rule.
