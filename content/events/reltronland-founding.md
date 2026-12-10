@@ -168,6 +168,8 @@ This is where the seed of Reltronland was planted:
 
 ## 1211 BAC — The First Depeisit Wave
 
+Michelognale Cutter led the coalition and Archimedes Cutter participated. Archimedes’s 1251 BAC rediscovery helped mobilize the wave alongside technological, economic, institutional and political factors. The first exploratory Depeisitian expedition had reached Asthortera in 2890 BAC. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
+
 The larger historical arc begins in **1211 BAC**, when colonists from **Depeisit** arrived across Asthortera, especially in territories that would later become **Reltronland** and **Depcutland**.
 
 They brought:

@@ -469,6 +469,8 @@ in **2882 BAC**.
 
 He is remembered as the nation's **Founding Father**.
 
+**Schrödinger Cutter**, leader of the first Depeisitian expedition in **2890 BAC**, is its **Official Co-Founder**. His scientific collaboration with Scot contributed to the frontier society, and his suggestion added “land” to the proposed name Stelpad. His expedition joined a community with Kalgeredian-frontier roots. The country retained its own sovereignty when the First Depeisit Wave began in 1211 BAC. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
+
 The founding was not the creation of a civilization from nothing.
 
 It was the political crystallization of an already-developing frontier

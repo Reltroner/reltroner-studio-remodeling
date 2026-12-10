@@ -7,9 +7,9 @@ This directory contains source articles, not the numeric canon ledger. These col
 | Collection | Purpose | Source documents |
 |---|---|---:|
 | [Blog](blog/README.md) | Essays, reflections, and publishing notes | 84 |
-| [Characters](characters/README.md) | Character profiles and narrative agents | 25 |
+| [Characters](characters/README.md) | Character profiles and narrative agents | 28 |
 | [Cultures](cultures/README.md) | Languages, customs, arts, and social practices | 28 |
-| [Events](events/README.md) | Timelines, historical events, and incidents | 30 |
+| [Events](events/README.md) | Timelines, historical events, and incidents | 31 |
 | [Factions](factions/README.md) | Nations, institutions, and civilization profiles | 27 |
 | [Items](items/README.md) | Artifacts, objects, and story-world resources | 4 |
 | [Laws](laws/README.md) | Legal frameworks, regulations, and civic rules | 33 |

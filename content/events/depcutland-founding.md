@@ -124,6 +124,8 @@ Instead:
 
 ## 1211–1121 BAC — Depeisit Colonial Era
 
+The colonial period began with the First Depeisit Wave led by Michelognale Cutter in 1211 BAC. His biological great-grandson Cutter Glouster founded sovereign Depcutland in 1121 BAC. The earlier exploratory expedition led by Schrödinger Cutter reached Asthortera in 2890 BAC. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
+
 During the **Depeisit Colonial Era**, Depeisit established early colonies across territories that would later become **Reltronland** and **Depcutland**.
 
 The colonists brought:

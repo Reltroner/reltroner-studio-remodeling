@@ -33,6 +33,8 @@ Today, the Kalgered–Stelpadland relationship is regarded as one of the most su
 
 # I. CIVILIZATIONAL ORIGINS
 
+Kalgered conducted a security and diplomatic evaluation after the first Depeisitian expedition’s emergency landing in 2890 BAC. Scot Stetson supported the recovery and collaborated with Schrödinger Cutter, who later became Stelpadland’s official co-founder. The 2800 BAC Maple Concord formalized relations between the sovereign states. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
+
 ## The Stel Heritage
 
 One of the strongest historical indicators of shared ancestry appears within the naming structure of both civilizations.

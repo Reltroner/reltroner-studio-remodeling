@@ -446,6 +446,8 @@ Voidnight supports one of the deepest themes of Reltroner Studio:
 
 ## 11. Layer 4 — Narrative Epoch System
 
+The BAC/AC epoch places the first exploratory Depeisitian arrival in 2890 BAC, the sovereign founding of Stelpadland in 2882 BAC, the Cutter Rediscovery in 1251 BAC, and the First Depeisit Wave of colonization in 1211 BAC. These dates preserve the separation of exploration, founding, rediscovery, and colonization. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
+
 The final layer is the large-scale narrative epoch system.
 
 This is not used for daily dates. It is used to organize the entire history of Reltroner Studio into major arcs.
