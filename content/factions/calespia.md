@@ -124,13 +124,13 @@ tags:
 - [4. The Agricultural and Gastronomic civilization](#4-the-agricultural-and-gastronomic-civilization)
 - [5. National culture and everyday life](#5-national-culture-and-everyday-life)
 - [6. Government and agrarian rights](#6-government-and-agrarian-rights)
-- [7. NCCM V6 national quantitative baseline](#7-nccm-v6-national-quantitative-baseline)
+- [8. Trade diplomacy and the Calespian supply network](#8-trade-diplomacy-and-the-calespian-supply-network)
 - [9. Aesthetic identity, colors and symbolism](#9-aesthetic-identity-colors-and-symbolism)
-- [10. Institutional conflict and scientific ethics](#10-institutional-conflict-and-scientific-ethics)
 - [11. The Abyss of Comfort — potential arc](#11-the-abyss-of-comfort--potential-arc)
 - [12. Countryball portrayal versus citizens](#12-countryball-portrayal-versus-citizens)
-- [14. Canon, provisional facts and source-of-truth distinctions](#14-canon-provisional-facts-and-source-of-truth-distinctions)
+- [13. Next quantitative and cultural decisions](#13-next-quantitative-and-cultural-decisions)
 - [Professional and Psychosocial Pressure — Cross-National Clarification (2026-11-13)](#professional-and-psychosocial-pressure--cross-national-clarification-2026-11-13)
+- [National Fashion Identity — Creator-Ratified Cultural Baseline](#national-fashion-identity--creator-ratified-cultural-baseline)
 
 **Canonical reference:** The generated Year 0 tables above retain precedence over historical illustrations and narrative proposals.
 <!-- END ASTHORTERA_EDITORIAL_READING_GUIDE_V1 -->

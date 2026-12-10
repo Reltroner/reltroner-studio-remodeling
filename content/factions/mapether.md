@@ -124,13 +124,13 @@ tags:
 - [4. Textile engineering, fashion and the production economy](#4-textile-engineering-fashion-and-the-production-economy)
 - [5. Music, nightlife and national cultural life](#5-music-nightlife-and-national-cultural-life)
 - [6. Government, commercial neutrality and rights](#6-government-commercial-neutrality-and-rights)
-- [7. NCCM V6 integrated economy](#7-nccm-v6-integrated-economy)
+- [8. Diplomacy and trade network](#8-diplomacy-and-trade-network)
 - [9. National language and its historical layers](#9-national-language-and-its-historical-layers)
-- [10. Urban design, architecture and material culture](#10-urban-design-architecture-and-material-culture)
 - [11. Education and non-theological reflection](#11-education-and-non-theological-reflection)
 - [12. The Abyss of Comfort — proposed arc](#12-the-abyss-of-comfort--proposed-arc)
-- [14. Model boundaries and source precedence](#14-model-boundaries-and-source-precedence)
+- [13. National character, limits and outstanding decisions](#13-national-character-limits-and-outstanding-decisions)
 - [Professional and Psychosocial Pressure — Cross-National Clarification (2026-11-13)](#professional-and-psychosocial-pressure--cross-national-clarification-2026-11-13)
+- [National Fashion Identity — Creator-Ratified Cultural Baseline](#national-fashion-identity--creator-ratified-cultural-baseline)
 
 **Canonical reference:** The generated Year 0 tables above retain precedence over historical illustrations and narrative proposals.
 <!-- END ASTHORTERA_EDITORIAL_READING_GUIDE_V1 -->

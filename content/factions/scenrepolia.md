@@ -123,17 +123,17 @@ tags:
 **Sections in this document**
 
 - [1. National overview](#1-national-overview)
-- [2. Geography and the Eastern Continental position](#2-geography-and-the-eastern-continental-position)
+- [3. The U-shaped magnet: national emblem and symbolic meaning](#3-the-u-shaped-magnet-national-emblem-and-symbolic-meaning)
 - [4. Historical development and sovereign continuity](#4-historical-development-and-sovereign-continuity)
-- [5. Government, rights and institutional design](#5-government-rights-and-institutional-design)
+- [6. Physics and engineering boundaries](#6-physics-and-engineering-boundaries)
 - [7. Economic identity and NCCM V6 development baseline](#7-economic-identity-and-nccm-v6-development-baseline)
-- [8. SDI, civic quality and economic inequality](#8-sdi-civic-quality-and-economic-inequality)
+- [9. Urban life and national architecture](#9-urban-life-and-national-architecture)
 - [10. Education, language and non-theological civic culture](#10-education-language-and-non-theological-civic-culture)
-- [11. Trade, diplomacy and interdependence](#11-trade-diplomacy-and-interdependence)
+- [12. The Perfect Alignment Controversy — narrative development](#12-the-perfect-alignment-controversy--narrative-development)
 - [13. National character: three levels of truth](#13-national-character-three-levels-of-truth)
-- [14. Canon, model and proposal boundaries](#14-canon-model-and-proposal-boundaries)
+- [15. Connections to established Asthortera sources](#15-connections-to-established-asthortera-sources)
 - [Closing statement](#closing-statement)
-- [Professional and Psychosocial Pressure — Cross-National Clarification (2026-11-13)](#professional-and-psychosocial-pressure--cross-national-clarification-2026-11-13)
+- [National Fashion Identity — Creator-Ratified Cultural Baseline](#national-fashion-identity--creator-ratified-cultural-baseline)
 
 **Canonical reference:** The generated Year 0 tables above retain precedence over historical illustrations and narrative proposals.
 <!-- END ASTHORTERA_EDITORIAL_READING_GUIDE_V1 -->

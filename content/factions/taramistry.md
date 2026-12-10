@@ -106,15 +106,15 @@ region: "Eastern and southeastern scientific-industrial belt of the eastern cont
 - [1. Deterministic Canon Logic](#1-deterministic-canon-logic)
 - [4. National Identity](#4-national-identity)
 - [7. State Apparatus](#7-state-apparatus)
-- [9. Urban Centers](#9-urban-centers)
-- [12. Education System](#12-education-system)
-- [15. Economic Sectors](#15-economic-sectors)
+- [10. National Science Pipeline](#10-national-science-pipeline)
+- [13. Healthcare System](#13-healthcare-system)
+- [16. Trade](#16-trade)
 - [18. By Daily Expenditure](#18-by-daily-expenditure)
 - [21. Language — Tarisian](#21-language--tarisian)
 - [24. Security and Risk System](#24-security-and-risk-system)
-- [26. Foreign Relations](#26-foreign-relations)
-- [29. Final Canon Summary](#29-final-canon-summary)
-- [ARCHIVED — NCCM V3 — Cross-Domain Benchmark (2026-10-30; development material)](#archived--nccm-v3--cross-domain-benchmark-2026-10-30-development-material)
+- [27. National Character](#27-national-character)
+- [Professional and Psychosocial Pressure — Cross-National Clarification (2026-11-13)](#professional-and-psychosocial-pressure--cross-national-clarification-2026-11-13)
+- [National Fashion Identity — Creator-Ratified Cultural Baseline](#national-fashion-identity--creator-ratified-cultural-baseline)
 
 **Canonical reference:** The generated Year 0 tables above retain precedence over historical illustrations and narrative proposals.
 <!-- END ASTHORTERA_EDITORIAL_READING_GUIDE_V1 -->
