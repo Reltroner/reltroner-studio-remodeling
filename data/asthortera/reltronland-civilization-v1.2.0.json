@@ -28286,7 +28286,9 @@
       "orbital-panel-module-area-material-identities",
       "monitoring-zone-traffic-and-backbone-budget",
       "continuity-water-and-food-reserve-scenario-parity",
-      "intervention-complexes-city-cohort-and-owner-decision"
+      "intervention-complexes-city-cohort-and-owner-decision",
+      "cyber-telemetry-design-baseline-and-single-backbone-budget",
+      "orbital-panel-sector-rounding-and-nonoverlapping-material"
     ]
   },
   "ratification_events": [
@@ -28567,6 +28569,112 @@
       ],
       "engineering_limit": "National design mean. The calculation does not establish site distribution or deployment feasibility.",
       "ratification_id": "rs-ic-625042863872bb702932c700"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "RCDSM.telemetry_design",
+      "model_version": "RCDSM V0.2",
+      "source_pointer": "/tables/metrics/421/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "bit/s",
+      "decimal_result": "3.125E+17",
+      "period": "design population busy hour",
+      "formula_id": "F57",
+      "formula_pointer": "/tables/formula_registry/56",
+      "inputs": {
+        "design_population": "2500000000000",
+        "busy_hour_bits_per_second": "6.25E+19",
+        "telemetry_fraction": "0.005"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/2/value",
+        "/tables/metrics/232/value",
+        "/tables/metrics/396/value"
+      ],
+      "checks": [
+        "decimal-equality",
+        "design-baseline-with-overhead",
+        "distinct-telemetry-in-current-backbone"
+      ],
+      "engineering_limit": "Conditional busy-hour allocation. This does not establish measured traffic or network availability.",
+      "ratification_id": "rs-ic-cdaea07a140d216cc4b47565"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "ROTRN.emergency_modules",
+      "model_version": "ROTRN V0.2",
+      "source_pointer": "/tables/metrics/474/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "module",
+      "decimal_result": "467184",
+      "period": "nominal thermal design inventory",
+      "formula_id": "F69",
+      "formula_pointer": "/tables/formula_registry/68",
+      "inputs": {
+        "nominal_target_PW": "20",
+        "screening_flux_W_per_m2": "428.0989339279687680000",
+        "emitting_area_km2_per_module": "100",
+        "independent_sectors": "6"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/488/value",
+        "/tables/metrics/460/value",
+        "/tables/metrics/459/value",
+        "/tables/metrics/465/value",
+        "/tables/metrics/466/value",
+        "/tables/metrics/467/value"
+      ],
+      "checks": [
+        "decimal-equality",
+        "nominal-capacity-sector-rounding",
+        "independent-emergency-train"
+      ],
+      "engineering_limit": "Nominal module count under the stated flux model. It does not establish installed stock, physical feasibility, or 20 PW after sector loss.",
+      "ratification_id": "rs-ic-a92da8252bd606a3e851dcb7"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "ROTRN.total_material",
+      "model_version": "ROTRN V0.2",
+      "source_pointer": "/tables/metrics/477/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "tonne",
+      "decimal_result": "1.274979E+12",
+      "period": "nominal thermal design inventory",
+      "formula_id": "F70",
+      "formula_pointer": "/tables/formula_registry/69",
+      "inputs": {
+        "main_modules": "2082774",
+        "emergency_modules": "467184",
+        "total_emitting_km2": "254995800",
+        "mass_kg_per_emitting_m2": "5"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/464/value",
+        "/tables/metrics/474/value",
+        "/tables/metrics/467/value",
+        "/tables/metrics/476/value",
+        "/tables/metrics/461/value"
+      ],
+      "checks": [
+        "decimal-equality",
+        "emitting-area-and-mass-parity",
+        "normal-subset-counted-once"
+      ],
+      "engineering_limit": "Panel-only conditional material mass. Procurement, other orbital stock, and engineering feasibility remain unverified.",
+      "ratification_id": "rs-ic-41dc7d531aec705db73c8f22"
     }
   ]
 }
