@@ -3,7 +3,7 @@ title: "Cistheta Identity"
 description: "A hyper-urbanized planet of ancestral discipline and digital precision. Cistheta leads the galaxy in technocultural synthesis, merging tradition with high-speed innovation."
 author: "Rei Reltroner" 
 date: "2025-04-07"
-published: true,
+published: true
 image: "/images/cistheta_identity.webp"
 ---
 
@@ -16,7 +16,7 @@ Cistheta is a hyper-urbanized, high-speed civilization where digital ecosystems 
 ---
 
 ## 🪐 Core Identity
-- **SDI (Sentient Development Index):** `0.898 / 1.000`
+- **SDI (Sentient Development Index):** `0.908 / 1.000`
 - **Dominant Population:** Humans of East Asian Mongoloid origin  
 - **Total Sentient Population:** ~10 trillion  
 

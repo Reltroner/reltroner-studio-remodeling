@@ -35,6 +35,8 @@ The goal is to connect a scientific journal reference about MSME e-commerce and 
 Implementasi E-Commerce dengan Sistem Informasi Rekomendasi menggunakan Metode Collaborative Filtering untuk Pengembangan Penjualan pada UMKM
 ```
 
+**English title:** Implementing e-commerce with a collaborative-filtering recommendation system to develop MSME sales.
+
 **Journal:**
 
 ```text
@@ -560,7 +562,7 @@ Draft a follow-up message using customer intent, lead score, recommended offer, 
 Example:
 
 ```text
-Halo Kak Dinda, bisa banget Kak. Dari kebutuhan Kakak untuk kelola IG skincare brand dengan timeline bulan ini, kemungkinan paling cocok arahnya ke monthly social media management. Sebelum aku kasih rekomendasi paket, boleh aku lihat akun Instagram-nya dan target konten bulan ini seperti apa?
+Hi Dinda, absolutely. Since you need help managing your skincare brand on Instagram starting this month, monthly social media management looks like the best fit. Before I recommend a package, could you share the Instagram account and what you want your content to achieve this month?
 ```
 
 ---

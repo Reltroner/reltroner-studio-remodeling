@@ -1,0 +1,13 @@
+{
+  "schema_version": "reltroner-planetary-sdi.v1",
+  "revision": "2026-12-05",
+  "authority": "RS-INTEGRATED-CIVILIZATION-001",
+  "cohort": "four-profiled-central-worlds",
+  "source_path": "content/places/the-galaxy.md",
+  "worlds": [
+    { "id": "asthortera", "name": "Asthortera", "sdi": "0.947", "authority": "NCCM_V6.5" },
+    { "id": "theartenra", "name": "Theartenra", "sdi": "0.922", "authority": "CREATOR_RATIFIED" },
+    { "id": "cosmeilia", "name": "Cosmeilia", "sdi": "0.915", "authority": "CREATOR_RATIFIED" },
+    { "id": "cistheta", "name": "Cistheta", "sdi": "0.908", "authority": "CREATOR_RATIFIED" }
+  ]
+}

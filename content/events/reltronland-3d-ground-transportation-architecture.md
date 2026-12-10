@@ -899,15 +899,15 @@ This becomes the foundation for the later development of:
 
 ````
 
-### Ini membuat #17 → #18 jauh lebih natural
+### How Phase 17 leads into Phase 18
 
-Sekarang progression-nya menjadi:
+The sequence then becomes:
 
 **#17 — 1030–1010 BAC**
 
 > **Restore what was damaged.**
 
-Fokus utamanya:
+The main priorities:
 - reconstruction;
 - repair;
 - economic recovery;
@@ -924,11 +924,11 @@ Network:
 
 > **Restore + redistribute + expand.**
 
-Reltronland mulai berpikir lebih jauh:
+Reltronland began to look further ahead:
 
-> *"Kalau kita hanya membangun kembali sistem sebelum perang, kita hanya akan mengembalikan kelemahan struktural yang sama."*
+> *"If we simply rebuild the prewar system, we will bring back the same structural weaknesses."*
 
-Maka mereka melakukan:
+Their response:
 
 ```text
 RECONSTRUCTION
