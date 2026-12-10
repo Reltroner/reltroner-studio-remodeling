@@ -3462,3 +3462,18 @@ Reltronland is not a utopia. It is a proving ground. Its strength lies not in do
 
 **V3 archival precedence:** The [V3 matrix](../statistics/asthortera-14-country-cross-domain-v3.md), [archived V3 data](../../data/asthortera/nccm-v3-14-country-comparative-model.json) and [V3 SDI methodology](../statistics/asthortera-sdi-methodology-v3.md) are kept for provenance only. The **NCCM V6.5 machine-readable ledger and generated canon C block at the beginning of this file supersede conflicting V3 figures**. Unassigned measurements remain unassigned.
 
+---
+
+## National Fashion Identity — Creator-Ratified Cultural Baseline
+
+**Authority:** creator-ratified fashion register (2026-12-09), refined and synchronized 2026-12-10; [Master Source of Truth §15.9](../principles/reltroner-studio-master-source-of-truth.md) and [Civilizational Systems Worldbuilding §33.1](../principles/civilizational-systems-worldbuilding-asthortera.md). Current qualitative cultural canon, not an in-world enactment or numeric census.
+
+**National fashion: Premium Corporate Professional Fashion.** Premium corporate tailoring, formal shirts and trousers, refined business aesthetics and photo-bearing work identification.
+
+**Civilizational Identity Resonance.** This fashion expresses Reltronland's deepest national identity as a whole: Structural development, system-building, sentient development, discipline and growth. It is familiar in ordinary civilian life, not restricted to the associated profession or ceremonial events. National, planetary and personal identity coexist; attire alone does not prove citizenship, employment, rank, competence or credentials.
+
+**Global fashion.** Like other Asthorteran states, this country shares the G1 planetary default: a solid-color, unpatterned formal fabric shirt and black or dark navy formal fabric tailored-fit trousers of the same unisex design for males and females, full-length to the heel. Photo-bearing work ID cards worn on the front are common in professional life. G2 is the Pencilfania-origin checkered shirt with long trousers or jeans; G3 is long training trousers or leggings; G4 is wetsuits or long-sleeved swimwear with full-length bottoms. Hoodies, shorts and sleeveless tops are comparatively uncommon extra-planetary influences; short-sleeved tops and short skirts also exist. Global female fashion generally favors unisex long trousers over skirts.
+
+**Global–national structural anomaly.** Reltronland's premium corporate professional fashion is its own deepest national aesthetic and naturally aligns with G1; the planetary default is nevertheless global, not an exclusively Reltronian costume. No separate prevalence ratio is assigned. Its overlap reflects its cross-domain civilization-building orientation, not superiority in every field.
+
+**Shared civilizational architecture.** This national expression operates within Asthortera's ratified Fantasy Professional Worldbuilding, shared planetary interoperability, material post-scarcity and Positive-Sum Civilization, including lifelong learning, positive-sum education, ecosystem prosperity and capacity expansion (Master §§15.8–15.9 and 18.8). These planetary premises do not assign a new national law, statutory mechanism, capacity statistic or survey percentage. Context-specific protective equipment, authentic identification, local traditions, private choice and ordinary life remain legitimate. The Dynamic Creative Mental Model governs creator-side development, not an in-world dress rule.

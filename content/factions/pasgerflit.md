@@ -1805,3 +1805,18 @@ It turns movement into consciousness.
 
 **Editorial rule:** Candidate benchmark estimates help compare the 14 countries in a common AUC/USD frame but do **not** supersede this nation's source-canonical population, SDI, historical institutions, ancestry, national currency, or independently stated financial figures. The [single 14-country comparative matrix](../statistics/asthortera-14-country-cross-domain-v3.md), its [JSON model](../../data/asthortera/nccm-v3-14-country-comparative-model.json), and [SDI methodology](../statistics/asthortera-sdi-methodology-v3.md) govern reproducibility and future ratification.
 
+---
+
+## National Fashion Identity — Creator-Ratified Cultural Baseline
+
+**Authority:** creator-ratified fashion register (2026-12-09), refined and synchronized 2026-12-10; [Master Source of Truth §15.9](../principles/reltroner-studio-master-source-of-truth.md) and [Civilizational Systems Worldbuilding §33.1](../principles/civilizational-systems-worldbuilding-asthortera.md). Current qualitative cultural canon, not an in-world enactment or numeric census.
+
+**National fashion: Commercial Aviation Professional Fashion.** Commercial aviation pilot and male/female cabin-crew-inspired clothing, with full-length silhouettes; civilian fashion is not proof of aviation licensing.
+
+**Civilizational Identity Resonance.** This fashion expresses Pasgerflit's deepest national identity as a whole: Purposeful movement, flight, mobility and hospitality. It is familiar in ordinary civilian life, not restricted to the associated profession or ceremonial events. National, planetary and personal identity coexist; attire alone does not prove citizenship, employment, rank, competence or credentials.
+
+**Global fashion.** Like other Asthorteran states, this country shares the G1 planetary default: a solid-color, unpatterned formal fabric shirt and black or dark navy formal fabric tailored-fit trousers of the same unisex design for males and females, full-length to the heel. Photo-bearing work ID cards worn on the front are common in professional life. G2 is the Pencilfania-origin checkered shirt with long trousers or jeans; G3 is long training trousers or leggings; G4 is wetsuits or long-sleeved swimwear with full-length bottoms. Hoodies, shorts and sleeveless tops are comparatively uncommon extra-planetary influences; short-sleeved tops and short skirts also exist. Global female fashion generally favors unisex long trousers over skirts.
+
+**Fashion identity consistency.** National and global styles coexist as coherent outfits, not an instruction to mix incompatible aesthetic elements. Their prevalence is qualitatively comparable within this country; no numerical split is assigned.
+
+**Shared civilizational architecture.** This national expression operates within Asthortera's ratified Fantasy Professional Worldbuilding, shared planetary interoperability, material post-scarcity and Positive-Sum Civilization, including lifelong learning, positive-sum education, ecosystem prosperity and capacity expansion (Master §§15.8–15.9 and 18.8). These planetary premises do not assign a new national law, statutory mechanism, capacity statistic or survey percentage. Context-specific protective equipment, authentic identification, local traditions, private choice and ordinary life remain legitimate. The Dynamic Creative Mental Model governs creator-side development, not an in-world dress rule.

@@ -446,3 +446,19 @@ The six-category planetary ancestry distribution is temporarily **represented by
 **Evidence boundary:** Distinguish explicit national descriptions from **plausible sector-derived interpretation**. No measured nationwide burnout, internal emotional-health prevalence, forced work-hour regime, social violence rate or identical experience for every resident is inferred. A person's internal strain, outward conduct, professional responsibility and overt aggressive conflict are four different dimensions. Aurastelia's **97% external Emotional Stability Rate** and **Near Zero violent/aggressive Conflict Rate** are **Aurastelia-specific**, not values assigned to ethaptoria.
 
 **Cross-reference:** [Professional and Psychosocial Pressure Across Asthortera](./asthortera-professional-and-psychosocial-pressure.md).
+
+---
+
+## National Fashion Identity — Creator-Ratified Cultural Baseline
+
+**Authority:** creator-ratified fashion register (2026-12-09), refined and synchronized 2026-12-10; [Master Source of Truth §15.9](../principles/reltroner-studio-master-source-of-truth.md) and [Civilizational Systems Worldbuilding §33.1](../principles/civilizational-systems-worldbuilding-asthortera.md). Current qualitative cultural canon, not an in-world enactment or numeric census.
+
+**National fashion: Puzzle and Academic Research Fashion.** Academic attire, geometric aesthetics and intellectual research-professional clothing.
+
+**Civilizational Identity Resonance.** This fashion expresses Ethaptoria's deepest national identity as a whole: Questions, puzzles, logic, epistemic inquiry and experiential learning. It is familiar in ordinary civilian life, not restricted to the associated profession or ceremonial events. National, planetary and personal identity coexist; attire alone does not prove citizenship, employment, rank, competence or credentials.
+
+**Global fashion.** Like other Asthorteran states, this country shares the G1 planetary default: a solid-color, unpatterned formal fabric shirt and black or dark navy formal fabric tailored-fit trousers of the same unisex design for males and females, full-length to the heel. Photo-bearing work ID cards worn on the front are common in professional life. G2 is the Pencilfania-origin checkered shirt with long trousers or jeans; G3 is long training trousers or leggings; G4 is wetsuits or long-sleeved swimwear with full-length bottoms. Hoodies, shorts and sleeveless tops are comparatively uncommon extra-planetary influences; short-sleeved tops and short skirts also exist. Global female fashion generally favors unisex long trousers over skirts.
+
+**Fashion identity consistency.** National and global styles coexist as coherent outfits, not an instruction to mix incompatible aesthetic elements. Their relative prevalence remains unassigned.
+
+**Shared civilizational architecture.** This national expression operates within Asthortera's ratified Fantasy Professional Worldbuilding, shared planetary interoperability, material post-scarcity and Positive-Sum Civilization, including lifelong learning, positive-sum education, ecosystem prosperity and capacity expansion (Master §§15.8–15.9 and 18.8). These planetary premises do not assign a new national law, statutory mechanism, capacity statistic or survey percentage. Context-specific protective equipment, authentic identification, local traditions, private choice and ordinary life remain legitimate. The Dynamic Creative Mental Model governs creator-side development, not an in-world dress rule.
