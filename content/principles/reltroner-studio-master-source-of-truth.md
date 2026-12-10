@@ -1462,6 +1462,8 @@ meaning replaced by optimized appearance
 
 # 15. Asthortera Ground Truth
 
+The creator-selected [Stetson–Cutter historical record](../events/cutter-rediscovery.md) governs the first Depeisitian arrival in 2890 BAC and the separate First Depeisit Wave in 1211 BAC. It preserves Stelpadland’s independent sovereignty and distinguishes directly attested biological ancestry from institutional and intellectual inheritance. Unrecorded intermediate generations and communication methods remain open. National statistical baselines retain their own source authority.
+
 ## 15.1 Planetary Reality
 
 Asthortera is, in general and in aggregate:

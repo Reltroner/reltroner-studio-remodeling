@@ -28288,7 +28288,8 @@
       "continuity-water-and-food-reserve-scenario-parity",
       "intervention-complexes-city-cohort-and-owner-decision",
       "cyber-telemetry-design-baseline-and-single-backbone-budget",
-      "orbital-panel-sector-rounding-and-nonoverlapping-material"
+      "orbital-panel-sector-rounding-and-nonoverlapping-material",
+      "essential-thermal-scope-and-one-hour-buffer"
     ]
   },
   "ratification_events": [
@@ -28675,6 +28676,122 @@
       ],
       "engineering_limit": "Panel-only conditional material mass. Procurement, other orbital stock, and engineering feasibility remain unverified.",
       "ratification_id": "rs-ic-41dc7d531aec705db73c8f22"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "RTECM.emergency_heat",
+      "model_version": "RTECM V0.5",
+      "source_pointer": "/tables/metrics/445/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "PW",
+      "decimal_result": "14.18410789875",
+      "period": "essential load with nested monitoring and no exports",
+      "formula_id": "F62",
+      "formula_pointer": "/tables/formula_registry/61",
+      "inputs": {
+        "essential_PW": "9.50889915",
+        "gross_PW": "10.5654435",
+        "delivery_fraction": "0.9",
+        "antimatter_share": "0.65",
+        "fusion_share": "0.18",
+        "antimatter_efficiency": "0.8",
+        "fusion_efficiency": "0.5"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/166/value",
+        "/tables/metrics/165/value",
+        "/tables/metrics/155/value",
+        "/tables/metrics/177/value",
+        "/tables/metrics/191/value",
+        "/tables/generation_mix/0/share",
+        "/tables/generation_mix/1/share",
+        "/tables/energy_demand/0/design_PW",
+        "/tables/energy_demand/1/design_PW",
+        "/tables/energy_demand/2/design_PW",
+        "/tables/energy_demand/3/design_PW",
+        "/tables/energy_demand/4/design_PW",
+        "/tables/energy_demand/5/design_PW",
+        "/tables/energy_demand/6/design_PW"
+      ],
+      "checks": [
+        "decimal-equality",
+        "seven-sector-essential-load",
+        "no-export-heat-accounting",
+        "scenario-isolation"
+      ],
+      "engineering_limit": "Modeled heat from the stated essential scenario and conversion losses. This does not establish operating or climate limits.",
+      "ratification_id": "rs-ic-0607f8fcca06c141d5615e47"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "IEVTN.essential_transfer",
+      "model_version": "IEVTN V0.1",
+      "source_pointer": "/tables/metrics/489/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "PW",
+      "decimal_result": "13.50000126675",
+      "period": "essential load with nested monitoring and no exports",
+      "formula_id": "F65",
+      "formula_pointer": "/tables/formula_registry/64",
+      "inputs": {
+        "modeled_heat_PW": "14.18410789875",
+        "direct_screen_W_per_m2": "5",
+        "direct_share": "0.9",
+        "modeled_jurisdiction_km2": "152023696"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/445/value",
+        "/tables/metrics/431/value",
+        "/tables/metrics/432/value",
+        "/tables/metrics/28/value",
+        "/tables/metrics/488/value"
+      ],
+      "checks": [
+        "decimal-equality",
+        "direct-and-offplanet-rejection-closure",
+        "independent-emergency-capacity-screen"
+      ],
+      "engineering_limit": "Single essential off-planet allocation under the stated atmospheric screen. Common-mode outage and actual atmospheric limits remain open.",
+      "ratification_id": "rs-ic-48308c7babb5d7e88da545a4"
+    },
+    {
+      "authorization_id": "RS-IC-MATH-RAT-001",
+      "source_dataset_id": "RELTRONLAND-INTEGRATED-CHAT-DATASET-20261205-V1.2.0",
+      "source_dataset_sha256": "78fd275d4e2216d9947de51cda05cf5b0417639f2bbb74490d7ba6b1f14769e9",
+      "metric_id": "IEVTN.buffer_energy",
+      "model_version": "IEVTN V0.1",
+      "source_pointer": "/tables/metrics/491/value",
+      "source_status": "DISCOVERY",
+      "effective_status": "DERIVED_RATIFIED",
+      "value_kind": "CONDITIONAL_DESIGN",
+      "unit": "TWh_thermal",
+      "decimal_result": "13500.00126675",
+      "period": "one civil hour at the nested essential off-planet load",
+      "formula_id": "F74",
+      "formula_pointer": "/tables/formula_registry/73",
+      "inputs": {
+        "essential_offplanet_PW": "13.50000126675",
+        "hours": "1"
+      },
+      "dependency_pointers": [
+        "/tables/metrics/489/value",
+        "/tables/metrics/437/value"
+      ],
+      "checks": [
+        "decimal-equality",
+        "PW-hour-to-TWh",
+        "one-hour-thermal-buffer-only"
+      ],
+      "engineering_limit": "Thermal energy sizing for one hour. Electrical storage and survival during a 90-day total Void outage remain separate.",
+      "ratification_id": "rs-ic-4c862dca26ec250ed93b4e99"
     }
   ]
 }

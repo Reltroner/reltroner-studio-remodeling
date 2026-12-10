@@ -1,7 +1,7 @@
 # Events — content catalog
 
 **Purpose:** Timelines, historical events, and incidents.
-**Entries:** 30 Markdown source files. Listed by file path; content and Canon C values are unchanged.
+**Entries:** 31 Markdown source files. Listed by file path; content and Canon C values are unchanged.
 
 [Content architecture](../README.md)
 
@@ -18,6 +18,7 @@
 - [beluftner-cosmeilia-conflict.md](./beluftner-cosmeilia-conflict.md)
 - [confronting-kamila.md](./confronting-kamila.md)
 - [cosmeilian-stewardship-four-industrial-foundings.md](./cosmeilian-stewardship-four-industrial-foundings.md)
+- [cutter-rediscovery.md](./cutter-rediscovery.md)
 - [declaration-war-victory.md](./declaration-war-victory.md)
 - [depcutland-custodial-reputation-canonical.md](./depcutland-custodial-reputation-canonical.md)
 - [depcutland-founding.md](./depcutland-founding.md)

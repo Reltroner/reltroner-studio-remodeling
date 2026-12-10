@@ -1008,6 +1008,8 @@ Troner Rhett therefore stands at the point where ancestral technological and ent
 
 # XIX. CUTTER GLOUSTER — 1121 BAC
 
+Cutter Glouster is Michelognale Cutter’s biological great-grandson. His founding of Depcutland reflects his own judgment and the development of earlier settlements. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
+
 ## Initial Depcutian Formation
 
 At **1121 BAC**, **Cutter Glouster** emerged as the founding father of Depcutland, whose independent national development preceded Depeisit's crisis by decades.
@@ -1326,11 +1328,9 @@ The inheritance is visible through:
 
 ---
 
-# XXV. WESTLEY WATSON — IMPLIED CUT INHERITANCE
+# XXV. WESTLEY WATSON — ANCESTRY AND ARCHIVAL INHERITANCE
 
-The current canon likewise does not contain a complete explicit genealogical document establishing Dr. Westley Watson as a directly proven biological descendant of the ancient Cut.
-
-Nevertheless, his characterization exhibits an unusually strong correspondence with the Cut ancestral pattern.
+Dr. Westley Watson is a direct lineal biological descendant of Archimedes Cutter and therefore a descendant of Cut. He knows of his descent from Archimedes. The surviving family archives leave the intermediate generations and the origin of the Watson surname open. His archival vocation also carries a distinct intellectual inheritance. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
 
 Cut was oriented toward:
 
@@ -1364,7 +1364,7 @@ Watson is oriented toward:
 
 Therefore:
 
-> **Watson can be treated as a contemporary inheritor of the Cut civilizational archetype, while the complete bloodline remains genealogically undocumented.**
+> **Watson inherits a documented biological line through Archimedes and an intellectual tradition expressed through his own choices.**
 
 The thematic correspondence is especially strong because Watson's defining question is:
 
@@ -2254,7 +2254,7 @@ Altair Troner is the current Civilizational Apex of Reltronland and represents F
 
 Westley Watson is the current Civilizational Apex of Depcutland and represents Continuity / Civilizational Memory.
 
-Altair's direct biological descent from Tron and Watson's direct biological descent from Cut remain genealogically undocumented unless future canon explicitly establishes otherwise; their inheritance is currently expressed through strong civilizational and behavioral correspondence.
+Altair's biological relationship to Tron remains undocumented. Watson's descent from Cut through Archimedes is established, with intermediate generations open. Their civilizational and intellectual inheritances follow their own histories.
 
 The complete intermediate genealogy between Tron/Cut and later descendants is not required to be individually documented; do not invent unsupported ancestors merely to fill gaps.
 

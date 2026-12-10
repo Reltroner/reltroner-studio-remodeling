@@ -1436,6 +1436,8 @@ Without continuity, civilizations become vulnerable to repetition, manipulation,
 
 Watson descends from one of the old aristocratic families of Depeisit.
 
+He knows that Archimedes Cutter is his direct lineal biological ancestor, placing him in Cut’s extended family. The surviving records leave the intermediate generations and the Cutter-to-Watson surname change open. His archival vocation and civic authority have their own histories. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
+
 His ancestors held influence during the final centuries of Depeisit's aristocratic era.
 
 Unlike many noble families who attempted to preserve hereditary privilege, the Watson lineage directly witnessed:

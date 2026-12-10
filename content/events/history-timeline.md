@@ -342,9 +342,15 @@ This divergence is not a civilizational fracture. It is a flowering from one ori
 
 ## IV. Regional Founding Era
 
+Scot Stetson's frontier exploration from Stelhaven began before the first Depeisitian arrival. The exact year remains open.
+
+### 2890 BAC — First Depeisitian Arrival
+
+Schrödinger Cutter led a private exploratory expedition with 109 employees. All 110 survived the emergency landing near a maple forest community, where Scot Stetson helped the injured. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
+
 ### 2882 BAC — Stelpadland Founding Origins
 
-In **2882 BAC**, **Scot Stetson**, a native Asthorteran human born before the arrival of Depeisit and Cistheta settlers, departs from his hometown **Stelhaven** to explore the uncharted eastern forests.
+Stelpadland became an independent sovereign state in **2882 BAC**. Scot Stetson is the Founding Father and Schrödinger Cutter is the Official Co-Founder.
 
 His goal is not conquest. His journey is rooted in survival, peace, wisdom, wilderness discipline, and the cultivation of inner strength.
 
@@ -416,6 +422,10 @@ Language histories diverged: **Calespia and Ethaptoria** from Stelpadien; **Kris
 
 ---
 
+### 2390 BAC — Early Cutter Investigation
+
+Several of Cut’s descendants began investigating Schrödinger’s disappearance.
+
 ## V. Intergalactic Contact Era
 
 ### 1673 BAC — Depeisit–Cistheta Pact
@@ -431,6 +441,10 @@ Cistheta emissaries arrive in Asthortera and begin studying the integration of m
 This marks a new phase of external scientific interest in Asthortera's unique metaphysical and technological potential.
 
 ---
+
+### 1251 BAC — Cutter Rediscovery
+
+Archimedes Cutter combined Depeisitian and Stelpadian archives with Cisthetan verification. He established the successful arrival, the survival of all 110 members, and Schrödinger’s co-founding role. The archive-transfer mechanism remains open. The rediscovery became a major intellectual catalyst for the later migration. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
 
 ### 1234 BAC — Foundation of Scenrepolia
 
@@ -455,6 +469,8 @@ The colonists bring:
 Reltronian and Depcutian identities begin forming under Depeisit administrative influence.
 
 ### 1211 BAC — First Depeisit Wave
+
+Michelognale Cutter led the public–private–scientific coalition, with Archimedes Cutter among its participants. The wave opened diplomatic relations with sovereign Stelpadland and directed colonization elsewhere. The exploratory first arrival occurred in 2890 BAC.
 
 Colonists from **Depeisit** land across Asthortera, especially in the future territories of Reltronland and Depcutland.
 

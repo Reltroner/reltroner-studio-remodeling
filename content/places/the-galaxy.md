@@ -350,6 +350,10 @@ Vanyathra, once a thriving frontier colony, now serves as a cautionary tale of c
 
 ## 📊 Comparative Overview
 
+### Depeisit–Asthortera historical contact
+
+Depeisitian expedition capability is attested by the exploratory arrival in 2890 BAC. The First Depeisit Wave followed in 1211 BAC and brought colonization elsewhere and diplomacy with sovereign Stelpadland. Cisthetan emissaries arrived in 1256 BAC and assisted the 1251 BAC verification. The archive-transfer mechanism and expedition technology remain open. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
+
 ### **Central Region**
 
 *(Asthortera, Cosmeilia)*

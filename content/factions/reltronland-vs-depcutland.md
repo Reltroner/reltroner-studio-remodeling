@@ -54,7 +54,7 @@ The relationship can be traced through two biological twins, **Tron** and **Cut*
 A working ancestry-and-institution sequence is:
 
 - **Tron → Troner Rhett → Reltronland → modern Altair lineage and institutional expression.**
-- **Cut → Cutter Glouster → Depcutland → modern Watson lineage and institutional expression.**
+- **Depcutland’s institutional line:** Cut’s archival tradition influenced Cutter Glouster and Depcutland. **Established biological relations:** Michelognale Cutter is Glouster’s great-grandfather. Watson descends from Cut through Archimedes Cutter. Intermediate generations remain open. See the [Stetson–Cutter historical record](../events/cutter-rediscovery.md).
 
 **Erhard Rhett**, associated with the later Konsorsium Reltron, and **Vardik Glouster**, associated with the Depcut Independence Council, belong to the political-formation history; they should not be silently collapsed into Tron or Cut themselves.
 
